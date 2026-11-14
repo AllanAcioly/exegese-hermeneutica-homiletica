@@ -39,6 +39,110 @@ Nunca forçar uma boa ilustração num lugar que ela não serve.
 
 <!-- Novas entradas entram abaixo desta linha, mais recentes no topo -->
 
+## [IL-026] A cultura carrega vítimas, não culpados
+
+- **Fonte**: Própria (Allan)
+- **Origem específica**: formulação do sermão de Gl 6.1-10 (Fase 4, 13 nov. 2026), a partir do Gabinete de Crise do Complexo do Alemão na pandemia (*Outras Palavras*, 2020) e de Sandel, *A tirania do mérito*, cap. 1 (CT-212)
+- **Tags**: `#restauração` `#Gl6.1` `#Gl6.2` `#mérito` `#graça` `#cultura-carioca` `#solidariedade`
+- **Descrição**: na crise, o carioca sabe se juntar: no Alemão, moradores e coletivos montaram um gabinete de crise e distribuíram milhares de cestas. Mas a nossa solidariedade corre para a vítima. Quando alguém cai por culpa própria, a frase muda: "procurou, achou".
+- **Fim homilético**: reconhece o bem da solidariedade (Entrar) e mostra o limite dela (Desafiar): Gl 6.1-2 manda levantar justamente quem caiu por culpa própria. Prepara a cruz: Cristo não carregou vítimas inocentes, carregou culpados (Is 53.12)
+- **Adicionada em**: 2026-11-14
+
+### Usos
+
+| Data | Sermão/Perícope | Conexão específica que justificou o reuso |
+|------|------------------|---------------------------------------------|
+| 2026-11-15 | Gl 6.1-10 — *O custo da amizade* (rascunho) | Ponto I.F e II.A; volta em IV.B |
+
+---
+
+## [IL-025] Barnabé: o filho da consolação que também caiu
+
+- **Fonte**: Própria (Allan), a partir da Escritura
+- **Origem específica**: exegese do sermão de Gl 6.1-10 (Fase 3, 12 nov. 2026). Textos na NAA: At 4.36; 9.26-27; 15.36-39; Gl 2.13; 1Co 9.6; Cl 4.10; 2Tm 4.11
+- **Tags**: `#restauração` `#Gl6.1` `#Gl6.9` `#carregar-fardos` `#perseverança` `#amizade` `#tentação`
+- **Descrição**: Barnabé, cujo apelido "quer dizer filho da consolação", tomou Saulo consigo quando todos tinham medo dele. Fundou com Paulo as igrejas da Galácia. Na própria carta aos Gálatas, deixou-se levar pela hipocrisia (Gl 2.13). Depois carregou Marcos quando Paulo não quis, e anos mais tarde Paulo pede Marcos, "pois me é útil para o ministério".
+- **Fim homilético**: dá rosto bíblico a três versículos de Gl 6: quem restaura também pode cair (v. 1b), carregar custa (v. 2) e a colheita vem no tempo de Deus (v. 9). Contraste para a cruz: Barnabé caiu, Cristo foi tentado sem pecado (Hb 4.15). Cuidado: a Escritura não narra a restauração de Barnabé depois de Gl 2.13, nem diz quem estava certo em At 15
+- **Adicionada em**: 2026-11-14
+
+### Usos
+
+| Data | Sermão/Perícope | Conexão específica que justificou o reuso |
+|------|------------------|---------------------------------------------|
+| 2026-11-15 | Gl 6.1-10 — *O custo da amizade* (rascunho) | Ilustração principal: I.E, III.D, IV.C e conclusão |
+
+---
+
+## [IL-024] Passar pano ou cancelar: as duas saídas da cultura
+
+- **Fonte**: Própria (Allan)
+- **Origem específica**: formulação do sermão de Pv 27.5-6, 9, 17, a partir de Madureira sobre o cancelamento como linchamento (CT-203)
+- **Tags**: `#cancelamento` `#amor-encoberto` `#Pv27.5-6` `#cruz` `#cultura`
+- **Descrição**: diante do erro de alguém, a cultura só conhece duas saídas. Passar pano esconde. Cancelar expõe. Nenhuma restaura.
+- **Fim homilético**: abre a tensão na introdução e fecha no clímax: Deus não passou pano no nosso pecado nem nos cancelou, porque o Filho levou. Serve a sermões sobre correção, restauração e justificação
+- **Adicionada em**: 2026-11-06
+
+### Usos
+
+| Data | Sermão/Perícope | Conexão específica que justificou o reuso |
+|------|------------------|---------------------------------------------|
+| 2026-11-08 | Pv 27.5-6, 9, 17 — *A arte da amizade leal* | Introdução e clímax |
+| 2026-11-15 | Gl 6.1-10 — *O custo da amizade* | I.C.5: ponte com o domingo anterior ("passar pano e cancelar não restauram ninguém") |
+
+---
+
+## [IL-023] O Amigo da Onça: o Brasil deu nome ao falso amigo
+
+- **Fonte**: Cultura brasileira
+- **Origem específica**: personagem de Péricles em *O Cruzeiro*, de 23 out. 1943 a 1962
+- **Tags**: `#bajulação` `#falso-amigo` `#Pv27.6` `#cultura-brasileira`
+- **Descrição**: o sujeito que sorri enquanto coloca o outro em apuro
+- **Fim homilético**: dá nome brasileiro ao beijo de quem odeia (Pv 27.6b). Serve à introdução de sermões sobre amizade falsa
+- **Adicionada em**: 2026-11-06
+
+### Usos
+
+| Data | Sermão/Perícope | Conexão específica que justificou o reuso |
+|------|------------------|---------------------------------------------|
+| 2026-11-01 | Jo 15.12-17 — *O Rei nos fez amigos* | Promessa do tema de Pv 27 |
+| 2026-11-08 | Pv 27.5-6, 9, 17 — *A arte da amizade leal* | Introdução |
+
+---
+
+## [IL-022] Eustáquio e as garras de Aslam: a ferida que dói e adoça
+
+- **Fonte**: Literatura (C. S. Lewis)
+- **Origem específica**: *A viagem do Peregrino da Alvorada*, cap. 7, trad. Paulo Mendes Campos [conferir edição e página]
+- **Tags**: `#ferida` `#graça` `#santificação` `#Pv27.6` `#arrependimento`
+- **Descrição**: Eustáquio virou dragão. Tenta tirar a própria pele três vezes, e por baixo há sempre outra. Aslam a tira com as garras. É a pior dor da vida dele, e ele resume: "Dói pra valer, mas é bom ver o espinho sair."
+- **Fim homilético**: ilustra que ninguém se descasca sozinho e que a ferida da graça dói e adoça ao mesmo tempo. Ilustração, e não alegoria. A conversa seguinte, com Edmundo ("eu banquei o traidor"), serve à restauração (Gl 6)
+- **Adicionada em**: 2026-11-06
+
+### Usos
+
+| Data | Sermão/Perícope | Conexão específica que justificou o reuso |
+|------|------------------|---------------------------------------------|
+| 2026-11-08 | Pv 27.5-6, 9, 17 — *A arte da amizade leal* | Movimento 3: deixar-se ferir |
+
+---
+
+## [IL-021] Théoden, Língua de Cobra e Éomer: quem está perto do trono?
+
+- **Fonte**: Literatura (J. R. R. Tolkien)
+- **Origem específica**: *O Senhor dos Anéis*, Livro III, cap. 6, "O Rei do Palácio Dourado" [conferir no exemplar; o filme difere]
+- **Tags**: `#bajulação` `#Pv27.6` `#aprovação` `#verdade` `#ídolo-do-coração`
+- **Descrição**: o rei está curvado, envelhecido por sussurros. Gríma fica aos pés dele, cuidadoso. Éomer, o leal, está preso por ter enfrentado o conselheiro. Quem bajulava estava perto do trono, e quem dizia a verdade estava na prisão
+- **Fim homilético**: mostra que a voz agradável pode deformar a percepção, a ponto de o leal parecer traidor. A raiz é o coração de quem prefere ouvir o que quer. Boa para a pergunta "quem você prendeu?". Aplicabilidade, e não alegoria
+- **Adicionada em**: 2026-11-06
+
+### Usos
+
+| Data | Sermão/Perícope | Conexão específica que justificou o reuso |
+|------|------------------|---------------------------------------------|
+| 2026-11-08 | Pv 27.5-6, 9, 17 — *A arte da amizade leal* | Ponto I e movimento 3 |
+
+---
+
 ## [IL-020] "Deus ajuda quem cedo madruga": o ditado que parece versículo
 
 - **Fonte**: Própria (Allan)

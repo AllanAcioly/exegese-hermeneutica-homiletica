@@ -3751,3 +3751,427 @@ Owen — cada voz tem seu peso próprio.
 
 ---
 
+## [CT-192] A ternura cruel e a repreensão compassiva — Bonhoeffer
+
+- **Autor**: Dietrich Bonhoeffer (1906-1945), teólogo luterano alemão, mártir do nazismo
+- **Origem**: *Life Together*, cap. 4 ("Ministry"). Trad. John W. Doberstein. New York: HarperOne, [1954], p. 107. Edição brasileira: *Vida em comunhão* [editora, ano e página a conferir]
+- **Tags**: `#repreensão` `#amizade` `#Pv27.5-6` `#comunhão` `#amor-encoberto`
+- **Texto**:
+  > "Nothing can be more cruel than the tenderness that consigns another to his sin. Nothing can be more compassionate than the severe rebuke that calls a brother back from the path of sin."
+  >
+  > Tradução livre: "Nada pode ser mais cruel do que a ternura que entrega o outro ao seu pecado. Nada pode ser mais compassivo do que a repreensão severa que chama o irmão de volta do caminho do pecado."
+- **Contexto**: Bonhoeffer trata do serviço da Palavra entre irmãos na comunidade de Finkenwalde
+- **Fim argumentativo**: sustenta que o silêncio gentil pode ser crueldade, e a repreensão, compaixão. É Pv 27.5-6 em linguagem de comunidade
+- **Adicionada em**: 2026-11-06
+
+### Usos
+
+| Data | Sermão/Perícope | Onde entrou | Conexão que justificou |
+|------|------------------|-------------|-----------------------|
+| 2026-11-08 | Pv 27.5-6, 9, 17 — *A arte da amizade leal* | Ponto I | O amor encoberto é crueldade com rosto de ternura |
+
+---
+
+## [CT-193] Melhor amar com severidade — Agostinho
+
+- **Autor**: Agostinho de Hipona (354-430), bispo, teólogo e pai da igreja
+- **Origem**: Carta 93 (a Vicente), cap. 2, § 4, 408 d.C. Disponível em: https://www.newadvent.org/fathers/1102093.htm
+- **Tags**: `#repreensão` `#amor` `#Pv27.6` `#severidade`
+- **Texto**:
+  > "Not every one who is indulgent is a friend; nor is every one an enemy who smites. [...] It is better with severity to love, than with gentleness to deceive."
+  >
+  > Tradução livre: "Nem todo aquele que é indulgente é amigo, nem todo aquele que fere é inimigo. [...] É melhor amar com severidade do que enganar com suavidade."
+- **Contexto**: **cuidado.** A carta defende o uso da força pública contra os donatistas. A frase é boa, e o contexto é a parte mais discutida de Agostinho. Citar só a frase, sem aplicá-la à coerção
+- **Fim argumentativo**: sustenta que o afeto aparente não prova amor. Pode ser citada ao lado do limite contra o abuso
+- **Adicionada em**: 2026-11-06
+
+### Usos
+
+| Data | Sermão/Perícope | Onde entrou | Conexão que justificou |
+|------|------------------|-------------|-----------------------|
+| —    | —                | —           | —                     |
+
+---
+
+## [CT-194] A maior peste da amizade — Cícero
+
+- **Autor**: Marco Túlio Cícero (106-43 a.C.), orador e filósofo romano
+- **Origem**: *Lélio, ou Da amizade* (*De amicitia*), §§ 89-92, 44 a.C. [conferir a seção exata e a tradução; só foi lida a tradução inglesa em resumo]
+- **Tags**: `#bajulação` `#amizade` `#Pv27.6` `#verdade`
+- **Paráfrase**: não há nada mais nocivo à amizade do que a bajulação, a lisonja e a adulação
+- **Contexto**: Lélio distingue a cortesia, que é virtude, da adulação, que serve ao vício
+- **Fim argumentativo**: mostra que até a sabedoria pagã viu o que Provérbios diz: o maior inimigo da amizade não é a briga, é o beijo falso
+- **Adicionada em**: 2026-11-06
+
+### Usos
+
+| Data | Sermão/Perícope | Onde entrou | Conexão que justificou |
+|------|------------------|-------------|-----------------------|
+| —    | —                | —           | —                     |
+
+---
+
+## [CT-195] A franqueza, joia mais rara da amizade — Thomas Goodwin
+
+- **Autor**: Thomas Goodwin (1600-1680), teólogo puritano congregacional inglês
+- **Origem**: *Works*, v. 7. Sovereign Grace, 2001, p. 220, *apud* HUNTER, *Made for friendship*, 2018, p. 87
+- **Tags**: `#franqueza` `#amizade` `#Pv27.5-6` `#puritanos`
+- **Paráfrase** (lida em tradução automática de Hunter): a franqueza é a joia mais rara da amizade
+- **Contexto**: Hunter a cita no ingrediente "franqueza"
+- **Fim argumentativo**: mostra que a ferida leal é raridade preciosa, e não grosseria
+- **Adicionada em**: 2026-11-06
+
+### Usos
+
+| Data | Sermão/Perícope | Onde entrou | Conexão que justificou |
+|------|------------------|-------------|-----------------------|
+| 2026-11-08 | Pv 27.5-6, 9, 17 — *A arte da amizade leal* | Ponto I | "Leais são as feridas" |
+
+---
+
+## [CT-196] O mais heroico ato de caridade — Spurgeon
+
+- **Autor**: Charles H. Spurgeon (1834-1892), pregador batista inglês
+- **Origem**: "The Best Friend", *Sermons*, v. 45, *apud* HUNTER, 2018, p. 88 [conferir o sermão]
+- **Tags**: `#correção` `#amizade` `#gratidão` `#Pv27.6`
+- **Paráfrase**: o amigo que nos diz a verdade pratica o mais heroico ato de caridade
+- **Contexto**: Hunter o cita ao tratar de como receber a correção
+- **Fim argumentativo**: sustenta que quem é corrigido deve agradecer
+- **Adicionada em**: 2026-11-06
+
+### Usos
+
+| Data | Sermão/Perícope | Onde entrou | Conexão que justificou |
+|------|------------------|-------------|-----------------------|
+| 2026-11-08 | Pv 27.5-6, 9, 17 — *A arte da amizade leal* | Movimento 3 | Agradecer quem falou |
+
+---
+
+## [CT-197] Sugar o amigo até secar — Francis Schaeffer
+
+- **Autor**: Francis Schaeffer (1912-1984), teólogo e apologista presbiteriano, fundador de L'Abri
+- **Origem**: *True Spirituality*. Tyndale, 2001, p. 142, *apud* HUNTER, 2018, p. 155
+- **Tags**: `#idolatria-relacional` `#amizade` `#aprovação`
+- **Paráfrase**: quem procura num amigo aquilo que só Cristo dá acaba sugando o amigo até secar e destrói o que ama
+- **Contexto**: Hunter o usa ao mostrar que a amizade com Cristo liberta as amizades humanas
+- **Fim argumentativo**: sustenta que só quem está cheio em Cristo ama sem usar
+- **Adicionada em**: 2026-11-06
+
+### Usos
+
+| Data | Sermão/Perícope | Onde entrou | Conexão que justificou |
+|------|------------------|-------------|-----------------------|
+| —    | —                | —           | —                     |
+
+---
+
+## [CT-198] Não poder viver sem uma pessoa — Beeke e Haykin
+
+- **Autor**: Joel R. Beeke e Michael A. G. Haykin, teólogos reformados contemporâneos
+- **Origem**: *Como cultivar a amizade bíblica*. Trad. Rafael B. Salazar. Brasília: Éden, 2021, seção "A arte de construir amizades piedosas" [página a conferir]
+- **Tags**: `#idolatria-relacional` `#amizade` `#Cl3.4`
+- **Texto**:
+  > "Se você começar a sentir que não pode viver sem uma pessoa, então você se esqueceu de que Cristo é a sua vida."
+- **Contexto**: alerta contra fazer do amigo um ídolo
+- **Fim argumentativo**: diagnostica o ídolo relacional numa frase
+- **Adicionada em**: 2026-11-06
+
+### Usos
+
+| Data | Sermão/Perícope | Onde entrou | Conexão que justificou |
+|------|------------------|-------------|-----------------------|
+| —    | —                | —           | —                     |
+
+---
+
+## [CT-199] Conhecido e amado — Timothy Keller
+
+- **Autor**: Timothy Keller (1950-2023), pastor presbiteriano
+- **Origem**: atribuída a *The Meaning of Marriage* (2011). Só confirmada em sites de frases: **conferir no livro antes de usar**
+- **Tags**: `#evangelho` `#identidade` `#aprovação` `#conhecido`
+- **Paráfrase**: ser amado sem ser conhecido conforta, mas é superficial; ser conhecido sem ser amado é o nosso maior medo; ser plenamente conhecido e verdadeiramente amado se parece com ser amado por Deus
+- **Contexto**: reflexão sobre intimidade no casamento
+- **Fim argumentativo**: formula o que a cultura quer e só o evangelho dá
+- **Adicionada em**: 2026-11-06
+
+### Usos
+
+| Data | Sermão/Perícope | Onde entrou | Conexão que justificou |
+|------|------------------|-------------|-----------------------|
+| —    | —                | —           | —                     |
+
+---
+
+## [CT-200] Chamar de amigo quem dá o beijo da traição — Jonas Madureira
+
+- **Autor**: Jonas Madureira, pastor batista e filósofo brasileiro
+- **Origem**: *O declínio da amizade e a cultura do cancelamento*. Ministério Fiel, YouTube, 11 ago. 2021, c. 12min. Disponível em: https://www.youtube.com/watch?v=q26yXIT5haU. Trecho também em *A amizade para o cristão é diferente*, 15 jul. 2026: https://www.youtube.com/watch?v=UNIn40K9QwU
+- **Tags**: `#amizade` `#Judas` `#Pv27.6` `#amor-sacrificial` `#Aristóteles`
+- **Texto** (legenda automática revista; conferir no vídeo):
+  > "É possível chamar de amigo aquele que nos dá o beijo da traição."
+- **Contexto**: contra Aristóteles e Sêneca, Madureira diz que a amizade cristã não depende da virtude dos amigos, mas do amor sacrificial
+- **Fim argumentativo**: sustenta que o amor de Cristo alcança quem o trai
+- **Adicionada em**: 2026-11-06
+
+### Usos
+
+| Data | Sermão/Perícope | Onde entrou | Conexão que justificou |
+|------|------------------|-------------|-----------------------|
+| | (citação retirada do sermão de Pv 27 na revisão de 7 nov. 2026; ainda sem uso) | | |
+
+---
+
+## [CT-201] Serrote enferrujado e bisturi — Jonas Madureira
+
+- **Autor**: Jonas Madureira
+- **Origem**: *O declínio da amizade e a cultura do cancelamento*, c. 46min (ver CT-200)
+- **Tags**: `#exortação` `#repreensão` `#Pv27.6` `#abuso`
+- **Paráfrase**: exortar é como fazer uma cirurgia. Há quem a faça com serrote enferrujado e destrua. O bisturi representa respeito, carinho e amor
+- **Contexto**: resposta sobre como exortar com sabedoria, depois de falar da necessidade de uma teologia da exortação
+- **Fim argumentativo**: distingue a ferida leal da ferida que mata
+- **Adicionada em**: 2026-11-06
+
+### Usos
+
+| Data | Sermão/Perícope | Onde entrou | Conexão que justificou |
+|------|------------------|-------------|-----------------------|
+| 2026-11-08 | Pv 27.5-6, 9, 17 — *A arte da amizade leal* | Ponto I | O agente qualifica a ferida |
+
+---
+
+## [CT-202] Preciso de um Natã e preciso ser Natã — Jonas Madureira
+
+- **Autor**: Jonas Madureira
+- **Origem**: *O declínio da amizade e a cultura do cancelamento*, c. 45min (ver CT-200)
+- **Tags**: `#exortação` `#Natã` `#amizade` `#2Sm12`
+- **Paráfrase**: a amizade cristã pressupõe exortação nos dois sentidos: preciso de alguém que seja Natã para mim, e preciso ser Natã para alguém. A exortação é gesto de amor
+- **Contexto**: Madureira pede uma "teologia da exortação" contra o modelo do linchamento na internet
+- **Fim argumentativo**: sustenta a reciprocidade do v. 17
+- **Adicionada em**: 2026-11-06
+
+### Usos
+
+| Data | Sermão/Perícope | Onde entrou | Conexão que justificou |
+|------|------------------|-------------|-----------------------|
+| 2026-11-08 | Pv 27.5-6, 9, 17 — *A arte da amizade leal* | Movimento 3 | Quem pode dizer "esse homem é você"? |
+
+---
+
+## [CT-203] Cancelamento é linchamento religioso — Jonas Madureira
+
+- **Autor**: Jonas Madureira
+- **Origem**: *O declínio da amizade e a cultura do cancelamento*, c. 15-30min (ver CT-200)
+- **Tags**: `#cancelamento` `#bode-expiatório` `#justiça-própria` `#cultura`
+- **Paráfrase**: a cultura do cancelamento repete a lógica do linchamento: descarrega a culpa num bode expiatório e sente paz. É ato religioso, baseado em justiça própria. Cristo se submeteu a esse mecanismo. Madureira agradece a Deus porque tínhamos tudo para que os céus nos cancelassem
+- **Contexto**: palestra sobre o declínio da amizade
+- **Fim argumentativo**: mostra que o cancelamento é uma religião sem graça, e que a cruz é a resposta
+- **Adicionada em**: 2026-11-06
+
+### Usos
+
+| Data | Sermão/Perícope | Onde entrou | Conexão que justificou |
+|------|------------------|-------------|-----------------------|
+| 2026-11-08 | Pv 27.5-6, 9, 17 — *A arte da amizade leal* | Clímax | Deus não passou pano nem nos cancelou |
+
+---
+
+## [CT-204] Adoradores isolados — John Piper
+
+- **Autor**: John Piper (1946-), pastor batista reformado americano
+- **Origem**: *Cristo morreu para nos dar amizades que exaltam a Cristo*. Ministério Fiel, YouTube, 3 set. 2012. Disponível em: https://www.youtube.com/watch?v=wn-lSXqhlTk
+- **Tags**: `#amizade` `#igreja` `#2Tm4` `#cruz`
+- **Texto** (legenda em português; conferir no vídeo):
+  > "Cristo não morreu para criar adoradores isolados."
+- **Contexto**: a partir de 2Tm 4.9, 17, 21: Jesus esteve com Paulo, e Paulo ainda pede Timóteo. A presença de Cristo não substitui os amigos cristãos
+- **Fim argumentativo**: sustenta que a amizade cristã é fruto da cruz, e não um extra
+- **Adicionada em**: 2026-11-06
+
+### Usos
+
+| Data | Sermão/Perícope | Onde entrou | Conexão que justificou |
+|------|------------------|-------------|-----------------------|
+| 2026-11-08 | Pv 27.5-6, 9, 17 — *A arte da amizade leal* | Movimento 2 | Ele morreu para criar a igreja |
+
+---
+
+## [CT-205] O que prova o homem espiritual — Agostinho
+
+- **Autor**: Agostinho de Hipona (354-430), bispo, teólogo e pai da igreja
+- **Origem**: *Epistulae ad Galatas expositio* (*Exposição da epístola aos Gálatas*), § 56, c. 394-395. Texto latino e tradução italiana conferidos em augustinus.it (https://www.augustinus.it/latino/esposizione_galati/index2.htm), 13 nov. 2026. Edição de referência: PLUMER, Eric. *Augustine's Commentary on Galatians*. Oxford: Oxford University Press, 2003
+- **Tags**: `#Gl6.1` `#restauração` `#mansidão` `#pecado-alheio` `#humildade` `#vanglória`
+- **Texto**:
+  > "Nihil autem sic probat spiritalem virum quam peccati alieni tractatio, cum liberationem eius potius quam insultationem, potiusque auxilia quam convicia meditatur [...]. Nihil enim ad misericordiam sic inclinat, quam proprii periculi cogitatio."
+  >
+  > Tradução livre: "Nada prova tanto o homem espiritual quanto o modo como ele trata o pecado alheio: quando pensa mais em libertá-lo do que em insultá-lo, mais em ajudá-lo do que em ofendê-lo. [...] Nada inclina tanto à misericórdia quanto pensar no próprio perigo."
+- **Contexto**: comentário direto a Gl 6.1, logo depois de Gl 5.26 (§ 55, o "desejo de vanglória", *appetitu inanis gloriae*). Agostinho acrescenta que não restaura quem "zomba do pecador" ou "o detesta como incurável"
+- **Fim argumentativo**: a primeira frase define o "espiritual" de Gl 6.1 pelo modo de tratar quem caiu, e não por dons. A segunda explica o v. 1b: lembrar o próprio perigo produz brandura
+- **Adicionada em**: 2026-11-13
+
+### Usos
+
+| Data | Sermão/Perícope | Onde entrou | Conexão que justificou |
+|------|------------------|-------------|-----------------------|
+| 2026-11-15 | Gl 6.1-10 — *O custo da amizade* | I.B.3 (o que prova o homem espiritual) e I.E.3 (o próprio perigo) | citação escolhida na Fase 6b para Gl 6.1-10; texto conferido na fonte |
+
+---
+
+## [CT-206] "Ele caiu ontem; eu posso cair hoje" — Lutero
+
+- **Autor**: Martinho Lutero (1483-1546), reformador alemão
+- **Origem**: *Comentário à epístola de São Paulo aos Gálatas* (1535), sobre Gl 6.1-2. Tradução inglesa abreviada de Theodore Graebner (Grand Rapids: Zondervan, 1949), cap. VI. Conferido em CCEL (https://ccel.org/ccel/luther/galatians.ix.html), 13 nov. 2026
+- **Tags**: `#Gl6.1` `#Gl6.2` `#restauração` `#humildade` `#tentação` `#lei-de-Cristo`
+- **Texto** (tradução livre do inglês):
+  > Agostinho diz: "Não há pecado que uma pessoa tenha cometido que outra não possa cometer também". [...] Um dos Pais, quando soube que um irmão tinha caído em adultério, disse: "Ele caiu ontem; eu posso cair hoje".
+  >
+  > E sobre o v. 2: "Amar é levar as cargas do outro. Os cristãos precisam ter ombros fortes para levar as cargas dos seus irmãos na fé."
+- **Contexto**: Lutero diz que Paulo fala de quedas por fraqueza, e não de erro doutrinário obstinado, e adverte os pastores contra o rigor sem misericórdia. A frase do Pai vem das *Vidas dos Pais* (*Vitae Patrum*)
+- **Fim argumentativo**: dá ao v. 1b um rosto: quem restaura sabe que pode cair amanhã. E traduz a "lei de Cristo" como amor que tem ombros
+- **Adicionada em**: 2026-11-13
+
+### Usos
+
+| Data | Sermão/Perícope | Onde entrou | Conexão que justificou |
+|------|------------------|-------------|-----------------------|
+| 2026-11-15 | Gl 6.1-10 — *O custo da amizade* | I.E.3, citado por Lutero | citação escolhida na Fase 6b para Gl 6.1-10; texto conferido na fonte |
+
+---
+
+## [CT-207] Óleo com o vinagre — João Calvino
+
+- **Autor**: João Calvino (1509-1564), reformador de Genebra
+- **Origem**: *Commentaries on the Epistles of Paul to the Galatians and Ephesians*, sobre Gl 6.1-2. Tradução de William Pringle. Edimburgo: Calvin Translation Society, 1854. Conferido em CCEL (https://ccel.org/ccel/calvin/calcom41.iii.viii.i.html), 13 nov. 2026. Conferir a edição brasileira (*Gálatas*, Edições Paracletos/Fiel) antes de citar com página
+- **Tags**: `#Gl6.1` `#Gl6.2` `#restauração` `#mansidão` `#repreensão` `#lei-de-Cristo`
+- **Texto** (tradução livre do inglês):
+  > "Embora não devamos fugir de um testemunho fiel contra o pecado, também não devemos deixar de misturar óleo ao vinagre. [...] O propósito das repreensões piedosas é restaurar aquele que caiu, recolocá-lo na sua condição anterior."
+- **Paráfrase complementar**: o zelo severo demais muitas vezes nasce do orgulho e do desprezo pelos irmãos; ninguém está pronto para corrigir um irmão antes de ter um espírito manso. No v. 2, "lei de Cristo" contrasta com a lei de Moisés: se vocês querem tanto guardar uma lei, Cristo lhes dá uma que vem antes de todas, a da bondade de uns para com os outros
+- **Contexto**: comentário direto a Gl 6.1-2
+- **Fim argumentativo**: sustenta que restaurar é recolocar o caído no lugar (*katartizō*), e que a verdade sem mansidão não é restauração. A paráfrase do v. 2 apoia a ironia da carta: os agitadores queriam a lei de Moisés; Paulo dá a lei de Cristo
+- **Adicionada em**: 2026-11-13
+
+### Usos
+
+| Data | Sermão/Perícope | Onde entrou | Conexão que justificou |
+|------|------------------|-------------|-----------------------|
+| 2026-11-15 | Gl 6.1-10 — *O custo da amizade* | I.D.3, na redação da edição Fiel ("aplicar o óleo depois do vinagre") | citação escolhida na Fase 6b para Gl 6.1-10; texto conferido na fonte |
+
+---
+
+## [CT-208] A lei de Cristo é uma lei de carregar — Bonhoeffer
+
+- **Autor**: Dietrich Bonhoeffer (1906-1945), teólogo luterano alemão, mártir do nazismo
+- **Origem**: *Life Together*, cap. 4 ("Ministry"), seção "The Ministry of Bearing", p. 100-101. A redação conferida é a da tradução de John W. Doberstein (Harper, 1954), citada em *The Christian Quotation of the Day* (https://cqod.blogspot.com/2019/02/bonhoeffer-5-ministry-of-bearing.html), 13 nov. 2026. Edição brasileira: *Vida em comunhão* [editora, ano e página a conferir]
+- **Tags**: `#Gl6.2` `#carregar-fardos` `#lei-de-Cristo` `#comunhão` `#perdão`
+- **Texto** (tradução livre do inglês):
+  > "A lei de Cristo é uma lei de carregar. Carregar significa suportar e sustentar. [...] Só quando é um fardo o outro é de fato um irmão, e não um objeto a ser manipulado. [...] Quem carrega os outros sabe que ele mesmo está sendo carregado."
+- **Contexto**: o quinto dos sete serviços da comunidade em Finkenwalde. Bonhoeffer diz que o pagão contorna os fardos alheios e que o cristão os carrega: a liberdade do outro, as manias dele e o pecado dele
+- **Fim argumentativo**: a primeira frase define a "lei de Cristo" de Gl 6.2. A última responde ao nó "quem carrega quem carrega?" antes da cruz explicá-lo. Não confundir com CT-192 (repreensão), já usada em Pv 27
+- **Adicionada em**: 2026-11-13
+
+### Usos
+
+| Data | Sermão/Perícope | Onde entrou | Conexão que justificou |
+|------|------------------|-------------|-----------------------|
+| 2026-11-15 | Gl 6.1-10 — *O custo da amizade* | II.B.3 (lei de carregar) e Espelho de II ("quem carrega os outros") | citação escolhida na Fase 6b para Gl 6.1-10; texto conferido na fonte |
+
+---
+
+## [CT-209] O orgulho espiritual fala do pecado dos outros — Jonathan Edwards
+
+- **Autor**: Jonathan Edwards (1703-1758), pastor e teólogo puritano americano
+- **Origem**: *Some Thoughts Concerning the Present Revival of Religion in New England* (1742), parte IV, seção I ("Spiritual pride"). In: *The Works of Jonathan Edwards*, ed. Edward Hickman (1834), v. 1, p. 399-400. Conferido em CCEL (https://www.ccel.org/ccel/edwards/works1.ix.v.i.html), 13 nov. 2026. Na edição de Yale, v. 4, ed. C. C. Goen (1972), p. 414-417
+- **Tags**: `#Gl6.1` `#Gl6.4` `#orgulho-espiritual` `#humildade` `#pecado-alheio` `#autoexame`
+- **Texto** (tradução livre do inglês):
+  > "O orgulho espiritual tende a falar dos pecados dos outros [...] com amargura, ou com riso e leviandade, e com ar de desprezo; ao passo que a pura humildade cristã tende a calar sobre eles, ou a falar deles com tristeza e compaixão. [...] O cristão eminentemente humilde tem tanto a fazer em casa, e vê tanto mal no próprio coração, [...] que não tende a se ocupar muito com o coração dos outros."
+- **Contexto**: Edwards trata dos erros que acompanharam o Grande Despertamento. O orgulho espiritual é tão secreto que se conhece melhor pelos frutos
+- **Fim argumentativo**: a primeira frase retrata a queda alheia como espetáculo (v. 1). A segunda é o v. 4 ("examine o seu próprio modo de agir"). **Esta entrada confere a fonte de CT-083 e CT-085**, que estavam como "Álbum de Frases". Atualizar aquelas duas é decisão do Allan
+- **Adicionada em**: 2026-11-13
+
+### Usos
+
+| Data | Sermão/Perícope | Onde entrou | Conexão que justificou |
+|------|------------------|-------------|-----------------------|
+| 2026-11-15 | Gl 6.1-10 — *O custo da amizade* | Espelho de I, sem o nome de Edwards no púlpito | citação escolhida na Fase 6b para Gl 6.1-10; texto conferido na fonte |
+
+---
+
+## [CT-210] O orgulho é essencialmente competitivo — C. S. Lewis
+
+- **Autor**: C. S. Lewis (1898-1963), professor de Oxford e Cambridge, apologista anglicano
+- **Origem**: *Mere Christianity* (1952), livro III, cap. 8 ("The Great Sin"). Localização confirmada em fontes secundárias (C. S. Lewis Institute, que cita a edição Touchstone de 1996, p. 109-112), 13 nov. 2026. Edição brasileira: *Cristianismo puro e simples* (WMF Martins Fontes) [página e redação a conferir]
+- **Tags**: `#Gl6.3` `#Gl6.4` `#Gl5.26` `#orgulho` `#comparação` `#vanglória`
+- **Texto** (tradução livre do inglês):
+  > "O orgulho não sente prazer em ter alguma coisa, só em ter mais do que o vizinho."
+- **Contexto**: no capítulo em que Lewis chama o orgulho de "o grande pecado", ele o define como essencialmente competitivo. É a comparação que nos torna orgulhosos
+- **Fim argumentativo**: explica por que Paulo liga "julga ser alguma coisa" (v. 3) a "gloriar-se [...] em outro" (v. 4): a vanglória só existe por comparação
+- **Adicionada em**: 2026-11-13
+
+### Usos
+
+| Data | Sermão/Perícope | Onde entrou | Conexão que justificou |
+|------|------------------|-------------|-----------------------|
+| 2026-11-15 | Gl 6.1-10 — *O custo da amizade* | II.C.3, [corte], sem o nome de Lewis | citação escolhida na Fase 6b para Gl 6.1-10; texto conferido na fonte |
+
+---
+
+## [CT-211] O preço da amizade — Hugh Black
+
+- **Autor**: Hugh Black (1868-1953), pastor presbiteriano escocês, depois professor no Union Theological Seminary (Nova York)
+- **Origem**: *Friendship*. Nova York: Fleming H. Revell, 1898. Cap. II ("The Culture of Friendship"), cap. VIII ("The Limits of Friendship") e cap. IX ("The Higher Friendship"). Domínio público; conferido no Project Gutenberg, e-book n. 20861 (https://www.gutenberg.org/ebooks/20861), 13 nov. 2026. Citado por Hunter, *Made for friendship*, p. 97
+- **Tags**: `#amizade` `#custo` `#Gl6.5` `#graça` `#Is55.1` `#título-série`
+- **Texto** (tradução livre do inglês):
+  > Cap. II: "Temos poucas amizades porque não estamos dispostos a pagar o preço da amizade."
+  >
+  > Cap. VIII: "Há um fardo que cada homem precisa carregar, e que ninguém pode carregar por ele."
+  >
+  > Cap. IX: "A Amizade mais alta é dada sem dinheiro e sem preço."
+- **Contexto**: a primeira abre o capítulo sobre cultivar a amizade. A segunda está na reflexão sobre o luto e os limites do que um amigo pode fazer. A terceira fecha o livro, sobre a amizade com Cristo, ecoando Is 55.1
+- **Fim argumentativo**: as três frases cabem no sermão como um arco. A primeira dá o título. A segunda é o v. 5. A terceira desata o nó: a amizade com Cristo é de graça, por isso a amizade entre irmãos pode custar
+- **Adicionada em**: 2026-11-13
+
+### Usos
+
+| Data | Sermão/Perícope | Onde entrou | Conexão que justificou |
+|------|------------------|-------------|-----------------------|
+| 2026-11-15 | Gl 6.1-10 — *O custo da amizade* | Introdução, II.E.3 e IV.F.1 (arco do preço) | citação escolhida na Fase 6b para Gl 6.1-10; texto conferido na fonte |
+
+---
+
+## [CT-212] A meritocracia perfeita exclui a graça — Michael Sandel
+
+- **Autor**: Michael J. Sandel (1953-), filósofo político, professor em Harvard
+- **Origem**: *A tirania do mérito*: o que aconteceu com o bem comum? Rio de Janeiro: Civilização Brasileira, 2020, cap. 1 ("Ganhadores e perdedores"). Formulação registrada na ficha TM-01 da skill `biblioteca-cosmovisao-e-cultura` [página a conferir no exemplar]
+- **Tags**: `#Gl6.1` `#Gl6.3-4` `#mérito` `#graça` `#comparação` `#cultura`
+- **Texto**:
+  > "Mas uma meritocracia perfeita exclui todos os sentidos de dádiva e graça. Diminui nossa capacidade de nos enxergar compartilhando uma sina comum."
+- **Contexto**: Sandel diz que a ética do mérito dá arrogância aos vencedores e humilhação aos perdedores. Numa meritocracia perfeita, quem caísse não teria a quem culpar senão a si mesmo
+- **Fim argumentativo**: um filósofo secular admite que a régua do mérito não deixa lugar para quem caiu. Serve ao v. 1 (a cultura não carrega culpados) e aos vv. 3-4 (a mesma régua, para cima e para baixo). Ressalva: para Sandel, "graça" é sorte. O sermão corrige com 1Co 4.7 e Gl 6.14
+- **Adicionada em**: 2026-11-13
+
+### Usos
+
+| Data | Sermão/Perícope | Onde entrou | Conexão que justificou |
+|------|------------------|-------------|-----------------------|
+| 2026-11-15 | Gl 6.1-10 — *O custo da amizade* | I.F.3, sem o nome de Sandel | citação escolhida na Fase 6b para Gl 6.1-10; texto conferido na fonte |
+
+---
+
+## [CT-213] Que fardo carregamos, se não nos pesa? — Jonathan Edwards
+
+- **Autor**: Jonathan Edwards (1703-1758), pastor congregacional e teólogo da Nova Inglaterra
+- **Origem**: *Christian charity: or, the duty of charity to the poor, explained and enforced* (sermão sobre Dt 15.7-11), resposta 3 às objeções. In: *The works of Jonathan Edwards*. Ed. Edward Hickman. London, 1834. v. 2, p. 171. Conferido no CCEL (https://www.ccel.org/ccel/edwards/works2.vi.iv.iv.html), 14 nov. 2026
+- **Tags**: `#Gl6.2` `#carregar-fardos` `#custo` `#generosidade` `#amor-que-custa`
+- **Texto**:
+  > "In many cases, we may, by the rules of the gospel, be obliged to give to others, when we cannot do it without suffering ourselves [...] we should be willing to suffer with him, and to take part of his burden on ourselves; else how is that rule of bearing one another's burdens fulfilled? If we be never obliged to relieve others' burdens, but when we can do it without burdening ourselves, then how do we bear our neighbour's burdens, when we bear no burden at all?"
+  >
+  > Tradução livre: "Em muitos casos, pelas regras do evangelho, podemos ser obrigados a dar aos outros quando não podemos fazê-lo sem sofrer nós mesmos [...] devemos estar dispostos a sofrer com ele e a tomar sobre nós parte do seu fardo; do contrário, como se cumpre aquela regra de levar as cargas uns dos outros? Se nunca somos obrigados a aliviar os fardos dos outros senão quando podemos fazê-lo sem nos sobrecarregar, como levamos as cargas do próximo, se não levamos carga nenhuma?"
+- **Contexto**: Edwards responde à objeção de quem só quer ajudar quando não lhe custa nada, e cita Gl 6.2. Keller usa o trecho em sermão sobre Gl 6.1-2
+- **Fim argumentativo**: mostra que carregar o fardo do irmão, por definição, pesa. O amor que nunca custa nada não cumpre Gl 6.2. Serve ao tema do custo da amizade e ao combate ao "proteja a sua paz"
+- **Adicionada em**: 2026-11-14
+
+### Usos
+
+| Data | Sermão/Perícope | Onde entrou | Conexão que justificou |
+|------|------------------|-------------|-----------------------|
+| 2026-11-15 | Gl 6.1-10 — *O custo da amizade* | II.A.4, em paráfrase e sem o nome de Edwards | a pergunta de Edwards é o custo do v. 2 |
+
+---

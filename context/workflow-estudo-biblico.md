@@ -149,6 +149,92 @@ Apresentar o telos formulado ao usuário. Aguardar validação antes de avançar
 
 ---
 
+## Biblioteca: cruzamento de autores (transversal, Fases 3 a 6c)
+
+**Skill**: `biblioteca-cosmovisao-e-cultura` (em
+`~/.claude/skills/biblioteca-cosmovisao-e-cultura/`). Fichas por capítulo
+de livros e artigos de cosmovisão, cultura, coração e missão, com índices
+cruzados por passagem bíblica, ídolo, narrativa cultural, tema e fase.
+
+**Regra permanente (desde 2026-11-13)**: todo sermão, estudo ou palestra
+passa por esta consulta. Ela não é opcional nem fica para o fim: a
+biblioteca alimenta a reflexão, a contextualização e a aplicação **ao
+longo de todo o sermão**.
+
+**Regra de ordem**: a consulta só começa com o telos validado (Fase 2).
+O texto governa; os autores servem ao telos. Nenhum autor acrescenta ao
+que o texto diz (Permanecer na Linha). Se uma ideia da biblioteca não
+serve ao telos desta perícope, fica de fora, por melhor que seja.
+
+### B.1 Busca cruzada (abre a Fase 3 e se repete nas Fases 4, 5 e 6a)
+
+Fazer sempre as cinco entradas, nesta ordem, e anotar as fichas candidatas:
+
+1. **Passagem**: `cruzamentos/passagens.md`, pela perícope, pelos capítulos
+   vizinhos e pelos textos paralelos levantados na Fase 1
+2. **Ídolo**: `cruzamentos/idolos.md`, pelo ídolo de raiz e pelo de
+   superfície diagnosticados na Fase 3
+3. **Narrativa cultural**: `cruzamentos/narrativas-culturais.md`, pelas
+   BCNs em jogo na Fase 4
+4. **Tema**: `cruzamentos/temas.md`, pelos temas do telos e da lição
+5. **Decisão**: `cheatsheet.md` e `mapa-de-convergencias.md` da skill, para
+   ver onde os autores concordam, onde divergem e qual serve melhor
+
+### B.2 Seleção: o melhor aproveitamento
+
+- **Ler as fichas candidatas antes de escolher.** Nunca decidir pelo título
+- Cruzar pelo menos **dois autores** sobre o mesmo ponto antes de fixar um
+  diagnóstico ou uma aplicação. Quando divergirem, registrar a divergência
+  e dizer que lado o sermão adota e por quê (o critério é o texto)
+- Ficar com **três a seis contribuições**, escolhidas por estes critérios:
+  serve ao telos; é a mais específica para esta perícope; pelo menos uma
+  voz **formadora** dá o pressuposto; o **interlocutor** entra só como
+  diagnóstico cultural, dado ou voz a ouvir e desafiar (Entrar →
+  Desafiar), nunca como solução
+- **Variar**: consultar `estudos/painel-de-autores.md` e evitar repetir o
+  mesmo autor e a mesma ficha dos últimos sermões, salvo se o texto pedir
+
+### B.3 Painel de autores (registro obrigatório no estudo)
+
+Seção "Painel de autores" no `.md` do estudo, aberta na Fase 3 e
+atualizada a cada fase:
+
+| Momento do sermão | Autor e ficha | Contribuição | Uso | Ressalva |
+|---|---|---|---|---|
+| Introdução (o nó) / Explicação / Espelho antes da cruz / Cruz / Depois da cruz / Conclusão | ex.: Keller, DF-02 | uma linha | pressuposto, diagnóstico, ilustração, citação ou implementação | se houver |
+
+Registrar também as fichas lidas e **descartadas**, com o motivo em
+poucas palavras. É o que prova que o cruzamento foi feito.
+
+### B.4 Distribuição ao longo do sermão
+
+Considerar cada momento: o nó da introdução, a explicação de cada ponto,
+o espelho antes da cruz, a cruz, a resposta depois da cruz, a conclusão.
+Nem todo momento precisa de um autor, mas todos precisam ter sido
+considerados. A regra da aplicação reflexiva (6a.1) vale aqui: antes da
+cruz, a biblioteca fornece retratos e perguntas; depois da cruz, o "como".
+
+O sermão é exposição, não resenha. No púlpito, nomear no máximo dois ou
+três autores. Os demais moldam o pensamento e aparecem só em nota de
+rodapé de Fonte.
+
+### B.5 Salvaguardas
+
+- **Fonte**: toda ideia vinda da biblioteca gera nota de Fonte (6c.1) com
+  autor, obra e capítulo. As fichas não têm a paginação das edições
+  impressas: nunca inventar página
+- **Citação direta**: só da seção "Formulações citáveis" e só quando a
+  ficha não marcar "(paráfrase)". Conferir no exemplar impresso antes de
+  publicar
+- **Ressalvas**: ler a seção "Ressalvas" de toda ficha usada. Em
+  interlocutor, ela é parte do uso
+
+### → Em cada PAUSA das Fases 3, 4, 5 e 6a
+
+Apresentar, junto com o conteúdo da fase, o painel de autores atualizado.
+
+---
+
 ## Fase 3: Diagnóstico do Problema
 
 **Pilares**: Adams (problema/lição) + Keller (diagnóstico de ídolos)
@@ -547,14 +633,44 @@ atravessa o texto.
      o veterano de igreja, o jovem do algoritmo, o trabalhador da nota
      4,9);
   3. um **confronto** sem anestesia;
-  4. o **"como"** de Adams — um passo nomeável para a semana;
-  5. **Cristo** como a resposta específica do texto.
+  4. **Cristo** como a resposta específica do texto: o que ele fez
+     primeiro;
+  5. o **"como"** de Adams — um passo nomeável para a semana, dado como
+     resposta à graça ("porque Cristo..., você pode...").
 - A **ilustração principal** do sermão é retomada na aplicação, com
   tempo para assentar (ex.: a corda e o tronco).
 - Público ou tema sem ligação com o telos sai ("pais e mães" num sermão
   sobre justificação), por mais verdadeiro que seja.
 - Uma lista curta de públicos só é aceitável se cada item tiver o mesmo
   peso de um movimento; senão vira "metralhadora".
+
+**3a. Aplicação reflexiva antes da cruz (regra permanente)**
+
+Regra adotada em 2026-11-07, por decisão do Rev. Allan, na revisão do
+sermão de Provérbios 27. Responde à crítica de que a aplicação chega tarde
+sem pôr imperativos antes do evangelho.
+
+- **Antes da cruz, o espelho.** Ao fim ou no meio de cada ponto
+  expositivo, uma aplicação curta (cerca de 30 segundos) que leva o ouvinte
+  a se reconhecer: retratos concretos e perguntas. Nunca um imperativo.
+- **Depois da cruz, a resposta.** As ordens e o "como" ficam na aplicação
+  final, como fruto de um coração que ouviu, creu no evangelho e decide
+  obedecer.
+- **A pergunta é feita antes e respondida depois.** Cada reflexão planta
+  a pergunta que um movimento final retoma. Os retratos de diagnóstico
+  sobem para os pontos, e a aplicação final fica mais curta e vai direto à
+  graça.
+- **Rio, não árvore (Adams).** As reflexões apontam para a mesma doença
+  comum e alimentam o nó. Não são assuntos soltos pendurados em cada
+  ponto.
+- **Três cuidados:**
+  1. Nenhuma pergunta é ordem disfarçada. "Será que você não deveria
+     procurar essa pessoa?" é imperativo. O teste: a única resposta
+     possível é "sou eu".
+  2. Nenhuma reflexão traz alívio antes da hora. O ouvinte fica com o
+     peso e com a fome, e o nó continua aberto.
+  3. O peso precisa de saída: as reflexões são curtas, e a cruz chega sem
+     demora.
 
 **4. Avaliação obrigatória da aplicação**
 - Na 6a (esboço) e de novo antes da Fase 7 (ver 6c.3), avaliar a
@@ -615,6 +731,8 @@ Produzir um esboço completo do sermão com:
   (6a.1)
 - A aplicação é profunda, impactante e confrontadora — em dois ou três
   movimentos —, ou virou lista de públicos? (6a.1)
+- Cada ponto antes da cruz tem uma aplicação reflexiva, sem imperativo,
+  que a aplicação final retoma? (6a.1, 3a)
 
 **Depois da validação do usuário**: qualquer ilustração nova criada nesta
 fase (não vinda do banco) é registrada em `ilustracoes/banco-ilustracoes.md`
@@ -643,7 +761,10 @@ já estabelecidos.
    `citacoes/banco-citacoes.md` por tags relacionadas ao(s) tema(s)
    central(is), ídolo(s) diagnosticado(s) e argumento cristológico. Se
    encontrar entradas aplicáveis, listar candidatas de reuso (respeitando
-   o fim argumentativo registrado).
+   o fim argumentativo registrado). **Em seguida, a biblioteca**: ver a
+   seção "Formulações citáveis" das fichas já registradas no painel de
+   autores (B.3) e as do índice `cruzamentos/fases.md` (Fase 6b), antes
+   de ir à web.
 
 2. **Rodar WebSearch** por citações novas relevantes, priorizando os
    grupos de autores da metodologia (pais da Igreja, puritanos,
@@ -811,6 +932,14 @@ reler o texto inteiro contra a regra 6a.1:
   comum, com a diferenciação crente × incrédulo dentro deles, o "como" e
   Cristo? É profunda, impactante e confrontadora? A ilustração principal
   foi retomada com tempo?
+- **Aplicação reflexiva**: os pontos antes da cruz têm espelho sem
+  imperativo? Alguma pergunta é ordem disfarçada? As perguntas plantadas
+  voltam na aplicação final, depois da cruz?
+- **Biblioteca** (seção B): o painel de autores foi cumprido? Há pelo
+  menos dois autores cruzados? As contribuições estão distribuídas ao
+  longo do sermão, e não só na aplicação final? Algum autor tomou o lugar
+  do texto? Toda ideia da biblioteca tem nota de Fonte, sem página
+  inventada?
 
 Se algum ponto falhar, corrigir antes da pausa e registrar a decisão no
 estudo. **Na pausa**, informar em duas ou três linhas o resultado dessa
@@ -943,6 +1072,13 @@ data, perícope, livro, gênero (Fase 1.1), telos em uma frase (Fase 2.2),
 ídolo/tema central (Fase 3.1), e link para o arquivo do estudo. Isso
 mantém o índice útil para a checagem de coerência (Fase 2.0) em estudos
 futuros.
+
+### 7.6 Registrar o uso da biblioteca
+
+Adicionar uma linha **no topo da tabela** em `estudos/painel-de-autores.md`
+com: data, perícope, fichas usadas (sigla e número) e, em poucas palavras,
+para que serviram. É esse histórico que a seleção (B.2) consulta para
+variar os autores de um sermão para o outro.
 
 ---
 

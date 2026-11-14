@@ -129,6 +129,16 @@ O telos é sempre da **perícope selecionada**, independentemente da série de
 sermões. Cada fase deve servir ao telos — se se desviou, corrigir antes de
 avançar.
 
+### Regra permanente: biblioteca cruzada de autores
+
+Desde 2026-11-13, todo sermão, estudo ou palestra consulta a skill
+`biblioteca-cosmovisao-e-cultura` nas Fases 3 a 6c, conforme a seção B de
+`context/workflow-estudo-biblico.md`: só depois do telos validado; busca
+por passagem, ídolo, narrativa cultural e tema; pelo menos dois autores
+cruzados; formadores dão o pressuposto, interlocutores só o diagnóstico;
+contribuições distribuídas ao longo do sermão, não só no fim; painel de
+autores registrado no estudo e em `estudos/painel-de-autores.md`.
+
 ### Regra permanente: arquitetura de tensão e aplicação
 
 Desde 2026-10-24 (crítica ao sermão de Romanos 3.21-28), todo sermão e
@@ -144,6 +154,11 @@ com avaliação obrigatória na 6c.3:
   três movimentos em torno da doença comum (o ídolo da Fase 3), com a
   diferenciação crente × incrédulo *dentro* deles, o "como" e Cristo —
   avaliados como profundos, impactantes e confrontadores
+- **Aplicação reflexiva antes da cruz** (desde 2026-11-07, sermão de
+  Provérbios 27): nos pontos antes da cruz, só espelho, com retratos e
+  perguntas, sem imperativo. As ordens e o "como" vêm depois da cruz, como
+  resposta ao que Cristo fez primeiro. A pergunta é feita antes e
+  respondida depois
 
 ## Princípios hermenêuticos não-negociáveis
 
@@ -260,6 +275,24 @@ commit/push direto em `main` — só adiciona, nunca remove.
   Cuidados: ler por **aplicabilidade**, nunca alegoria (nada de "Gandalf
   é Cristo"); o texto-fonte não tem paginação — conferir editora e página
   no exemplar impresso antes de nota de Fonte; nunca inventar página
+- `biblioteca-cosmovisao-e-cultura` — biblioteca cruzada de livros e
+  artigos de cosmovisão, cultura, coração e missão (criada em 2026-11-13
+  com `book-to-skill`; fica em
+  `~/.claude/skills/biblioteca-cosmovisao-e-cultura/`, fora do
+  repositório). Fichas por capítulo com seção "No sermão: onde isto
+  serve" e etiquetas; índices gerados por `tools/montar_cruzamentos.py`
+  em `cruzamentos/` (passagem, ídolo, BCN, tema, fase). Autores em dois
+  níveis: **formador** (pressupostos reformados/evangélicos) e
+  **interlocutor** (secular ou outra tradição: só diagnóstico, sempre com
+  ressalvas). Convertidos: Keller (*Deuses falsos*), Lane e Tripp (*Como
+  as pessoas mudam*), J. K. A. Smith (*Você é aquilo que ama*), Schaeffer
+  (*A morte da razão*), Sandel (*A tirania do mérito*) e, desde
+  2026-11-14, 40 artigos de Keller e da Redeemer City to City (RCC, em
+  inglês, com página do artigo); as outras obras estão em `FILA.md`, e a
+  regra de conversão em `MANUTENCAO.md`. Origem
+  dos arquivos: `C:\Users\Allan\Documents\Book-to-skill (demo)`.
+  Cuidados: sem paginação das edições impressas (nunca inventar página);
+  *Deuses falsos* é tradução automática (só paráfrase)
 - `book-to-skill` — converte livros e documentos (PDF, EPUB, DOCX, HTML,
   Markdown, TXT, RTF) em skills estruturadas (frameworks, princípios,
   técnicas, glossário, capítulos sob demanda). Instalada em

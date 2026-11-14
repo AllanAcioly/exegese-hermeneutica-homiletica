@@ -346,9 +346,37 @@ coragem para sair de casa na segunda-feira e encarar o dia: "eu sou
 alguém, porque tenho isso".[^30] Por isso o orgulho não é só falar
 demais de si. É a base em que o coração se apoia.
 
+E esse "isso" muda de pessoa para pessoa. Para um, é o diploma na parede
+ou o nome no crachá. Para outro, é o salário que paga as contas sem
+precisar pedir nada a ninguém. Para outro, o corpo que ainda chama
+atenção, a casa arrumada, os filhos que deram certo, a fama de ser a
+pessoa que resolve. Quase ninguém anuncia isso em voz alta, e muitos
+nem percebem que se apoiam ali. Existe um teste simples: repare no que
+deixaria você sem chão se fosse tirado amanhã. A demissão, o filho que
+se desvia, o diagnóstico, o mais novo que ocupa o seu lugar. Se a perda
+de alguma coisa leva junto a sua identidade, era nela que você se
+gloriava.
+
+Golias é o retrato. A altura, a armadura de bronze, a lança, os anos de
+guerra: era nisso que ele se apoiava para desafiar Israel. Bastou uma
+pedra, e tudo o que o sustentava caiu com ele (1Sm 17.49).
+
 E a resposta de Paulo é seca: "Foi totalmente excluído."[^31] É a imagem
 de uma porta trancada pelo lado de fora. E quem trancou foi Deus, na
 cruz.
+
+Paulo sabia disso por experiência própria. Ele também tinha a sua
+lista: circuncidado ao oitavo dia, da tribo de Benjamim, fariseu,
+irrepreensível quanto à justiça da lei (Fp 3.5-6). Era a base em que
+se apoiava diante de Deus e dos homens. Até o dia em que viu Cristo:
+"Mas o que para mim era lucro, isto considerei perda por causa de
+Cristo" (Fp 3.7). A cruz não arrancou de Paulo a necessidade de se
+gloriar em alguma coisa. Ela trocou o objeto. Era o que Deus já tinha
+dito por Jeremias: "Não se glorie o sábio na sua sabedoria, nem o
+forte, na sua força, nem o rico, nas suas riquezas. Mas aquele que se
+gloria, glorie-se nisto: em me conhecer" (Jr 9.23-24). O orgulho é
+excluído para que o coração tenha, enfim, uma base que não cai com a
+primeira pedra.
 
 O versículo 26 dá a finalidade de tudo: Deus fez isso "a
 fim de que o próprio Deus seja justo e o justificador daquele que tem fé

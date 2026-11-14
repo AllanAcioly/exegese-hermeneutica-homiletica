@@ -6,7 +6,7 @@
 
 ## Antes de subir
 
-- **Tempo-alvo**: 33-36 min. Introdução 5 · I 3 · II 4 · III 6 · IV 5 · V 3 · Clímax 3 · Aplicação 5 · Oração 1.
+- **Tempo-alvo**: 34-37 min. Introdução 5 · I 3 · II 4 · III 6 · IV 5 · V 4 · Clímax 3 · Aplicação 5 · Oração 1.
 - **O fio do sermão**: a pergunta do tribunal (Pv 17.15) é lançada na introdução e volta no fim de cada ponto, até ser respondida no clímax.
 - **Se apertar, cortar nesta ordem**: frase da Baixada → Lutero e o "somente" → CFW I.10 → vaso de Calvino → diagnóstico da autoglória (ponto V). **Proteger o ponto III, o clímax e a aplicação.**
 - **Leitura**: Rm 3.21-31, na Bíblia impressa (NAA). Atenção ao v. 27: "orgulho" / "totalmente excluído".
@@ -182,13 +182,13 @@
 
 ---
 
-## V. A porta trancada do orgulho (vv. 26-27) — 3 min
+## V. A porta trancada do orgulho (vv. 26-27) — 4-5 min
 
 *Só a glória de Deus* — **Para quê?**
 
 - "Onde fica, então, o orgulho?"[^11] — o contar vantagem; aquilo em que me apoio para me sentir alguém.
-- **Keller — Golias**: a palavra vem do campo de batalha. Aquilo de que você se gloria é o que lhe dá coragem para sair de casa na segunda-feira: "sou alguém porque tenho isso". *O orgulho é a base em que o coração se apoia.*
-- "Foi totalmente excluído."[^12] Porta trancada pelo lado de fora — *e quem trancou foi Deus, na cruz.*
+- **Keller — Golias**: palavra do campo de batalha. O que me dá coragem para encarar a segunda-feira: "sou alguém porque tenho isso" — diploma, crachá, salário, filhos. *O orgulho é a base em que o coração se apoia.* **Teste**: o que me deixaria sem chão? Golias: uma pedra, e tudo caiu (1Sm 17.49).
+- "Foi totalmente excluído."[^12] Porta trancada pelo lado de fora — *e quem trancou foi Deus, na cruz.* Paulo: "lucro… perda por causa de Cristo" (Fp 3.7); Jr 9.24 — "glorie-se nisto: em me conhecer".
 
 **A finalidade (v. 26)**: "a fim de que o próprio Deus seja justo e o justificador daquele que tem fé em Jesus." Primeiro Deus mostrando quem ele é; só depois, e por causa disso, nós.
 
@@ -246,20 +246,16 @@
 
 **Fecho**: uma comunidade de pecadores declarados justos, onde ninguém precisa fingir — nem o veterano, nem o recém-chegado.
 
-**Tarefa até sábado, 31 — Dia da Reforma**
-
-1. Ler Rm 3.21-28 todas as manhãs.
-2. Memorizar o v. 24.
-3. Explicar a alguém, em um minuto, o que é ser "justificado gratuitamente".
+**Tarefa até sábado, 31 — Dia da Reforma**: (1) ler Rm 3.21-28 todas as manhãs; (2) memorizar o v. 24; (3) explicar a alguém, em um minuto, o que é ser "justificado gratuitamente".
 
 *[Ao vivo: bênção.]*
 
 ## Oração final (texto completo no sermão)
 
 - Pai justo e justificador: obrigado porque não nos deixaste no banco dos réus.
-- Grava em nós: não há distinção; somos justificados de graça; Cristo é o propiciatório; a fé apenas recebe.
-- Arranca o orgulho, a mania de pagar o que já foi pago e o medo de quem acha que precisa merecer; dá-nos viver como gente livre.
-- Abençoa esta igreja e seus pastores; que pecadores encontrem aqui o "mas agora". Glorifica o teu Filho. Amém.
+- Grava em nós: justificados de graça; Cristo, o propiciatório; a fé apenas recebe.
+- Arranca o orgulho e a mania de pagar o que já foi pago; faz-nos viver livres.
+- Que pecadores encontrem aqui o "mas agora". Glorifica o teu Filho. Amém.
 
 ## Notas
 
