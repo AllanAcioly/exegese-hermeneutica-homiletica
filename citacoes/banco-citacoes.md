@@ -4151,7 +4151,7 @@ Owen — cada voz tem seu peso próprio.
 
 | Data | Sermão/Perícope | Onde entrou | Conexão que justificou |
 |------|------------------|-------------|-----------------------|
-| 2026-11-15 | Gl 6.1-10 — *O custo da amizade* | I.F.3, sem o nome de Sandel | citação escolhida na Fase 6b para Gl 6.1-10; texto conferido na fonte |
+| 2026-11-15 | Gl 6.1-10 — *O custo da amizade* | I.F.3, sem o nome de Sandel (só no primeiro DOCX; saiu na versão _v2, a pedido do Allan) | citação escolhida na Fase 6b para Gl 6.1-10; texto conferido na fonte |
 
 ---
 

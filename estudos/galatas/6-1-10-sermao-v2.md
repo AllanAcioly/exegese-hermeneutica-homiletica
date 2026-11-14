@@ -44,9 +44,9 @@ Pai, tu nos carregaste quando não podíamos dar um passo. Hoje a tua Palavra va
 ## Introdução: o preço da amizade
 
 **1. Queremos amigos, e não queremos o que eles custam**
-- Ninguém aqui é contra a amizade. Todo mundo quer ter amigos. O problema aparece quando a amizade manda a conta.
+- Ninguém aqui é contra a amizade. O problema aparece quando a amizade manda a conta.
 - Dois conselheiros cristãos disseram que temos uma relação de amor e ódio com os relacionamentos: queremos amizades, "no entanto, nós não as queremos".[^1]
-- Há mais de cem anos, o pastor escocês Hugh Black escreveu uma frase que continua atual: "Temos poucas amizades porque não estamos dispostos a pagar o preço da amizade."[^2]
+- Há mais de cem anos, o pastor escocês Hugh Black escreveu: "Temos poucas amizades porque não estamos dispostos a pagar o preço da amizade."[^2]
 
 **2. O que os dois domingos anteriores deixaram**
 - Em João 15, vimos que o Rei nos fez amigos e deu a vida por nós.
@@ -58,12 +58,12 @@ Pai, tu nos carregaste quando não podíamos dar um passo. Hoje a tua Palavra va
   - "O homem não é justificado por obras da lei" (2.16).
   - "Para a liberdade foi que Cristo nos libertou" (5.1).
 - Paulo passou cinco capítulos derrubando quem queria pôr peso nas costas dos cristãos. E termina a carta com uma lista de custos: levantar quem caiu, carregar o peso dos outros, partilhar, não desistir.
-- Repare também que Gálatas 6 nem usa a palavra "amigo". Diz "irmãos" (v. 1) e "família da fé" (v. 10). A amizade daqui é de família. Custa porque é de aliança, e não de consumo.[^3]
+- E Gálatas 6 nem usa a palavra "amigo". Diz "irmãos" (v. 1) e "família da fé" (v. 10). A amizade daqui é de família. Custa porque é de aliança, e não de consumo.[^3]
 
 **4. A pergunta deste domingo**
 - **Se a graça é de graça, por que a amizade custa tanto?** Paulo teria se contradito no fim da carta?
 - Guarde a ideia: **a amizade cristã se prova no peso.** O texto mostra três custos: levantar quem caiu, carregar o peso do irmão e não desistir de semear.
-- O porquê de tudo isso fica para o fim.
+- E por que pagar? A resposta de Paulo está no v. 14: na cruz.
 
 ---
 
@@ -84,7 +84,7 @@ Pai, tu nos carregaste quando não podíamos dar um passo. Hoje a tua Palavra va
 
 **B. Quem levanta: "vocês, que são espirituais"**
 1. *Para quem é este versículo?*
-   - Repare no espaço que Paulo dá a cada um. A queda ocupa uma linha. O resto do versículo, e os quatro versículos seguintes, falam de quem vai levantar.[^10]
+   - Paulo dá uma linha à queda. O resto do versículo, e os quatro versículos seguintes, falam de quem vai levantar.[^10]
    - O problema que preocupa Paulo não é só quem caiu. É quem vai lidar com ele.
 2. *Paulo redefine o que é ser espiritual.*
    - Não é quem tem mais dom, mais experiência ou mais anos de igreja. "Espirituais" não é uma elite, nem é ironia: é todo crente que anda no Espírito (5.25) e tem o fruto dele (5.22-23).[^11]
@@ -143,7 +143,7 @@ Pai, tu nos carregaste quando não podíamos dar um passo. Hoje a tua Palavra va
    - Um filósofo de Harvard mostrou que uma sociedade que mede tudo pelo mérito não sabe o que fazer com quem cai: "uma meritocracia perfeita exclui todos os sentidos de dádiva e graça".[^31]
    - Gálatas 6.1 manda levantar justamente quem caiu por culpa própria.
 4. *A raiz: a vanglória tem duas caras.*
-   - Timothy Keller mostra que a vanglória de 5.26 tem duas caras, e as duas estragam o v. 1.[^32]
+   - Timothy Keller mostra que as duas caras da vanglória de 5.26 estragam o v. 1.[^32]
    - Quem se acha **superior** despreza quem caiu. Apontar o pecado do outro só serve para mostrar como eu pareço bom. É a **dureza**.
    - Quem se acha **inferior** precisa tanto da aprovação do outro que não arrisca falar. É a **covardia**.
    - As duas caras olham para o mesmo lugar: para mim.
@@ -167,10 +167,10 @@ Pai, tu nos carregaste quando não podíamos dar um passo. Hoje a tua Palavra va
    - Depois tudo o que esmaga: o luto, o diagnóstico, o filho difícil, a dívida, a casa em guerra.
 2. *Quem está no banco ao lado.*
    - Em 2024 o Brasil teve 472 mil afastamentos do trabalho por ansiedade, depressão e outros transtornos mentais, o maior número em pelo menos dez anos. Quase dois terços eram mulheres.[^37]
-   - Gente que trabalha, sorri no domingo e carrega sozinha. Ocupada e sozinha: uma solidão lotada.
+   - Gente que trabalha, sorri no domingo e carrega sozinha: uma solidão lotada.
 3. *O carioca sabe carregar na crise.*
    - Na pandemia, no Complexo do Alemão, moradores e coletivos montaram um gabinete de crise e distribuíram milhares de cestas básicas.[^38] Isso é bom. O texto manda: "façamos o bem a todos" (v. 10).
-   - Mas na crise todo mundo carrega a vítima. Repare na ordem do texto: o v. 2 vem logo depois do v. 1. O peso inclui o de quem caiu por culpa própria. E continua depois que a comoção passa.
+   - Mas na crise todo mundo carrega a vítima. No texto, o v. 2 vem logo depois do v. 1. O peso inclui o de quem caiu por culpa própria. E continua depois que a comoção passa.
    - Somos bons em carregar móveis e ruins em carregar gente. A igreja aparece na mudança de casa e some na mudança de vida.
 4. *Carregar pesa.* Um pastor do século 18 perguntou: se só carregamos quando não nos custa nada, que fardo estamos carregando?[^39]
 
@@ -300,7 +300,7 @@ Pai, tu nos carregaste quando não podíamos dar um passo. Hoje a tua Palavra va
    - Barnabé carregou Marcos quando Paulo não quis.
    - Anos depois, Paulo põe Barnabé ao seu lado: "somente eu e Barnabé" (1Co 9.6). E, da prisão, pede: "Encontre Marcos e traga-o junto com você, pois me é útil para o ministério" (2Tm 4.11).
    - **A colheita veio no tempo certo.**[^85]
-5. **[Opcional]** No século 18, na Virgínia, um homem centenário chamado Luke Short se lembrou de um sermão que tinha ouvido na Inglaterra, quando jovem, do pastor John Flavel, e se converteu. A semente tinha esperado mais de oitenta anos.[^86]
+5. **[Opcional]** No século 18, na Virgínia, um homem centenário chamado Luke Short se lembrou de um sermão. Tinha ouvido o pastor John Flavel na Inglaterra, quando jovem. Ali, debaixo de uma cerca viva, ele se converteu. A semente tinha esperado mais de oitenta anos.[^86]
 6. *O custo e a colheita.*
    - Keller faz a conta. Esta vida custa: você liga o coração a gente instável e sofre angústias que poderia ter evitado, perde opções, fica com menos dinheiro.[^87]
    - Mas a colheita vale mais do que a semente. E uma das colheitas é ver gente que nós carregamos começar a carregar os outros.
@@ -337,7 +337,7 @@ Pai, tu nos carregaste quando não podíamos dar um passo. Hoje a tua Palavra va
 **C. O restaurador que não caiu**
 1. Barnabé caiu. Cristo "foi tentado em todas as coisas, à nossa semelhança, mas sem pecado" (Hb 4.15).
    - Ele cumpre o v. 1 inteiro: levanta o caído sem ser vencido pela tentação.
-2. *Veja como ele restaurou Pedro.*
+2. *Como ele restaurou Pedro.*
    - Pedro foi o homem que se achou alguma coisa: "Ainda que o senhor venha a ser um tropeço para todos, nunca o será para mim" (Mt 26.33).
    - Caiu, e negou três vezes. "Então, o Senhor voltou-se e fixou os olhos em Pedro" (Lc 22.61). Foi um olhar, e não um sermão.
    - Depois da ressurreição, junto ao fogo, perguntou três vezes: "Simão, filho de João, você me ama?" A cada resposta, devolveu a função: "Apascente as minhas ovelhas" (Jo 21.17).
@@ -350,7 +350,7 @@ Pai, tu nos carregaste quando não podíamos dar um passo. Hoje a tua Palavra va
 1. Nós, que não somos nada, nos achamos alguma coisa (v. 3).
    - Os discípulos também: logo depois de Jesus anunciar a cruz, no caminho, eles "tinham discutido entre si sobre quem era o maior" (Mc 9.34).
 2. Ele, "mesmo existindo na forma de Deus, não considerou o ser igual a Deus algo que deveria ser retido a qualquer custo. Pelo contrário, ele se esvaziou" (Fp 2.6-7).[^94]
-   - Repare em "a qualquer custo". Ele não segurou a própria glória. Ele pagou o custo.
+   - "A qualquer custo": ele não segurou a própria glória. Ele pagou o custo.
 3. Timothy Keller observa que quem sabe que recebeu tudo por graça fica mais seguro e mais justo; quem acha que mereceu fica assustado e cruel.[^95]
 
 **E. Ele semeou a si mesmo e não desistiu**
@@ -379,7 +379,7 @@ Pai, tu nos carregaste quando não podíamos dar um passo. Hoje a tua Palavra va
 
 ## Aplicação
 
-Agora, e só agora, as ordens. Elas não compram nada: respondem ao que Cristo fez primeiro. As perguntas que ficaram em cada ponto voltam aqui.
+Cristo fez primeiro. Por isso, tudo o que Gálatas 6 manda não compra nada: é resposta, e não preço.
 
 ### Movimento 1: levante quem caiu (v. 1)
 
@@ -420,7 +420,7 @@ Agora, e só agora, as ordens. Elas não compram nada: respondem ao que Cristo f
    - Respeite o v. 5. Ajude o outro a levar o que é dele, sem tirar dele o que é dele.
    - Conte a alguém qual é o seu peso. Hoje eu carrego você; amanhã você me carrega.[^107]
 6. **A você que já carrega demais:**
-   - Repare no que está carregando. Às vezes não é o fardo do irmão. É a tentativa de provar que você vale alguma coisa, ajudando todo mundo. Esse fardo esmaga, e não é seu: a sua salvação já foi carregada.[^108]
+   - Às vezes o que você carrega não é o fardo do irmão. É a tentativa de provar que você vale alguma coisa, ajudando todo mundo. Esse fardo esmaga, e não é seu: a sua salvação já foi carregada.[^108]
    - Até Paulo precisou ser carregado: "Deus, que consola os abatidos, nos consolou com a chegada de Tito" (2Co 7.6). Às vezes você é o Tito; às vezes precisa de um.
    - Os fariseus "atam fardos pesados [...] e os põem sobre os ombros dos outros" (Mt 23.4). Jesus disse: "o meu jugo é suave, e o meu fardo é leve" (Mt 11.30).[^109] A igreja existe também para carregar quem carrega. Pedir ajuda também cumpre a lei de Cristo.
 7. **A você que ainda não crê:** os ídolos pesam e cansam (Is 46.1). Deus é o que carrega (46.4). "Venham a mim todos vocês que estão cansados e sobrecarregados, e eu os aliviarei" (Mt 11.28).
@@ -449,7 +449,7 @@ Agora, e só agora, as ordens. Elas não compram nada: respondem ao que Cristo f
 
 1. Paulo termina a carta mostrando o custo na própria pele: "eu trago no corpo as marcas de Jesus" (6.17).
 2. Ele não mandou ninguém carregar o que ele mesmo não carregava. A uma igreja que o estava rejeitando, escreveu: "meus filhos, por quem, de novo, estou sofrendo as dores de parto, até que Cristo seja formado em vocês" (4.19).[^117]
-3. E lembre do começo da história. "Todos tinham medo dele [...] Mas Barnabé, tomando-o consigo, levou-o aos apóstolos" (At 9.26-27).
+3. E a história de Paulo começou assim: "Todos tinham medo dele [...] Mas Barnabé, tomando-o consigo, levou-o aos apóstolos" (At 9.26-27).
    - Sem aquele "mas", talvez não houvesse esta carta.
    - Alguém carregou Paulo. Alguém carregou você até aqui. Alguém precisa ser carregado por você.
 4. **Quem foi carregado por Cristo carrega o irmão, e não desiste.**

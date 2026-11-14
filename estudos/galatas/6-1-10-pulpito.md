@@ -53,7 +53,7 @@ Oração: pedir ombros para o peso dos irmãos, e que ninguém ouça pensando no
 
 ### B. Quem levanta: "vocês, que são espirituais"
 
-1. **Repare no espaço.** A queda ocupa uma linha. O resto do texto fala de quem vai levantar.
+1. **O espaço.** A queda ocupa uma linha. O resto do texto fala de quem vai levantar.
 2. **Espiritual** não é elite nem ironia: é quem anda no Espírito e tem o fruto (5.22-23).
    - **[corte]** Simeão Estilita: trinta anos no alto de uma coluna. Paulo: espiritualidade no chão, com gente.
 3. **Agostinho**: "Nada prova tanto o homem espiritual quanto o modo como ele trata o pecado alheio: quando pensa mais em libertá-lo do que em insultá-lo, mais em ajudá-lo do que em ofendê-lo."
@@ -276,7 +276,7 @@ Oração: pedir ombros para o peso dos irmãos, e que ninguém ouça pensando no
 
 ## Aplicação [9 min]
 
-*Agora, e só agora, as ordens. Elas respondem ao que Cristo fez primeiro.*
+*Cristo fez primeiro. Tudo o que Gálatas 6 manda é resposta, e não preço.*
 
 ### Movimento 1: levante quem caiu
 
