@@ -1,366 +1,450 @@
-# Isaías 64.1-9 — Esboço (Fase 6a)
+# Isaías 64.1-9 — "Ah! Se fendesses os céus!" — Esboço (Fase 6a, v. 2) + citações (6b)
 
 Série **O Rei Prometido**, 1/6 — 29 nov. 2026, 1º Domingo do Advento
-(vela da esperança). Formato: tópicos e subtópicos, ~35 min. Estudo
-completo: `estudos/isaias/64-1-9.md`.
+(vela da esperança), **com Santa Ceia**. Formato: tópicos e subtópicos,
+~35 min. Estudo completo: `estudos/isaias/64-1-9.md`.
 
-Citações bíblicas conferidas na NAA (Bíblia Online). Comentaristas pela
-página quando há página; o restante ficou marcado no estudo como "a
-conferir".
+**Versão 2 (2026-11-28).** A v. 1 foi refeita depois da crítica do
+Allan:
+- a ideia principal estava longa demais;
+- os pontos não defendiam uma tese;
+- o conjunto era superficial.
 
----
+O modelo é o sermão de Keller sobre o mesmo texto ("How Sin Makes Us
+Convicts", Redeemer, 7 mar. 1999, versão de trabalho em português enviada
+pelo Allan). A versão segue a nova regra permanente 6a.2 de
+`context/workflow-estudo-biblico.md`.
 
-## Triagem
-
-### 1. Ideia principal (o telos em linguagem de sermão)
-
-> **Quando Deus parece longe por causa do nosso pecado, não controle a
-> vida sem ele nem desista de esperar: clame para que ele desça. Ele
-> desceu em Jesus, não para nos consumir, mas para nos purificar, e
-> descerá outra vez.**
-
-O *o quê* (clamar) aparece na introdução. O *como* (como o Deus santo
-desce sem consumir o impuro) fica guardado para o clímax.
-
-### 2. Ideias secundárias que a defendem (filtro: explica, prova ou aplica?)
-
-| Entra no sermão | Vai para nota de rodapé | Fica só no estudo |
-|-----------------|-------------------------|-------------------|
-| O verbo no passado, o "por que ainda não?" (Smith, Motyer) | Versificação hebraica (63.19b) | Estrutura concêntrica de Is 56–66 |
-| O novo Êxodo e o Sinai; "coisas que nem esperávamos" (Oswalt) | Leituras do v. 5b: Oswalt e Motyer × Calvino, Smith e Ogden e Sterk | Debate de data e autoria |
-| Esperar = fé paciente, confiante e expectante (Motyer); esperar é ativo (Oswalt) | Acomodação no "descer" (Calvino) | Is 65.12 como inversão de 64.7 (risco de confundir os rebeldes com quem ora) |
-| As duas persistências eternas, o *ʿôlām* (Motyer) | *mûg* × "entregar" (v. 7) | Mc 1.10: *schizō* × "abrindo" (só em nota) |
-| Imundo, trapo, folha e vento; o motivo que serve a si (Moody, Oswalt) | O v. 6 não é texto-prova antimérito (Calvino) | *pāgaʿ* em 53.6, 12 e 59.16 (ponte nossa; o sermão usa a ideia, não a palavra) |
-| Ninguém invoca, ninguém desperta; as cerimônias fingidas (Calvino) | Moldura imanente (Taylor), com fonte | Moody e o "Monte Sião" (erro) |
-| "Mas agora": Pai, oleiro, obra; as duas imutabilidades (Motyer); a ordem humilhação → adoção (Calvino) | Is 62.1, "não me calarei" (quem fala é discutido) | |
-| A brasa do altar (Is 6, via Oswalt); o Servo-Intercessor (Is 53; Davis) | 2Pe 3.9 (ponte com 06/12) | |
-| Cristo: a pomba sobre o Cordeiro (Davis), o desamparo, o véu, a volta | | |
-| Jacó em Peniel ("Vi Deus face a face, e a minha vida foi salva") | | |
-| Fortuna e Destino → sorte e apostas (só no 2º movimento) | Dados do BC sobre bets (Fonte) | Réveillon em detalhe |
-
-### 3. Ordem
-
-A do texto: os quatro movimentos de 64.1-9 (Fase 1.2, confirmados por
-Smith e por Motyer). **Nenhuma alteração.** Dentro de cada ponto, a ordem
-do ouvinte: o que ele sente → o que o texto diz → o que isso faz nele →
-a volta ao nó.
+Citações bíblicas conferidas na NAA (Bíblia Online). Nenhum termo
+hebraico ou grego no corpo: as formas originais ficam nas notas.
 
 ---
 
-## Esboço
+## O que mudou da v. 1 para a v. 2 (e o que veio de Keller)
 
-### Título (escolher)
+| v. 1 | v. 2 | De onde |
+|------|------|---------|
+| Ideia principal de 40 palavras, que resumia o sermão | **Big Idea de 13 palavras, em forma de tese**, anunciável sem entregar os pontos | Keller ("Você precisa de um Deus irado") |
+| Quatro pontos que eram blocos do texto | **Três pontos que defendem a tese**, na ordem do texto (vv. 1-4, 5-7, 8-9) | Keller (três estrofes = três argumentos) |
+| O nó era "queremos mesmo que Deus desça?", em tom geral | O nó com um **achado**: o povo pede fogo sobre os *outros* e descobre que é ele a folha levada pelo vento | Keller (a ironia entre as estrofes) + Motyer (p. 694, a ironia da face) |
+| Ira de Deus pouco definida | **Definição precisa**: oposição firme ao mal, não mau humor | Keller |
+| Sem a dimensão da justiça no mundo | **Sem um Deus que desce, sobram a espada, o desespero ou o Destino** | Keller (Volf) + nosso (Destino, Is 65.11-12) |
+| Fortuna e Destino reduzidos às apostas | **O Destino como cosmovisão**: o fatalismo carioca, o evangélico e até o "calvinista" | Pedido do Allan + Calvino (*Institutas* I.16.8) |
+| Clímax com três camadas de imagens | Clímax com **a tese de Keller sobre o amor que se ira**, Lewis e a cruz como o Juiz julgado, e a brasa e a pomba | Keller + Lewis + Oswalt + Davis |
+| Conclusão com os 33 mineiros | Conclusão **com a Ceia**: George Herbert, "Amor (III)" | Keller (Herbert) + a Ceia do dia 29 |
+| — | **Lc 9.54-55**: Tiago e João pedem que desça fogo do céu, e Jesus os repreende | Nosso (Escritura interpreta Escritura) |
+| — | **Gn 33.10**: Jacó vê o rosto de Deus e depois o rosto do irmão | Nosso (a ilustração principal aprofundada) |
 
-1. **"Ah! Se fendesses os céus!"**: a frase exata da NAA (v. 1). É forte
-   e litúrgica, mas tem o verbo arcaico. *Recomendado*, porque o sermão
-   ensina o verbo ("fender" = rasgar).
-2. **"Quando o céu parece fechado"**: sai da experiência do ouvinte e é
-   claro para os visitantes.
+**O que não veio de Keller**:
+- a moldura da série dele (pecado), porque o telos é o de Is 64.1-9;
+- a ilustração pessoal de Watergate;
+- Nova York;
+- Is 65.17-18 como texto lido, que entra só como eco.
 
-Subtítulo de série (eco): *O Rei Prometido · 1º Domingo do Advento*.
+**O telos continua o validado**: clamar para que Deus desça, confessando
+e apoiado no que ele é. A tese de Keller sobre a ira serve ao telos dentro
+dos pontos II e III e não o substitui.
 
-### Introdução (~4 min)
+---
 
-1. **O que todo mundo sente** (conflito interno, a pergunta do ouvinte):
-   - "Por que Deus não faz alguma coisa?" Citar Motyer: "por que ele não
-     fez algo para controlar o mal, para mudar as circunstâncias e as
-     pessoas, para resgatar os seus — em vez de, como parece, não ter
-     feito nada!" (*O comentário de Isaías*, p. 693).
-   - **Imagem**: o céu como um teto costurado por dentro, ou uma cortina
-     fechada (Ogden e Sterk; Smith). Oramos para cima e parece que nada
-     atravessa.
-   - **O calendário denuncia**: as luzes de Natal subiram em novembro, a
-     cultura pula a espera. O Advento existe para ensinar a esperar.
-2. **O texto dá voz a esse grito**: uma oração que o próprio Deus pôs na
-   boca do seu povo ("pré-aprovada", Ortlund). Leitura de **Is 64.1-9**.
-3. **O nó (o problema, não a solução)**:
-   - O povo pede: "desce!". Mas olhe o que acontece quando Deus desce:
-     fogo que acende gravetos, água que ferve, montes que tremem (vv. 1-3).
-   - E quem pede se descreve como "imundo" e "trapo" (v. 6).
-   - **Pergunta**: *queremos mesmo que Deus desça? Se o Deus santo
-     atender a oração e descer a um povo impuro, o que acontece conosco?*
-     O próprio texto pergunta: **"como, então, seremos salvos?"** (v. 5).
-4. **A ideia principal (só o *o quê*)**: o texto nos ensina a clamar para
-   que ele desça. *Como* isso pode ser boa notícia para gente como nós é o
-   que vamos descobrir no caminho.
+## Big Idea
 
-### I. "Ah! Se fendesses os céus e descesses!": o grito do "por que ainda não?" (vv. 1-3) (~5 min)
+> **Você precisa que Deus rasgue os céus — e deveria tremer com isso.**
 
-1. **Um grito que não cabe em frase arrumada**
-   - "Ah!" é partícula de anseio. Calvino: quando "apertando-nos
-     duramente as angústias, não encontramos numa fala simples o que
-     corresponda ao nosso afeto".
-   - O verbo está no passado: "Ah, se tivesses rasgado…!" (Motyer, Smith).
-     É o desejo de algo que já devia ter acontecido. **É a oração do "por
-     que ainda não?"**
-   - *Nota Hebraico*: *qāraʿ*, rasgar como se rasga a roupa no luto (Jl
-     2.13). O povo que rasgaria as vestes pede que Deus rasgue o céu.
-2. **O pedido de um novo Êxodo**
-   - "Desceste, e os montes tremeram" (v. 3): o Sinai (Êx 19.18) e o "desci
-     a fim de livrá-lo" (Êx 3.8). O povo não pede novidade. Pede que Deus
-     seja de novo quem foi (Calvino, v. 4).
-   - "Coisas terríveis, que nós nem esperávamos" (v. 3): da primeira vez
-     ninguém sabia o bastante para esperar, e ele veio assim mesmo
-     (Oswalt). **Ele sempre ultrapassa as expectativas** (Motyer, p. 693).
-3. **Aplicação tecida: o que nos assusta na descida de Deus**
-   - Oswalt: os prodígios revelaram um poder "não acessível ao seu
-     controle. Isto é sempre amedrontante para nós humanos, que acima de
-     tudo mais não queremos perder o controle de nossas vidas".
-   - Pedimos que Deus aja, mas do nosso jeito, no nosso tempo, sob a nossa
-     gestão. É o **primeiro rosto** do coração que se acostumou à ausência
-     dele: o controle.
-4. **Volta ao nó**: *reparou no fogo? "Como quando o fogo acende os
-   gravetos" (v. 2). Fogo que desce sobre quem?*
+**Como anunciar sem entregar os pontos** (introdução): "Hoje vou tentar
+convencer vocês de duas coisas que parecem não combinar. Primeiro, que
+vocês precisam, desesperadamente, que Deus desça. Segundo, que vocês
+deveriam tremer só de pensar nisso. E este texto, uma oração que Deus
+mesmo pôs na boca do seu povo, vai nos levar a um lugar onde as duas
+coisas cabem juntas."
 
-### II. "Deus… que trabalha para aquele que nele espera": o único que vale a espera (vv. 4-5a) (~4 min)
+**Teste de argumento (6a.2)**: lida só com os títulos, a tese fica de pé.
+- I. **Você precisa que ele desça**: sem isso, sobram a espada, o
+  desespero ou o Destino.
+- II. **E deveria tremer**: quando ele desce, o fogo começa por quem
+  pediu.
+- III. **Mas pode pedir**: porque quem desce é Pai, e em Jesus o fogo
+  caiu sobre ele.
 
-1. **Não há outro como ele** (v. 4)
-   - Não é o poder de abalar montes que o distingue dos deuses (Oswalt). É
-     que ele é **Salvador** e age por quem espera.
-   - Calvino: os ídolos, "dos quais os homens supersticiosos julgam obter
-     todos os bens", "não podem aproveitar nem prejudicar".
-   - Paulo cita este versículo: "Nem olhos viram, nem ouvidos ouviram…"
-     (1Co 2.9). O maior "nunca visto" é Cristo oferecido no evangelho
-     (Calvino).
-2. **O que é esperar**
-   - *Nota Hebraico*: *ḥākâ* e *qāwâ* = "exercitar uma fé paciente,
-     confiante e expectante" (Motyer, p. 693). É uma atitude habitual.
-   - Esperar é ativo, é "devoção à pessoa" (v. 5a; Motyer, p. 694).
-     Calvino: "Lembrar-se de Deus é ser de tal modo atraído pela suave
-     memória dele que nada mais desejemos".
-   - Isaías viveu isso: "Esperarei no Senhor, que esconde o seu rosto da
-     casa de Jacó" (Is 8.17). E a surpresa: "o Senhor espera, para ter
-     misericórdia de vocês" (Is 30.18). **Deus também espera.**
-3. **Aplicação tecida: o segundo rosto, a resignação**
-   - O oposto de esperar não é só pressa, é desistir: "não crio
-     expectativa para não me decepcionar".
-   - Oswalt: esperar "é continuar crendo e esperando quando todos os demais
-     já desistiram".
-4. **Volta ao nó**: *mas o v. 5 diz a quem ele vai ao encontro: "daquele
-   que com alegria pratica a justiça… daqueles que se lembram de ti". E
-   nós?*
+---
 
-### III. "Como, então, seremos salvos?": o choque de rumos (vv. 5b-7) (~6 min)
+## Introdução (~4 min)
 
-1. **Duas persistências em rota de colisão**
-   - "Eis que te iraste, porque pecamos. Por muito tempo temos pecado"
-     (v. 5).
-   - *Nota Hebraico*: "desde a antiguidade" (v. 4) e "por muito tempo" (v.
-     5) são a mesma palavra, *ʿôlām*. "Da mesma maneira como Deus prossegue
-     'para sempre', também o faz nosso pecado!" (Motyer, p. 693).
-   - E pecamos sabendo: "estávamos determinados a continuar pecando apesar
-     de sua ira certa" (Motyer, p. 694). Isso confronta o crente veterano.
-2. **O retrato que o próprio povo faz de si** (v. 6), com quatro imagens:
-   - **Imundo**: o grito do leproso, "Impuro! Impuro!" (Lv 13.45). O
-     impuro não entra na presença de Deus (*Faithlife*).
-   - **Trapo**: até os atos de justiça, porque o motivo serve a si mesmo, e
-     não ao "supremo amor de Deus" (Moody, p. 121-122; Dt 6.5). *Nota de
-     Aprofundamento*: Calvino adverte que o versículo não é texto-prova
-     contra o mérito, mas a confissão de um povo sob a ira.
-   - **Folha que murcha** e **vento que arrasta**: "o espírito humano se
-     torna cativo de seus pecados" (Oswalt).
-   - "**Todos nós**", duas vezes: ninguém se esconde atrás da própria
-     justiça, nem o profeta (Oswalt).
-3. **O sintoma mais grave: ninguém chama** (v. 7)
+1. **A objeção, antes da tese** (como Keller):
+   - Ninguém hoje quer um Deus que "desce". Queremos um Deus que *ajuda*
+     sem interferir, que consola sem julgar e que está por perto sem
+     incomodar.
+   - Mas, no fim de novembro, a mesma cidade que não quer um Deus que
+     interfere já acendeu as luzes de Natal. Celebra a chegada de alguém
+     sem esperar ninguém.
+2. **A pergunta honesta**: e quando a vida desaba? Motyer dá voz a ela:
+   "por que ele não fez algo para controlar o mal, para mudar as
+   circunstâncias e as pessoas, para resgatar os seus — em vez de, como
+   parece, não ter feito nada!" (MOTYER, *O comentário de Isaías*, p.
+   693).
+3. **O texto**: uma oração que Deus mesmo deu ao seu povo, já sabendo do
+   que ele iria precisar (Motyer, p. 697; Ortlund: "pré-aprovada"). Ler
+   Is 64.1-9.
+4. **A Big Idea**, anunciada como acima.
+
+---
+
+## I. Você precisa que ele desça: sem um Deus que desce, sobram a espada, o desespero ou o Destino (vv. 1-4)
+
+**Achado do ponto**:
+- "Ah!" está no passado: é o grito de quem acha que Deus já devia ter
+  vindo.
+- E o pedido é por **justiça contra os adversários** (v. 2), e não por
+  consolo.
+
+1. **O grito atrasado**
+   - "Ah! Se fendesses os céus e descesses!" No original, o verbo olha
+     para trás: *ah, se já tivesses rasgado!* (Motyer, p. 692; Smith).
+     *Nota Hebraico.*
+   - Rasgar é o verbo do luto: quem rasgaria as próprias roupas pede que
+     Deus rasgue o céu (cf. Jl 2.13). *Nota.*
+   - Calvino: o povo irrompe "num voto mais ardente", porque "não
+     encontramos numa fala simples o que corresponda ao nosso afeto".
+2. **O que eles pedem: um Deus que acerte as contas**
+   - "Para fazeres notório o teu nome aos teus adversários, e para que as
+     nações tremam diante de ti!" (v. 2). É o Sinai de novo (v. 3; Êx
+     19.18): fogo, montes tremendo, inimigos desfeitos.
+   - **Definição** (Keller): a ira de Deus não é mau humor nem ego
+     ferido. É **oposição firme, constante e incorruptível ao mal**.
+     Nenhuma conta fica sem acerto.
+3. **Por que você precisa disso**, o argumento de Volf
+   - Miroslav Volf, croata que viu a guerra nos Bálcãs, escreveu que "a
+     prática da não violência exige a crença na vingança divina". E
+     acrescentou: é preciso "a tranquilidade de um lar de subúrbio" para
+     nascer a tese de que Deus se recusa a julgar. "Numa terra devastada,
+     encharcada do sangue de inocentes, ela invariavelmente morrerá."
+     (VOLF, *Exclusão e abraço*; tradução nossa, ver 6b.)
+   - **No Rio**: perto de um terço da Região Metropolitana vive sob
+     controle ou influência de grupos armados (*nota Fonte*: Mapa
+     Histórico dos Grupos Armados, GENI/UFF e Instituto Fogo Cruzado).
+     Diga a quem enterrou um filho atingido por bala perdida que Deus não
+     julga.
+   - **Sem um Deus que desce, só restam três saídas**:
+     1. **a espada**: fazer justiça com as próprias mãos;
+     2. **o desespero**: concluir que nada nunca será acertado;
+     3. **o Destino**: dizer que "estava escrito".
+4. **O Destino: o deus que nunca desce** (achado de Is 65.11-12, com o
+   aperto pedido pelo Allan)
+   - Isaías conhecia a alternativa. Os que se afastavam de Deus preparavam
+     "uma mesa para a deusa Fortuna" e misturavam "vinho para o deus
+     Destino". E Deus responde com um jogo de palavras amargo: "eu os
+     destinarei à espada" (Is 65.11-12). *Nota*: no original, "Destino" e
+     "destinarei" vêm da mesma raiz (Moody, p. 122).
+   - **O Destino hoje não é só aposta**. É toda forma de trocar o Deus que
+     desce por uma força sem rosto:
+     - **o carioca** diz "era a hora dele", "tava escrito", "deixa a vida
+       me levar";
+     - **o jovem** consulta o mapa astral antes de namorar e "manifesta"
+       para o universo;
+     - **o evangélico** "determina" e "decreta". Isso é o Destino com
+       vocabulário cristão, e a técnica no lugar da súplica;
+     - e, mais perto de nós, **o presbiteriano** às vezes transforma a
+       soberania de Deus em fatalismo: "Deus já decidiu, então para que
+       orar?". Calvino recusou exatamente isso: chamar a providência de
+       "destino dos estoicos" é caluniá-la (*Institutas* I.16.8, *nota
+       Fonte*). A Confissão de Westminster ensina que Deus, na sua
+       providência, usa meios (CFW V.3), e a oração é um deles.
+   - **O contraste do v. 4**: "não se viu Deus além de ti, **que trabalha
+     para aquele que nele espera**". O Destino não trabalha para ninguém,
+     só acontece. Não tem rosto, não ouve um "Ah!". Nenhuma estrela sabe o
+     seu nome.
+   - O que distingue o Deus verdadeiro dos deuses não é o poder de abalar
+     montes. É que **ele é Salvador** (Oswalt).
+5. **Volta ao nó**: *então peça que ele desça. Mas antes repare no fogo:
+   "como quando o fogo acende os gravetos" (v. 2). O fogo vai cair sobre
+   quem?*
+
+---
+
+## II. E deveria tremer: quando Deus desce, o fogo começa por quem pediu (vv. 5-7)
+
+**Achado do ponto**:
+- A **ironia entre as estrofes** (Keller; Motyer, p. 694). Nos vv. 1-3, o
+  povo pede que Deus desça e queime os inimigos como gravetos. Nos vv. 6-7,
+  quem murcha "como a folha" e é levado "como um vento" é o próprio povo.
+- O fogo que pediram para os outros chegou primeiro à casa deles: "chegou
+  o tempo de começar o juízo pela casa de Deus" (1Pe 4.17).
+
+1. **Os discípulos já fizeram este pedido** (Lc 9.51-56)
+   - Jesus a caminho de Jerusalém, e uma aldeia samaritana o recusa.
+     Tiago e João: "Senhor, quer que mandemos descer fogo do céu para os
+     consumir?" (Lc 9.54). "Mas Jesus, voltando-se, os repreendeu" (v.
+     55).
+   - Eles queriam Is 64.1-2 sobre os outros. Jesus ia para Jerusalém, para
+     receber o fogo ele mesmo (v. 51).
+2. **As duas tribos que pedem fogo** (Keller, transposto para o Brasil)
+   - O "cidadão de bem" religioso e o progressista "do lado certo da
+     história" parecem opostos. Mas os dois oram o mesmo v. 1: *desce,
+     Senhor, sobre aqueles ali*.
+   - O nosso país passou os últimos anos rezando contra o outro lado. A
+     IPE fez um ano de seminários sobre política, Estado, democracia e
+     nacionalismo. Esta é a pergunta que fica: **em qual dos lados você
+     pede fogo?**
+   - Keller: religiosos e irreligiosos dizem a mesma coisa: "se todo mundo
+     fosse como eu, o mundo não estaria em crise".
+3. **Duas persistências em rota de colisão** (v. 5)
+   - "Eis que te iraste, porque pecamos. Por muito tempo temos pecado".
+   - No original, "desde a antiguidade" (v. 4) e "por muito tempo" (v. 5)
+     são a mesma palavra. Deus persiste para sempre em ser quem é, e nós
+     persistimos para sempre no pecado (Motyer, p. 693). *Nota Hebraico.*
+   - E pecamos sabendo: "estávamos determinados a continuar pecando
+     apesar de sua ira certa" (Motyer, p. 694).
+4. **O que o fogo encontra em nós** (v. 6)
+   - **Imundo**: o grito do leproso, que não podia entrar na presença de
+     Deus (Lv 13.45-46).
+   - **Trapo**: não diz "nossos pecados são trapo". Diz "**todas as nossas
+     justiças**". Como pode o bem cheirar mal?
+   - **Pelo motivo** (Keller; Moody, p. 121-122). Faço o mal para ser meu
+     próprio senhor. Faço o bem para ser meu próprio salvador e pôr Deus
+     em dívida comigo.
+   - Teste de Keller: "Eu vivi uma vida tão boa… por que a minha vida vai
+     tão mal?" Por que você estava sendo bom?
+   - *Nota de Aprofundamento*: Calvino adverte que o versículo não é uma
+     tese abstrata sobre o mérito. É a confissão de um povo sob a ira, e é
+     isso que o torna mais cortante.
+   - **Folha e vento**: o pecado não é só o que fazemos. É o vento que nos
+     leva para onde não queremos (Oswalt).
+5. **O sintoma mais grave: ninguém chama** (v. 7)
    - "Não há ninguém que invoque o teu nome, que se disponha a apegar-se a
      ti."
-   - Motyer: "a vida sem uma relação viva com Deus não se equipara nem
-     mesmo a estar meio desperto" (p. 695).
    - Calvino, para a igreja que funciona: "as orações e os votos sempre
      estiveram em uso; mas, porque o coração estava afastado, ele tem por
      nada todas as cerimônias fingidas".
-   - E Deus "esconde o rosto", que é a sentença da aliança (Dt 31.17-18).
-4. **O nó apertado ao máximo**
-   - O círculo vicioso de Oswalt: "Não podemos fazer justiça até que Deus
-     nos capacite, porém Deus não pode operar em nossas vidas até que
-     façamos justiça."
+   - E o veredito: "escondes de nós o teu rosto" (cf. Dt 31.17-18).
+6. **O nó apertado ao máximo**
+   - "Como, então, seremos salvos?" (v. 5).
+   - Oswalt: não fazemos justiça até que Deus nos capacite, e Deus não age
+     até que façamos justiça. É um círculo vicioso.
    - Davis: "não fosse pelo sangue de Jesus, todos nós seríamos a lenha
-     que se inflamaria; seríamos a água que ferveria."
-   - *Precisamos que ele desça, e a descida dele nos consumiria.*
+     que se inflamaria".
+   - **Precisamos que ele desça, e seríamos os primeiros a queimar.**
 
-### IV. "Mas agora, Senhor, tu és o nosso Pai": o Deus que desce para purificar (vv. 8-9). CLÍMAX (~8 min)
+---
 
-1. **A virada sem nada novo do nosso lado**
-   - "Mas agora" (v. 8): entre o v. 7 e o v. 8 o povo não melhorou. Só
-     mudou para quem ele olha.
-   - **Pai, oleiro, obra das mãos**: "um relacionamento de descanso no
-     amor divino, na soberania e no cuidado" (Motyer, p. 696).
-   - **As duas imutabilidades**: Deus é "imutável em suas exigências… e
-     igualmente imutável em graça e misericórdia" (Motyer, p. 695).
-   - **A ordem importa** (Calvino): primeiro abatidos, depois o penhor da
-     adoção, "também nas coisas extremas".
-   - "Todos nós somos o teu povo" (v. 9): o argumento de Moisés no bezerro
-     de ouro (Êx 32.11). Não alegam méritos: refugiam-se "na aliança
-     gratuita… o certo e único asilo dos piedosos" (Calvino).
-2. **Isaías já sabia que o fogo pode purificar**
-   - O "homem de lábios impuros" viu o Rei e não morreu. Uma brasa "que
-     havia tirado do **altar**" tocou a sua boca: "A sua iniquidade foi
-     tirada" (Is 6.5-7, via Oswalt).
-   - **O fogo de Deus ou consome ou purifica, e o que decide é o altar.**
-   - E onde ninguém intercedia (59.16), o Servo levou "a iniquidade de
-     todos nós" e "pelos transgressores intercedeu" (53.6, 12).
-3. **Os céus se rasgaram, e veio uma pomba** (o nó desatado em Cristo)
-   - No batismo, "os céus se abrindo" (Mc 1.10; *nota Grego*: *schizō*,
-     rasgar). Davis: "em vez de um Deus aterrador que lançasse raios…, uma
-     pomba desceu serenamente e pousou sobre Jesus, o Cordeiro de Deus!"
-   - O fogo não foi cancelado, foi **desviado para o Cordeiro**:
+## III. Mas pode pedir: porque o Deus que desce é Pai, e em Jesus o fogo caiu sobre ele (vv. 8-9). CLÍMAX
+
+**Achado do ponto**:
+- O texto **não usa a paternidade para anular a ira**. Não diz "és Pai,
+  então não te ires". Diz "Não te enfureças **tanto**… nem te lembres
+  **para sempre**" (v. 9).
+- **A ira é pressuposta; o amor a explica e pede que ela tenha fim**
+  (Keller).
+
+1. **"Mas agora"**: nada mudou do nosso lado (v. 8)
+   - Entre o v. 7 e o v. 8 o povo não melhorou. Mudou só para quem ele
+     olha: "tu és o nosso Pai. Nós somos o barro, e tu és o nosso oleiro".
+   - Calvino sobre a ordem: primeiro abatidos e "quase esmagados". Depois,
+     "quando se insinua o desespero", agarrar o penhor da adoção.
+   - "Todos nós somos o teu povo" (v. 9) é o argumento de Moisés diante
+     do bezerro de ouro (Êx 32.11). Eles não alegam méritos. Refugiam-se
+     na aliança, "o certo e único asilo dos piedosos" (Calvino).
+2. **O amor que se ira** (Keller e Lewis)
+   - Pai e artista (oleiro): os dois se iram, justamente porque amam.
+   - C. S. Lewis escreveu, sem pensar em Is 64, a frase que o explica: o
+     Deus que temos não é "uma benevolência senil", mas "o próprio fogo
+     consumidor, o Amor que fez os mundos, persistente como o amor do
+     artista por sua obra… como o amor de um pai por um filho" (LEWIS, *O
+     problema do sofrimento*, cap. 3; tradução nossa, ver 6b).
+     **Artista e obra, pai e filho: Is 64.8.**
+   - Keller: **o oposto do amor não é a ira, é a indiferença**. Lewis: a
+     ira "é o fluido que o amor sangra quando você o corta" (*Cartas a
+     Malcolm*, carta 18).
+   - Um Deus que olha para o Rio e não se ira não é Pai.
+   - **As duas constâncias** (Motyer, p. 695): Deus é "imutável em suas
+     exigências" e "igualmente imutável em graça e misericórdia". A
+     pergunta é como as duas cabem juntas.
+3. **Isaías já tinha visto o fogo que não consome** (Is 6.5-7)
+   - O "homem de lábios impuros" viu o Rei e não morreu. Uma brasa
+     "**que havia tirado do altar**" tocou a sua boca: "A sua iniquidade
+     foi tirada" (via Oswalt).
+   - **O fogo de Deus consome ou purifica. O que decide é o altar.**
+   - E onde ninguém intercedia, o Servo levou "a iniquidade de todos nós"
+     e "pelos transgressores intercedeu" (Is 53.6, 12).
+4. **Os céus se rasgaram, e veio uma pomba**: o nó desatado em Cristo
+   - No batismo, os céus se rasgam (Mc 1.10; *nota Grego*: a NAA traduz
+     "se abrindo"). "Em vez de um Deus aterrador que lançasse raios…,
+     uma pomba desceu serenamente e pousou sobre Jesus, o Cordeiro de
+     Deus!" (DAVIS, p. 372).
+   - O fogo não foi cancelado, **foi desviado para o Cordeiro**:
      - trevas ao meio-dia, e "Deus meu, Deus meu, por que me desamparaste?"
-       (Mc 15.34). O rosto escondido do v. 7 caiu sobre o Filho;
+       (Mc 15.33-34). O rosto escondido do v. 7 se escondeu do Filho;
      - "o véu do santuário se rasgou… de alto a baixo" (Mc 15.38);
-     - "não poupou o seu próprio Filho, mas por todos nós o entregou" (Rm
-       8.32). É o mesmo "todos nós" de Is 64.6.
-   - Ele **tocou** o imundo: "Quero, sim. Fique limpo!" (Mc 1.41).
-   - E o "tu és o nosso Pai" vira **adoção**: "Deus enviou o Espírito de seu
-     Filho ao nosso coração, e esse Espírito clama: 'Aba, Pai!'" (Gl 4.6).
-     O Espírito põe em nós o clamor do v. 8 (Calvino).
-4. **Ele descerá outra vez**
-   - "Verão o Filho do Homem vindo nas nuvens, com grande poder e glória"
-     (Mc 13.26). Então os montes tremerão de verdade, e os que são dele não
-     serão consumidos, porque já foram purificados.
+     - **o Juiz foi julgado** (Keller). "Não poupou o seu próprio Filho,
+       mas por todos nós o entregou" (Rm 8.32). É o mesmo "todos nós" de
+       Is 64.6.
+   - Ele tocou o imundo: "Quero, sim. Fique limpo!" (Mc 1.41). E o "tu és
+     o nosso Pai" virou adoção: o Espírito clama em nós "Aba, Pai!" (Gl
+     4.6).
+5. **A pergunta de Keller**, dirigida ao coração:
+   - "Você crê num Deus de ira? Não, creio num Deus de amor. Então quanto
+     custou ao seu deus amar você?"
+   - **Quem tira a ira de Deus não sabe o preço que ele pagou e nunca se
+     sente amado de verdade.**
+6. **Ele descerá de novo**: "Verão o Filho do Homem vindo nas nuvens,
+   com grande poder e glória" (Mc 13.26). Os montes vão tremer de verdade,
+   e os que são dele não serão consumidos.
    - **Frase do clímax**: *o nó não se desata porque ficamos limpos para
      suportar a descida de Deus. Ele se desata porque o Deus que desce nos
      limpa.*
 
-### Aplicação em profundidade: dois movimentos em torno da doença comum (~6 min)
+---
 
-**Doença comum** (Fase 3): *acostumar-se com a ausência de Deus*, com
-dois rostos.
+## Aplicação em profundidade: dois movimentos (~6 min)
 
-**Ilustração principal, retomada nos dois movimentos: Jacó em Peniel**
-(Gn 32.22-31):
-- A cena: Jacó sozinho, à noite, com medo do que vinha (32.11). "Um
-  homem lutava com ele."
-- Jacó não solta: "Não o deixarei ir se você não me abençoar" (32.26). Ele
-  se agarra a Deus, como o v. 7 diz que ninguém fazia (Oswalt).
-- Antes da bênção, ele precisa dizer o próprio nome, "Jacó", que quer
-  dizer enganador (32.27). É confissão antes da bênção.
-- Sai mancando, e diz: "Vi Deus face a face, e a minha vida foi salva"
+**Doença comum**: *substituir o Deus que desce* por um juiz próprio
+(controle) ou por um céu fechado (resignação e Destino).
+
+**Ilustração principal: Jacó** (Gn 32–33), retomada nos dois movimentos:
+- Sozinho à noite, com medo do irmão que tinha enganado (32.11), luta com
+  "um homem" e não solta: "Não o deixarei ir se você não me abençoar"
+  (32.26).
+- Antes da bênção, confessa o próprio nome: Jacó (32.27).
+- Sai mancando: "**Vi Deus face a face, e a minha vida foi salva**"
   (32.30). Viu a face de Deus e não morreu: é o nó de Is 64 em miniatura.
-- Ironia de 63.16: "Israel não nos reconhece". O patriarca que se agarrou
-  a Deus não reconheceria os seus filhos, que não se agarravam.
+- No dia seguinte, o irmão que ele temia corre e o abraça, e Jacó diz:
+  "**ver o seu rosto é como contemplar o semblante de Deus**" (33.4, 10).
+- Ironia de Is 63.16: "Israel não nos reconhece". O patriarca que se
+  agarrou a Deus não reconheceria os filhos que já não se agarram.
 
-**Movimento 1: do controle ao clamor ("não preciso que ele desça")**
-1. *Pergunta de entrada*: quando foi a última vez que você pediu a Deus
-   uma coisa que só ele pode fazer?
+**Movimento 1: pare de pedir fogo para os outros (o juiz em você)**
+1. *Pergunta de entrada*: sobre quem você tem pedido, no fundo, que Deus
+   desça com fogo?
 2. *Retratos*:
-   - o veterano ativo, cuja agenda de igreja roda sem oração;
-   - o profissional que "dá conta" e se fabrica como oleiro de si mesmo;
-   - a igreja que cresce e mede a saúde pela programação. É o primeiro
-     Advento da IPE como igreja organizada.
-3. *Confronto*: a autonomia termina em servidão. "Haviam imaginado que
-   seriam independentes… descobriram uma servidão pior" (Oswalt). Calvino:
-   é possível ter reuniões de oração e não invocar o nome.
+   - o irmão de igreja que nunca perdoou outro irmão;
+   - o filho que ainda acerta contas com o pai em silêncio;
+   - o militante, de qualquer lado, que ora contra o adversário;
+   - o veterano que olha para os membros novos como quem olha a aldeia
+     samaritana.
+3. *Confronto* (Keller): sem um Juiz, você não consegue perdoar, porque
+   fica com o cargo dele. "Não façam justiça com as próprias mãos, mas
+   deem lugar à ira de Deus" (Rm 12.19).
+   - Quem crê que Deus acerta as contas pode largar a espada.
+   - Quem descobriu que é a folha do v. 6 não consegue mais olhar ninguém
+     de cima.
 4. *Como*:
-   - escolha **uma ruína** e ore por ela todos os dias do Advento com as
-     palavras do texto ("Ah! Se fendesses os céus…") e o refrão do Sl 80.3;
-   - confesse sem "mas";
-   - venha à oração da igreja, ao "todos nós".
-5. *Cristo*: você não precisa ser um bom intercessor para orar. "Vivendo
-   sempre para interceder por eles" (Hb 7.25). A sua oração é ouvida por
-   causa da dele (Davis).
-6. *Jacó*: o homem que vivia de controlar, de enganar e de negociar,
-   aprendeu a se agarrar. Saiu mancando e abençoado.
+   - ore Is 64.6 na primeira pessoa do plural, *nós*, incluindo-se no "todos
+     nós";
+   - escreva a conta que você cobra de alguém e a entregue a Deus em
+     oração, nomeando-a;
+   - procure a pessoa, se for preciso. Jacó foi ao encontro de Esaú
+     **depois** de Peniel.
+5. *Cristo e Jacó*: quem viu o rosto de Deus e saiu vivo consegue olhar o
+   rosto do irmão (Gn 33.10). A mesa da Ceia é isso: inimigos reconciliados
+   comendo juntos.
 
-**Movimento 2: da resignação à espera ("ele não vai descer")**
-1. *Pergunta de entrada*: o que você parou de pedir porque cansou de
-   esperar?
+**Movimento 2: pare de se conformar com o céu fechado (o Destino em você)**
+1. *Pergunta de entrada*: o que você parou de pedir, e chamou essa
+   desistência de maturidade, de soberania ou de "deixa a vida me levar"?
 2. *Retratos*:
-   - o membro novo que chega machucado de outra igreja;
-   - o visitante que diz "se Deus existisse, já teria feito alguma coisa";
-   - quem trocou a espera pela sorte.
+   - o membro novo que chega ferido de outra igreja;
+   - o visitante que diz "se Deus existisse, já teria feito algo";
+   - o crente reformado que fala de soberania e não ora;
+   - o jovem que pergunta ao mapa astral o que não pergunta ao Pai.
 3. *Confronto*:
    - a expectativa zero não protege, ela amputa;
-   - quem para de esperar em Deus passa a apostar. Is 65.11 já falava da
-     "deusa Fortuna" e do "deus Destino" (Moody). Hoje são as apostas no
-     celular e as simpatias de fim de ano (*nota Fonte*: dados do BC).
-   - A sorte não tem rosto, e nenhuma onda sabe o seu nome. (Tom
-     respeitoso: a busca é legítima, o objeto não.)
+   - o Destino não tem rosto, e a soberania de Deus tem: tem nome de Pai e
+     ouve "Ah!";
+   - quem escolhe o Destino é "destinado" (Is 65.12).
 4. *Como*:
-   - comece a oração pela identidade, e não pelo sentimento: "tu és o
-     nosso Pai… nós somos o barro". O Pai-nosso serve de trilho (eco de
-     04/01: "venha o teu Reino", Mt 6.10, via Ortlund);
+   - escolha **uma ruína** e ore por ela todos os dias do Advento com o v.
+     1 e o refrão do Sl 80.3 ("faze resplandecer o teu rosto, e seremos
+     salvos");
+   - comece pela identidade, e não pelo sentimento: "tu és o nosso Pai".
+     O Pai-nosso serve de trilho, como eco do primeiro sermão do ano, "venha
+     o teu Reino" (Mt 6.10; Ortlund);
    - espere como Isaías: "Esperarei no Senhor, que esconde o seu rosto"
      (Is 8.17).
-5. *Para o visitante*: o primeiro passo não é se consertar, é chamar pelo
-   nome dele. "Todo aquele que invocar o nome do Senhor será salvo" (Rm
-   10.13). Deus disse "Eis-me aqui!" a quem nem o buscava (Is 65.1).
-6. *Cristo*: as misericórdias não se esgotaram (63.15). A prova é um Filho
-   entregue "por todos nós". Motyer: "os filhos podem voltar e pedir para
-   ser levados para casa, o pote pode buscar o oleiro para o refazer" (p.
-   696).
-7. *Jacó*: "Não o deixarei ir." A fé resignada aprende a não soltar.
-
-### Conclusão (~2 min)
-
-1. **Entre duas descidas.** Retomar a imagem do céu fechado. Ele já
-   rasgou o céu uma vez (Belém, o Jordão, o Calvário) e vai rasgá-lo de
-   novo.
-   - *Ilustração de apoio, opcional*: os 33 mineiros do Chile (banco,
-     IL-008). Primeiro a sonda rompeu a rocha e chegou uma palavra. O
-     resgate completo veio depois.
-   - O Advento vive entre a primeira descida (a Palavra que se fez carne)
-     e a segunda (o resgate completo).
-2. **A vela da esperança** acesa hoje é isso: espera em quem já desceu.
-   Deus já tinha prometido "não me calarei… até que… a sua salvação [saia]
-   como uma tocha acesa" (Is 62.1). Eco de uma frase.
-3. **Oração final com o texto**: "Mas agora, Senhor, tu és o nosso Pai…
-   Olha para nós, por favor, pois todos nós somos o teu povo" (vv. 8-9). E
-   a resposta da igreja: "Vem, Senhor Jesus!" (Ap 22.20).
-4. *Se houver Ceia*: "vocês anunciam a morte do Senhor, até que ele venha"
-   (1Co 11.26) é a mesa entre as duas descidas.
+5. *Para o visitante*: o primeiro passo não é se consertar, é chamar o
+   nome. "Todo aquele que invocar o nome do Senhor será salvo" (Rm 10.13).
+   Deus disse "Eis-me aqui!" a quem nem o buscava (Is 65.1).
+6. *Cristo e Jacó*: as misericórdias não se esgotaram (63.15). A prova é
+   um Filho entregue "por todos nós". **"Não o deixarei ir."**
 
 ---
 
-## Verificações do esboço
+## Conclusão com a Santa Ceia (~3 min)
+
+1. **Entre duas descidas**: ele já rasgou o céu uma vez e vai rasgá-lo de
+   novo. A vela da esperança é acesa nesse intervalo.
+2. **George Herbert, "Amor (III)"** (1633, domínio público; tradução
+   nossa):
+   - A alma recua, "culpada de pó e de pecado". O Amor a chama, e ela diz
+     que não é digna.
+   - O Amor pergunta: "E não sabes quem levou a culpa?"
+   - "Senta-te", diz o Amor, "e prova a minha carne."
+   - "**Então eu me sentei e comi.**"
+3. **A mesa**: "todas as vezes que comerem este pão e beberem o cálice,
+   vocês anunciam a morte do Senhor, **até que ele venha**" (1Co 11.26).
+   - O pão diz que ele **já desceu**, e o cálice, que o fogo caiu sobre
+     ele.
+   - O "até que ele venha" diz que ele **vai descer de novo**.
+4. **Oração com o texto**: "Mas agora, Senhor, tu és o nosso Pai… Olha
+   para nós, por favor, pois todos nós somos o teu povo" (vv. 8-9). E a
+   igreja: "**Vem, Senhor Jesus!**" (Ap 22.20).
+
+---
+
+## Verificações (6a.1 + 6a.2)
 
 | Pergunta | Resposta |
 |----------|----------|
-| Serve ao telos? | Sim: clamar e esperar, apoiado no que Deus é. Cada ponto segue um movimento do texto |
-| Moralismo? | Evitado: o "como fazer" vem depois do clímax, e a força vem da intercessão de Cristo e do Espírito |
-| Antinomismo? | Evitado: a ira (v. 5) é levada a sério e "despertar é responsabilidade pessoal" (Motyer) |
-| Cristo específico? | Sim: o Deus que desce (pomba e Cordeiro), o rosto escondido no Calvário, o véu, o toque no leproso, a adoção ("Aba") e a segunda vinda. Não é um Cristo genérico |
-| Implementação (o "como")? | Sim: uma ruína com as palavras do texto; confissão sem "mas"; a oração da igreja; começar pela identidade; Pai-nosso; Is 8.17; para o visitante, invocar o nome |
-| Terceiro texto (subtexto)? | Adoração: o sermão termina orando o próprio texto, e não com uma tarefa |
-| Ilustrações com fim compatível? | Jacó (apegar-se e ver a face sem morrer) → v. 7 e nó; IL-008 (já e ainda não) → a conclusão das duas descidas; céu-cortina (comentaristas) → v. 1 |
-| O nó volta ao fim de cada ponto? | Sim: I (o fogo), II ("e nós?"), III (apertado ao máximo), IV (desatado) |
-| A moldura externa dita títulos? | Não: os títulos são frases do texto. *O Rei Prometido* e a vela entram só como eco (subtítulo e conclusão) |
-| Aplicação: profunda, impactante, confrontadora? | **Profunda**: vai à doença sob os papéis (os dois rostos do mesmo ídolo). **Impactante**: Jacó atravessa os dois movimentos e tem tempo para assentar. **Confrontadora**: pega o veterano ativo (controle) e o visitante cético (resignação) no mesmo banco, e a igreja que cresce |
+| Big Idea anunciável? | Sim: 13 palavras, tese, explicada sem entregar os pontos |
+| Os pontos a defendem? | Sim: I (precisa), II (deveria tremer), III (mas pode pedir) |
+| Termo original no corpo? | Não: só "no original, é a mesma palavra"; formas nas notas |
+| Achado em cada ponto? | I: o verbo no passado + o Destino e o "destinarei". II: a ironia das estrofes + Lc 9.54. III: a paternidade não anula a ira + Lewis (artista e pai) + a brasa do altar |
+| Onde confronta? | I: os fatalismos, incluindo o reformado. II: as duas tribos políticas e o motivo das boas obras. III: "quanto custou ao seu deus amar você?". Aplicação: o juiz em você e o Destino em você |
+| O que era óbvio e o que se fez? | "Apostas" virou o Destino como cosmovisão, e "Deus é amor" virou o amor que se ira |
+| O nó volta? | I: o fogo. II: apertado ao máximo. III: desatado |
+| Moralismo ou antinomismo? | A ira levada a sério (contra o antinomismo); a força vem da cruz e da adoção (contra o moralismo) |
+| Cristo específico? | O Juiz julgado; a pomba sobre o Cordeiro; o desamparo e o véu; o toque no leproso; o "Aba"; a segunda vinda; a Ceia |
+| Subtexto? | Adoração: termina à mesa e orando o texto |
+| Aplicação profunda, impactante e confrontadora? | Dois movimentos em torno da mesma doença. Jacó atravessa os dois e se completa na Ceia (inimigos à mesa). Pega o militante e o resignado, o veterano e o visitante |
 
-**Comparação movimentos × lista de públicos**: uma lista (veteranos,
-membros novos, jovens, visitantes, famílias…) diluiria o diagnóstico.
-Os dois rostos já distribuem os públicos *dentro* de cada movimento.
-**Decisão: dois movimentos.** O terceiro possível ("todos nós": a igreja
-que ora junto) foi absorvido no "como" do 1º movimento, para caber nos 35
-minutos.
-
-**Tempo estimado**: introdução 4 + I 5 + II 4 + III 6 + IV 8 + aplicação
-6 + conclusão 2 = **35 min**. Se apertar, cortar primeiro: a IL-008
-(conclusão), Calvino sobre 1Co 2.9 (II.1) e os retratos excedentes.
+**Tempo**: intro 4 + I 7 + II 8 + III 9 + aplicação 5 + conclusão/Ceia
+3 = 36 min. **Se apertar, cortar primeiro**: os retratos excedentes, o
+Calvino de II.5 e o Lc 9 (manter só uma frase).
 
 ---
 
-## Ilustrações: banco e novas
+## Fase 6b: citações (banco + web)
 
-- **Do banco**: **IL-008** ("Estamos bem no abrigo, os 33"), com fim
-  homilético compatível (o "já e ainda não": a palavra chega antes do
-  resgate completo). Registrar o uso na tabela da entrada depois da
-  validação.
-- **Novas (registrar no banco depois da validação)**:
-  - **Jacó em Peniel**: fonte bíblica (Gn 32.22-31) via Oswalt. Fim
-    homilético: apegar-se a Deus na noite do medo; a confissão do nome
-    antes da bênção; ver a face e viver.
-  - **A pomba no lugar do raio**: Mc 1.10 via Davis (2017, p. 372). Fim
-    homilético: a descida de Deus em Cristo vem em graça antes de vir em
-    juízo.
-  - **O céu como cortina fechada**: imagem de Ogden e Sterk e de Smith.
-    Fim homilético: a sensação da ausência de Deus como teto que não se
-    rompe.
-- **Consultadas e descartadas**:
-  - **IL-026** ("Hallelujah" quebrado): bom fim, mas desloca o foco do
-    clamor para o louvor. Fica para Is 61 (Alegria)?
-  - **IL-025** (*Um sonho de liberdade*): esperança num plano próprio, o
-    oposto do texto.
-  - Endō, *Silêncio*: pesado e controverso para um culto com membros novos.
-- **A skill `tolkien-senhor-dos-aneis` não está disponível nesta sessão
-  na nuvem** (fica no computador do Allan). Se ele quiser uma cena de
-  Tolkien, consultar localmente.
+Regra: citação direta até ~80 palavras; acima disso, paráfrase. Nunca
+inventar página.
+
+| # | Autor e obra | Onde entra | Texto | Situação da fonte |
+|---|-------------|-----------|-------|-------------------|
+| 1 | VOLF, Miroslav. *Exclusão e abraço*. São Paulo: Mundo Cristão, 2021 (orig. *Exclusion and Embrace*, 1996) | I.3 | "a prática da não violência exige a crença na vingança divina"; "a tranquilidade de um lar de subúrbio"; "Numa terra devastada, encharcada do sangue de inocentes, ela invariavelmente morrerá" (tradução nossa do inglês, via Keller) | **Edição brasileira confirmada** (Mundo Cristão, 2021, 448 p.). **Página a conferir** no exemplar. Se possível, citar da edição brasileira |
+| 2 | LEWIS, C. S. *O problema do sofrimento*, cap. 3 ("A bondade divina") | III.2 | "uma benevolência senil… o próprio fogo consumidor, o Amor que fez os mundos, persistente como o amor do artista por sua obra… como o amor de um pai por um filho" | Original: *The Problem of Pain* (1940), cap. 3. **Edição brasileira, editora e página a conferir**. Tradução nossa, abaixo de 80 palavras |
+| 3 | LEWIS, C. S. *Cartas a Malcolm*, carta 18 | III.2 | a ira "é o fluido que o amor sangra quando você o corta" | Carta 18 confirmada por fontes secundárias; **redação exata e página a conferir** em exemplar impresso |
+| 4 | KELLER, Timothy. "How Sin Makes Us Convicts" (sermão). Redeemer Presbyterian Church, Nova York, 7 mar. 1999 (Is 64.1-9; 65.17-18) | Estrutura; I.2; II; III.2, 5 | Ideias parafraseadas; a pergunta "quanto custou ao seu deus amar você?" | Data e título **confirmados** (Gospel in Life). Nota Fonte |
+| 5 | HERBERT, George. "Love (III)". *The Temple*, 1633 | Conclusão | "So I did sit and eat" → "Então eu me sentei e comi" | **Domínio público**. Tradução nossa |
+| 6 | CALVINO, João. *Institutas* I.16.8 | I.4 | Paráfrase: chamar a providência de "destino dos estoicos" é caluniá-la | Referência conhecida; **edição e página a conferir** |
+| 7 | *Confissão de Fé de Westminster* V.3 | I.4 | Paráfrase: Deus, na providência ordinária, faz uso de meios | Conferir a redação na edição usada pela IPE |
+| 8 | CALVINO, *Comentário bíblico: Isaías* (Is 64.1, 7, 8, 9) | I.1; II.5; III.1 | Citações do arquivo do Allan | E-book sem paginação; **editora a conferir** |
+| 9 | MOTYER, *O comentário de Isaías*, p. 692-697 | Intro; I.1; II.3; III.1 | Citações com página | **Editora e ano a conferir** |
+| 10 | OSWALT, *Isaías*, v. 2, p. 743-759 | I.4; II.4; III.3 | Paráfrases | Completo |
+| 11 | DAVIS, *Exalting Jesus in Isaiah*, p. 372 | II.6; III.4 | Citações traduzidas | Completo |
+| 12 | Moody (Archer), p. 121-122 | I.4; II.4 | Gade/Meni; o motivo das obras | **Editora, ano e autor a conferir** |
+| 13 | GENI/UFF; Instituto Fogo Cruzado. *Mapa Histórico dos Grupos Armados* | I.3 | ~34,9% da Região Metropolitana sob grupos armados | Dado verificado e registrado no workflow (Fase 4.0) |
+
+**Do banco de citações**:
+- **CT-061** (Lewis: "A história humana é a longa e terrível história do
+  homem tentando encontrar outro além de Deus para fazê-lo feliz") cabe em
+  I.4 como fecho do Destino, mas a origem é só "Álbum de Frases". **Não
+  usar sem localizar a obra** (*Cristianismo puro e simples*, livro II,
+  cap. 3?). Fica como opcional.
+- **CT-068** (Blanchard: "Muitas vezes, esperar uma resposta faz parte da
+  resposta") tem fonte fraca, então foi descartada.
+
+**Novas entradas no banco** (já registradas como CT-192 a CT-196, com o uso
+deste sermão): Volf, Lewis (*Problema*), Lewis (*Malcolm*), Keller (sermão)
+e Herbert.
+
+**Ilustrações para o banco** (depois da validação): Jacó em Peniel e em
+Gn 33; a pomba no lugar do raio (Davis); Lc 9.54 (o fogo pedido para os
+outros).

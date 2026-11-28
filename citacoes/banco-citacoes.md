@@ -3751,3 +3751,97 @@ Owen — cada voz tem seu peso próprio.
 
 ---
 
+---
+
+## [CT-192] "A prática da não violência exige a crença na vingança divina" — Miroslav Volf
+
+- **Autor**: Miroslav Volf (1956-), teólogo croata, professor em Yale
+- **Origem**: *Exclusion and Embrace* (Nashville: Abingdon, 1996), cap. 7. Edição brasileira: *Exclusão e abraço* (São Paulo: Mundo Cristão, 2021) [página a conferir]
+- **Tags**: `#ira-de-Deus` `#juízo` `#violência` `#justiça` `#perdão` `#Is64`
+- **Texto**:
+  > "A prática da não violência exige a crença na vingança divina." … É preciso "a tranquilidade de um lar de subúrbio" para nascer a tese de que Deus se recusa a julgar; "numa terra devastada, encharcada do sangue de inocentes, ela invariavelmente morrerá." (tradução nossa)
+- **Contexto**: Volf apresentou o texto numa zona de guerra nos Bálcãs; argumenta que a crença num Deus que julga liberta a vítima de vingar-se com as próprias mãos
+- **Fim argumentativo**: sustenta que quem nega o juízo de Deus nunca foi vítima de injustiça; sem um Deus que julga, só restam a espada ou o desespero (Rm 12.19)
+- **Adicionada em**: 2026-11-28
+
+### Usos
+
+| Data | Sermão/Perícope | Onde entrou | Conexão que justificou |
+|------|------------------|-------------|-----------------------|
+| 2026-11-29 | Is 64.1-9 — *Ah! Se fendesses os céus!* (IPE, série O Rei Prometido) | I.3 | O pedido do v. 2 por justiça contra os adversários; aplicação à violência no Rio |
+
+---
+
+## [CT-193] "Persistente como o amor do artista por sua obra" — C.S. Lewis
+
+- **Autor**: C.S. Lewis (1898-1963), escritor e apologista cristão inglês
+- **Origem**: *The Problem of Pain* (1940), cap. 3, "Divine Goodness". Edição brasileira: *O problema do sofrimento* [editora e página a conferir]
+- **Tags**: `#amor-de-Deus` `#ira-de-Deus` `#Pai` `#oleiro` `#Is64.8`
+- **Texto**:
+  > Não "uma benevolência senil", mas "o próprio fogo consumidor, o Amor que fez os mundos, persistente como o amor do artista por sua obra… como o amor de um pai por um filho". (tradução nossa)
+- **Contexto**: Lewis argumenta que o amor de Deus não é complacência: por ser amor verdadeiro, exige e corrige
+- **Fim argumentativo**: mostra que a ira de Deus nasce do amor, e não o contraria. Artista e obra, pai e filho correspondem exatamente a Is 64.8
+- **Adicionada em**: 2026-11-28
+
+### Usos
+
+| Data | Sermão/Perícope | Onde entrou | Conexão que justificou |
+|------|------------------|-------------|-----------------------|
+| 2026-11-29 | Is 64.1-9 — *Ah! Se fendesses os céus!* (IPE, série O Rei Prometido) | III.2 | O texto não usa a paternidade para anular a ira; o amor do Pai-oleiro a explica |
+
+---
+
+## [CT-194] A ira, "o fluido que o amor sangra" — C.S. Lewis
+
+- **Autor**: C.S. Lewis (1898-1963), escritor e apologista cristão inglês
+- **Origem**: *Letters to Malcolm: Chiefly on Prayer* (1964), carta 18. Edição brasileira: *Cartas a Malcolm* [editora e página a conferir; redação exata a conferir]
+- **Tags**: `#ira-de-Deus` `#amor` `#reconciliação`
+- **Texto**:
+  > A ira "é o fluido que o amor sangra quando você o corta". (tradução nossa)
+- **Contexto**: Lewis responde a Malcolm, que rejeitava a ideia de um Deus irado: a reconciliação real não vem do sermão moral nem do relativismo, mas da ira justa que desemboca em abraço
+- **Fim argumentativo**: define a ira de Deus como reação do amor ferido, e não como temperamento; serve ao ponto em que o amor é causa da ira
+- **Adicionada em**: 2026-11-28
+
+### Usos
+
+| Data | Sermão/Perícope | Onde entrou | Conexão que justificou |
+|------|------------------|-------------|-----------------------|
+| 2026-11-29 | Is 64.1-9 — *Ah! Se fendesses os céus!* (IPE, série O Rei Prometido) | III.2 | O amor de Pai que se ira |
+
+---
+
+## [CT-195] "Quanto custou ao seu deus amar você?" — Timothy Keller
+
+- **Autor**: Timothy Keller (1950-2023), pastor da Redeemer Presbyterian Church, Nova York
+- **Origem**: Sermão "How Sin Makes Us Convicts", Redeemer Presbyterian Church, 7 mar. 1999 (Is 64.1-9; 65.17-18), série "What's Really Wrong with the World". Disponível em gospelinlife.com
+- **Tags**: `#ira-de-Deus` `#cruz` `#amor` `#sentimentalismo` `#Is64`
+- **Texto**:
+  > (paráfrase do sermão) Você não crê num Deus de ira? Então quanto custou ao seu deus amar você? Se não custou nada, como você sabe o quanto ele o ama?
+- **Contexto**: Keller defende que precisamos de um Deus irado para viver com esperança, com humildade e para saber o quanto somos amados; a cruz é o Juiz julgado
+- **Fim argumentativo**: desmonta o "Deus só amor" mostrando que, sem ira, o amor de Deus não tem preço nem peso; serve ao clímax cristológico
+- **Adicionada em**: 2026-11-28
+
+### Usos
+
+| Data | Sermão/Perícope | Onde entrou | Conexão que justificou |
+|------|------------------|-------------|-----------------------|
+| 2026-11-29 | Is 64.1-9 — *Ah! Se fendesses os céus!* (IPE, série O Rei Prometido) | III.5 | A cruz como o lugar onde o fogo do v. 2 caiu sobre o Filho |
+
+---
+
+## [CT-196] "Então eu me sentei e comi" — George Herbert
+
+- **Autor**: George Herbert (1593-1633), poeta e pastor anglicano inglês
+- **Origem**: "Love (III)", em *The Temple* (1633). Domínio público
+- **Tags**: `#Ceia` `#graça` `#culpa` `#reconciliação` `#adoção`
+- **Texto**:
+  > "E não sabes", diz o Amor, "quem levou a culpa?" … "Senta-te", diz o Amor, "e prova a minha carne." Então eu me sentei e comi. (tradução nossa)
+- **Contexto**: a alma, "culpada de pó e de pecado", recusa o convite do Amor por indignidade; o Amor lembra que ele mesmo levou a culpa e a faz sentar-se à mesa
+- **Fim argumentativo**: fecha sermões de graça com a Santa Ceia: a indignidade não é obstáculo para quem foi convidado por quem levou a culpa
+- **Adicionada em**: 2026-11-28
+
+### Usos
+
+| Data | Sermão/Perícope | Onde entrou | Conexão que justificou |
+|------|------------------|-------------|-----------------------|
+| 2026-11-29 | Is 64.1-9 — *Ah! Se fendesses os céus!* (IPE, série O Rei Prometido) | Conclusão (Ceia) | A mesa entre as duas descidas; o povo "imundo" (v. 6) convidado a sentar-se |

@@ -568,6 +568,60 @@ atravessa o texto.
 - Comparar com a alternativa (movimentos × lista) e escolher a que
   cumpre melhor os três critérios; registrar a decisão no estudo.
 
+### 6a.2 A forma de pregar do Allan (regra permanente)
+
+Regra adotada em 2026-11-28, depois da crítica do Allan ao esboço de Is
+64.1-9 ("construções um tanto quanto superficiais"), tendo como modelo o
+sermão de Timothy Keller sobre o mesmo texto ("How Sin Makes Us
+Convicts", Redeemer, 7 mar. 1999). Vale para todo sermão e se soma à
+6a.1.
+
+**1. Big Idea curta, anunciável e defendida**
+- No máximo uma frase de cerca de 15 palavras, que o pregador anuncia na
+  introdução com uma explicação mínima **sem entregar os pontos**.
+- Deve ser **tese**, e não resumo: afirmar algo que o ouvinte resiste a
+  crer ou nunca pensou ("Você precisa de um Deus irado", Keller).
+- **Os pontos são argumentos que defendem a Big Idea**, e não só blocos
+  do texto. Cada título de ponto é uma razão ou um passo da tese, e
+  continua seguindo a ordem do texto. Teste: lendo só a Big Idea e os
+  títulos dos pontos, o argumento fica de pé?
+
+**2. A exegese aparece sempre, mas sem vitrine de língua original**
+- O sermão mostra o que o texto diz e como diz: repetições, ironias,
+  inversões, verbos, ligações com o resto do livro e da Bíblia.
+- No corpo do sermão **não se transliteram termos** hebraicos ou gregos.
+  Basta a referência ("no hebraico, as duas expressões são a mesma
+  palavra"). Forma, transliteração e análise vão para a nota de rodapé
+  de Hebraico/Grego.
+
+**3. Onde o texto confronta, o sermão vai até o fim**
+- Se o texto leva a uma reflexão profunda ou a um confronto, o sermão não
+  amacia nem troca o confronto por conselho.
+- Nomear o pecado com precisão e pegar o religioso e o irreligioso no
+  mesmo banco.
+
+**4. Fugir do óbvio e do senso comum**
+- Cada ponto precisa de pelo menos um **achado**: algo do texto que o
+  ouvinte não veria sozinho (uma ironia entre estrofes, uma palavra
+  repetida, um paralelo canônico inesperado, uma leitura comum desmontada).
+- Ponte cultural que qualquer um faria sozinho (o exemplo previsível)
+  precisa ser aprofundada até a raiz, ou sai.
+- Evitar frases de efeito vazias e aplicações que o ouvinte já sabia
+  antes de vir ("ore mais", "confie em Deus").
+
+**5. Desafiar o povo**
+- A aplicação custa algo e é concreta.
+- O sermão pergunta onde ele alcança quem está confortável, e não só quem
+  está ferido.
+
+**Verificação (na 6a e na 6c.3)**:
+- A Big Idea cabe numa frase anunciável?
+- Os pontos a defendem?
+- Há termo original no corpo?
+- Qual é o achado de cada ponto?
+- Onde o sermão confronta?
+- O que nele é óbvio, e o que foi feito com isso?
+
 **Em estudos e aulas** (documento de estudo, `aula-indutiva-ipe`): o
 mesmo princípio — o nó do texto aparece cedo como a pergunta que guia a
 conversa, e o fechamento converge para uma ou duas descobertas

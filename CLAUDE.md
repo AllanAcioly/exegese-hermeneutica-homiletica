@@ -145,6 +145,20 @@ com avaliação obrigatória na 6c.3:
   diferenciação crente × incrédulo *dentro* deles, o "como" e Cristo —
   avaliados como profundos, impactantes e confrontadores
 
+### Regra permanente: a forma de pregar do Allan
+
+Desde 2026-11-28 (crítica ao primeiro esboço de Is 64.1-9; modelo: o
+sermão de Keller sobre o mesmo texto), todo sermão segue a Fase 6a.2 de
+`context/workflow-estudo-biblico.md`:
+
+- **Big Idea curta e anunciável** (uma frase de tese de cerca de 15
+  palavras), e **os pontos a defendem**
+- **A exegese sempre aparece, sem termos originais no corpo**: a
+  transliteração vai para a nota de rodapé
+- **Onde o texto confronta, o sermão vai até o fim**
+- **Fugir do óbvio e do senso comum**: cada ponto tem um achado do texto
+- **Desafiar o povo**: a aplicação custa e alcança quem está confortável
+
 ## Princípios hermenêuticos não-negociáveis
 
 - **Escritura interpreta Escritura** — paralelos e esclarecimentos em outras
