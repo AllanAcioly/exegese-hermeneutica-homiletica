@@ -152,4 +152,4 @@ Natal.
 
 | Data | Estudo | Status |
 |------|--------|--------|
-| 29/11 | `estudos/isaias/64-1-9.md` | Fase 5 concluída (2026-11-28), aguardando validação |
+| 29/11 | `estudos/isaias/64-1-9.md` | Fases 1-5 + comentários consolidados; esboço 6a em `estudos/isaias/64-1-9-esboco.md` (2026-11-28), aguardando validação |
