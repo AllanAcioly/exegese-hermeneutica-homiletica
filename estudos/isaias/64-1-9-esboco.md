@@ -4,6 +4,10 @@ Série **O Rei Prometido**, 1/6 — 29 nov. 2026, 1º Domingo do Advento
 (vela da esperança), **com Santa Ceia**. Formato: tópicos e subtópicos,
 ~35 min. Estudo completo: `estudos/isaias/64-1-9.md`.
 
+**Versão 2.1 (2026-11-28)**: a v. 2 recebeu os melhores elementos do
+material de exegese e sermão (GPT) enviado pelo Allan. Ver a seção "O que
+entrou do material GPT (v. 2.1)".
+
 **Versão 2 (2026-11-28).** A v. 1 foi refeita depois da crítica do
 Allan:
 - a ideia principal estava longa demais;
@@ -155,7 +159,14 @@ coisas cabem juntas."
      seu nome.
    - O que distingue o Deus verdadeiro dos deuses não é o poder de abalar
      montes. É que **ele é Salvador** (Oswalt).
-5. **Volta ao nó**: *então peça que ele desça. Mas antes repare no fogo:
+5. **O que você quer quando pede que ele desça?**
+   - O propósito do v. 2 não é o nosso conforto: é "**para fazeres notório o
+     teu nome**". Isaías quer o próprio Deus, e não só as dádivas.
+   - Muitas vezes queremos as dádivas de Deus sem desejar Deus.
+   - O Destino promete *algo*. O texto espera **Alguém**. "A igreja não
+     espera simplesmente que as circunstâncias melhorem. Espera uma
+     pessoa." (material GPT)
+6. **Volta ao nó**: *então peça que ele desça. Mas antes repare no fogo:
    "como quando o fogo acende os gravetos" (v. 2). O fogo vai cair sobre
    quem?*
 
@@ -170,6 +181,10 @@ coisas cabem juntas."
 - O fogo que pediram para os outros chegou primeiro à casa deles: "chegou
   o tempo de começar o juízo pela casa de Deus" (1Pe 4.17).
 
+0. **A frase que governa o ponto**: "Eles não são apenas um povo que
+   sofre. São um povo que pecou." (material GPT) Isso impede que o sermão
+   psicologize o texto, porque o rosto escondido é juízo pactual, e não
+   uma sensação.
 1. **Os discípulos já fizeram este pedido** (Lc 9.51-56)
    - Jesus a caminho de Jerusalém, e uma aldeia samaritana o recusa.
      Tiago e João: "Senhor, quer que mandemos descer fogo do céu para os
@@ -258,6 +273,19 @@ coisas cabem juntas."
    - **As duas constâncias** (Motyer, p. 695): Deus é "imutável em suas
      exigências" e "igualmente imutável em graça e misericórdia". A
      pergunta é como as duas cabem juntas.
+2b. **As mãos que não soltam** (achado: o vento × as mãos)
+   - No v. 6, a folha é arrancada da árvore pelo vento das iniquidades. No
+     v. 8, o barro está nas mãos do oleiro: "obra das tuas mãos".
+   - Jesus junta as duas imagens: "ninguém as arrebatará da minha mão…
+     da mão do Pai ninguém pode arrebatar" (Jo 10.28-29). **Pai e mão:
+     Is 64.8.**
+   - "A esperança da igreja está na capacidade do Oleiro, não na qualidade
+     do barro." (material GPT)
+   - E o pedido do v. 9, "nem te lembres para sempre da nossa iniquidade",
+     vira promessa: "dos seus pecados jamais me lembrarei" (Jr 31.34),
+     cumprida na nova aliança (Hb 10.17). Já estava prometido em Is 43.25.
+     **Lembrar e não lembrar** é linguagem de tribunal, e não amnésia:
+     Deus não trará o pecado de volta como acusação.
 3. **Isaías já tinha visto o fogo que não consome** (Is 6.5-7)
    - O "homem de lábios impuros" viu o Rei e não morreu. Uma brasa
      "**que havia tirado do altar**" tocou a sua boca: "A sua iniquidade
@@ -326,7 +354,8 @@ coisas cabem juntas."
    - Quem crê que Deus acerta as contas pode largar a espada.
    - Quem descobriu que é a folha do v. 6 não consegue mais olhar ninguém
      de cima.
-4. *Como*:
+4. *Como* (lembrando que não controlamos **quando** ele vem, só **como**
+   esperamos: "vigiem!", Mc 13.37):
    - ore Is 64.6 na primeira pessoa do plural, *nós*, incluindo-se no "todos
      nós";
    - escreva a conta que você cobra de alguém e a entregue a Deus em
@@ -364,6 +393,11 @@ coisas cabem juntas."
    Deus disse "Eis-me aqui!" a quem nem o buscava (Is 65.1).
 6. *Cristo e Jacó*: as misericórdias não se esgotaram (63.15). A prova é
    um Filho entregue "por todos nós". **"Não o deixarei ir."**
+   - **E um cuidado contra o moralismo**: Jacó se agarrou, mas quem o
+     segurou foi Deus. Bastou um toque para deslocar a coxa (Gn 32.25).
+     "Nossa segurança final não repousa na força da nossa mão segurando
+     Deus. Repousa na mão de Deus que nos sustenta" (material GPT; Jo
+     10.28-29). Agarre-se, sabendo que você é segurado.
 
 ---
 
@@ -371,6 +405,14 @@ coisas cabem juntas."
 
 1. **Entre duas descidas**: ele já rasgou o céu uma vez e vai rasgá-lo de
    novo. A vela da esperança é acesa nesse intervalo.
+   - **E no intervalo ele não está ausente.** A pomba que desceu no Jordão
+     desceu de novo: "Deus enviou o Espírito de seu Filho ao nosso coração"
+     (Gl 4.6; eco de Pentecostes, 24/05). Cristo veio, Cristo reina pelo
+     Espírito e Cristo virá.
+   - **Refrão de fecho**: *o Deus que veio é o Deus que virá* (material
+     GPT).
+   - "Fiel é Deus" (1Co 1.9, a epístola do dia). A igreja não espera porque
+     é forte, mas porque Deus é fiel.
 2. **George Herbert, "Amor (III)"** (1633, domínio público; tradução
    nossa):
    - A alma recua, "culpada de pó e de pecado". O Amor a chama, e ela diz
@@ -448,3 +490,59 @@ e Herbert.
 **Ilustrações para o banco** (depois da validação): Jacó em Peniel e em
 Gn 33; a pomba no lugar do raio (Davis); Lc 9.54 (o fogo pedido para os
 outros).
+
+
+---
+
+## O que entrou do material GPT (v. 2.1)
+
+O documento enviado pelo Allan ("Material de Exegese e texto de Isaías
+64 - Gpt") foi lido por inteiro. É uma conversa de preparação que termina
+num sermão completo, "O Deus que veio é o Deus que virá" (Clame → Confesse
+→ Confie).
+
+**O que se aproveitou**:
+
+| Elemento | Onde entrou |
+|----------|-------------|
+| "Esperar alguma coisa × esperar alguém"; "a igreja espera uma pessoa" | I.5 (contra o Destino) |
+| As dádivas × o próprio Deus; o v. 2 é "para fazeres notório o teu nome" | I.5 |
+| "Eles não são apenas um povo que sofre. São um povo que pecou" (contra a leitura psicologizante) | II.0 |
+| "A esperança da igreja está na capacidade do Oleiro, não na qualidade do barro" | III.2b |
+| "Não te lembres" como linguagem judicial (Hb 8.12; 10.17) | III.2b, com Jr 31.34 e Is 43.25 |
+| Jo 10.28: "ninguém as arrebatará da minha mão" | III.2b (desenvolvido: o vento × as mãos; Jo 10.29 "mão do Pai") |
+| "Nossa segurança não repousa na nossa mão segurando Deus, mas na mão de Deus" | Aplicação 2 (ressalva sobre Jacó) |
+| "Não controlamos quando Deus virá, mas como esperamos" (Mc 13) | Aplicação 1, o "como" |
+| Os três tempos: Cristo veio, reina e virá; "O Deus que veio é o Deus que virá" | Conclusão (refrão de fecho) |
+| 1Co 1.9: "Fiel é Deus" (a igreja espera porque Deus é fiel) | Conclusão |
+| "O Advento não começa em Belém; Belém só se entende à luz da queda" | Reserva para a introdução, se couber |
+
+**O que não entrou, e por quê** (regra 6a.2):
+
+- **A estrutura Clame → Confesse → Confie**: segue o texto, mas é
+  exortativa, e não tese. É o tipo de esboço que o Allan pediu para
+  superar. A v. 2 mantém os três movimentos, mas como argumento: precisa,
+  deveria tremer, pode pedir.
+- **Hebraico no corpo com pronúncia** ("ca-RÁ", "ta-MÊ"): contraria a
+  regra 6a.2. Além disso, a pronúncia indicada para *qāraʿ* está errada.
+- **A Confissão de Fé Batista de Londres (1689)** citada para a
+  justificação: o material supõe uma "perspectiva batista particular
+  reformada". **A IPE é presbiteriana**, então a referência confessional
+  é a **Confissão de Westminster** (CFW XI, sobre a justificação).
+- **Rm 3.11 e 3.26** ("não há quem busque"; "justo e justificador"):
+  corretos, mas Rm 3 foi pregado em 31/10 e a autojustiça está saturada no
+  semestre. Evitados.
+- **Citações bíblicas da ARA** com redação misturada (ex.: "e em que há
+  salvação"): no púlpito vale a NAA.
+- **O v. 1 lido só como pedido futuro**: o material não percebe o verbo no
+  passado, o "por que ainda não?" de Motyer e Smith.
+- **Fontes de web não verificadas** ("Working Preacher", "SermonCite"): não
+  usadas.
+- **Aplicações finais genéricas** ("esperamos orando, obedecendo,
+  adorando…"): a lista que a regra 6a.1 trocou por movimentos em
+  profundidade.
+
+**Bom sinal**: o material confirma, por um caminho independente, a
+ordem do texto, a guarda contra ler o v. 6 como "toda boa obra é pecado",
+a cautela de não chamar Is 64.1 de profecia direta da encarnação e o
+horizonte de Mc 13 e 1Co 1.
