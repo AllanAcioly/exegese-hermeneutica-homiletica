@@ -573,10 +573,10 @@ Moody; URL de Ortlund; a atribuição a Barth na nota 31.
 
 ---
 
-## Revisão v3: mudanças aprovadas ou propostas, ainda NÃO aplicadas ao sermão (2026-11-29)
+## Revisão v3: mudanças aprovadas (2026-11-29), APLICADAS ao sermão
 
-Aguardando as observações finais do Allan para aplicar tudo de uma vez e
-gerar de novo os dois DOCX (tópicos e redigido).
+Aplicadas em 2026-11-29, após o sinal verde do Allan. Ver "Avaliação 6c.3
+da v3" no fim deste arquivo.
 
 1. **Romanos 1.18–2.1** (aprovado: "não apenas uma citação"):
    - Rm 1.18 ("do céu") × Is 64.1, no ponto II;
@@ -627,3 +627,29 @@ gerar de novo os dois DOCX (tópicos e redigido).
    ou duas frases imperativas cada. Os dois movimentos de aplicação passam
    a ser guiados por perguntas, com o "como" reduzido a um ou dois passos.
    Perguntas propostas na conversa de 2026-11-29.
+
+## Avaliação 6c.3 da v3 (2026-11-29)
+
+- **Itens 1 a 7 aplicados** nas duas versões (redigida e tópicos), com
+  37 notas (eram 34; novas: Hebraico/LXX/Grego do "entregou", Hebraico
+  *pāgaʿ*, Aprofundamento dos rasgos em Marcos e Hb 10.20).
+- **O nó**: entra na introdução ("as duas coisas cabem juntas"), aperta
+  no fim do ponto II (Rm 1 + Rm 2.1 + "seríamos os primeiros a queimar")
+  e só se desata no ponto III (o véu/carne rasgado, a cadeia do
+  "entregou": Rm 1.24, 28 → 4.25 → 8.32).
+- **Fio do rasgar**: v. 1 (luto) → Lv 13.45 → Mc 1.10 → Mc 14.63 →
+  Mc 15.38 → Hb 10.20 → Jl 2.13 (ponte para a confissão e a Ceia).
+- **Sem amaciar**: Rm 1.24-32 lido inteiro, inclusive os vv. 26-27; as
+  duas tribos confrontadas com a lista de Paulo ("difamadores,
+  caluniadores… aprovam os que as praticam").
+- **Perguntas**: blocos de 5 (I, II, III), 3 por movimento de aplicação e
+  3 no fim, cada bloco seguido de uma ou duas frases imperativas.
+- **Cortes para compensar o tempo**: Êx 32.11 e Jo 10.28-29 saíram; Lv
+  13.45, Gl 4.6, Gn 33.10, Is 65.1 e 1Co 1.9 viraram menção; Is 8.17
+  saiu; Dt 31.17-18 ficou como menção.
+- **Tempo**: cerca de 7.000 palavras com as leituras (5.500 sem elas),
+  ou seja, uns 45-50 min em ritmo de púlpito. Acima dos 35 min previstos.
+  Cortes opcionais sugeridos ao Allan na entrega.
+- **Fontes ainda "a conferir"**: páginas de Volf, Lewis (2), Smith e
+  Ogden & Sterk; editoras de Motyer (pt), Calvino e Moody; URL de
+  Ortlund; Barth (nota do "Juiz julgado"); redação da LXX de Is 64.7.

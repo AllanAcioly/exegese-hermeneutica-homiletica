@@ -152,4 +152,4 @@ Natal.
 
 | Data | Estudo | Status |
 |------|--------|--------|
-| 29/11 | `estudos/isaias/64-1-9.md` | Entregue (2026-11-29): `Ah-Se-Fendesses-os-Ceus_Is64-1-9_sermao.docx` |
+| 29/11 | `estudos/isaias/64-1-9.md` | Entregue, v3 (2026-11-29): `Ah-Se-Fendesses-os-Ceus_Is64-1-9_sermao-redigido.docx` (redigida) e `…_sermao.docx` (tópicos) |
