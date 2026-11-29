@@ -546,3 +546,27 @@ num sermão completo, "O Deus que veio é o Deus que virá" (Clame → Confesse
 ordem do texto, a guarda contra ler o v. 6 como "toda boa obra é pecado",
 a cautela de não chamar Is 64.1 de profecia direta da encarnação e o
 horizonte de Mc 13 e 1Co 1.
+
+---
+
+## 6c.3: Avaliação final do rascunho (`64-1-9-sermao.md`, 2026-11-29)
+
+| Critério | Avaliação |
+|----------|-----------|
+| Big Idea anunciável e defendida (6a.2) | Anunciada na introdução, em destaque. Os três títulos de ponto a defendem (precisa, deveria tremer, pode pedir) |
+| Exegese sem vitrine de língua original | Nenhuma transliteração no corpo; termos originais nas notas 4, 5, 10, 12, 16, 17, 23 e 29 |
+| Achado em cada ponto | I: o verbo no passado; o Destino e o "destinarei". II: a ironia das estrofes; Lc 9.54; as "justiças"; o *ʿôlām*. III: a paternidade não anula a ira; o vento × as mãos; a brasa do altar; a pomba e o véu |
+| Confronto (6a.2) | Os fatalismos, incluindo o reformado; as duas tribos políticas, endurecidas a pedido do Allan; o motivo das boas obras; "cerimônias fingidas"; "quanto custou ao seu deus amar você?" |
+| O nó (6a.1) | Na introdução, como pergunta; ao fim de I (o fogo) e de II (apertado ao máximo); desatado em III.4-7 |
+| Molduras subordinadas | A série, a vela e o Pai-nosso entram como eco; os títulos nascem do texto |
+| Aplicação (profunda, impactante, confrontadora) | Dois movimentos em torno do mesmo ídolo. Jacó atravessa os dois, e Gn 33 fecha o 1º movimento. A diferenciação fica dentro dos movimentos (veterano, militante, ferido, visitante, reformado fatalista, jovem). Há um "como" concreto em cada um |
+| Combate duplo | Contra o antinomismo: a ira definida e mantida, e "despertar" é responsabilidade. Contra o moralismo: a ressalva sobre Jacó e a força vinda da cruz e do Espírito |
+| Cristo específico | O Juiz julgado; a pomba sobre o Cordeiro; o desamparo e o véu; o Servo de Is 53.6; o "Aba"; Jo 10.28-29; a segunda vinda; a Ceia |
+| Subtexto | Adoração: termina à mesa e orando o próprio texto |
+| Textos bíblicos recuados para leitura | **Sim**: todas as citações bíblicas estão em bloco recuado com a referência (pedido do Allan) |
+| Tempo | Corpo com ~6.300 palavras, das quais cerca de 1.400 são leituras bíblicas. **Fica entre 38 e 42 min.** Se precisar chegar a 35, cortar nesta ordem: Dt 31.17 (II.6); Êx 32.11 (III.1); Is 30.18 (Aplicação 2); Gn 33 (manter só uma frase) |
+
+**Pendências de fonte** (não impedem a pregação; precisam ser resolvidas
+antes da versão final em DOCX): páginas de Volf, Lewis (x2), Smith e Ogden
+e Sterk; editoras de Motyer (PT), Calvino (comentário e *Institutas*) e
+Moody; URL de Ortlund; a atribuição a Barth na nota 31.
