@@ -168,7 +168,9 @@ sermão de Keller sobre o mesmo texto), todo sermão segue a Fase 6a.2 de
   do sermão, de três a cinco perguntas abertas e profundas (a cultura e o
   dia a dia em contraste com a Palavra e o evangelho), para o ouvinte
   responder a si mesmo diante de Deus. Depois, só uma ou duas frases
-  imperativas
+  imperativas. As perguntas têm de ser incômodas, de deixar o ouvinte
+  "baqueado": são testes de quanto a verdade do texto é desejada e
+  praticada, e não só aprovada
 
 ## Princípios hermenêuticos não-negociáveis
 

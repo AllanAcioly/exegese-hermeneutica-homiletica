@@ -641,6 +641,17 @@ Convicts", Redeemer, 7 mar. 1999). Vale para todo sermão e se soma à
 - As perguntas fazem a contextualização: trazem o dia a dia e a cultura
   (o ídolo da Fase 4) e os põem em contraste com a Palavra e com o
   evangelho.
+- **Perguntas que doem.** Elas têm de ser profundas, reflexivas,
+  desafiadoras e incômodas: o ouvinte precisa sair "baqueado". Cada
+  pergunta é um **teste** de quanto a verdade exposta no texto é algo que
+  o ouvinte de fato **deseja** e **pratica**, e não só aprova. Se a
+  resposta verdadeira não doer em ninguém, a pergunta é fraca: refazer.
+  Os recursos são estes:
+  - concretude (nomes de situações reais: o diagnóstico, o extrato, a
+    madrugada, o grupo da família);
+  - hipótese que expõe ("se Deus fizesse X, o que…?");
+  - contraste com o texto ("o versículo 6 diz…; o que a sua semana
+    diz?").
 - **Perguntas abertas, e não fechadas.** Nada de "você confia em Deus?",
   que se responde com sim ou não. As perguntas começam com "o quê",
   "onde", "por que", "quando", "em que" e "quanto", e não cabem num sim.
