@@ -615,3 +615,10 @@ gerar de novo os dois DOCX (tópicos e redigido).
    ditos sem o termo hebraico; e o "despertar" (v. 7) × Ef 5.14.
 5. **Regra nova aplicada**: reler o sermão inteiro e restaurar qualquer
    trecho amaciado por causa de visitantes.
+6. **"Esperar alguma coisa × esperar Alguém"** (trecho do material GPT
+   destacado pelo Allan): desenvolver no fim do ponto I (v. 4, "aquele que
+   **nele** espera") como parágrafo próprio, e retomar no movimento 2 da
+   aplicação como diagnóstico ("quem espera circunstâncias desiste quando
+   elas não mudam; quem espera uma Pessoa continua, porque a Pessoa não
+   falhou"). A introdução fica como está. Textos propostos na conversa de
+   2026-11-29.
