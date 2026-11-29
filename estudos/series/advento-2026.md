@@ -152,4 +152,4 @@ Natal.
 
 | Data | Estudo | Status |
 |------|--------|--------|
-| 29/11 | `estudos/isaias/64-1-9.md` | Rascunho 6c em `estudos/isaias/64-1-9-sermao.md` (2026-11-29), aguardando validação |
+| 29/11 | `estudos/isaias/64-1-9.md` | Entregue (2026-11-29): `Ah-Se-Fendesses-os-Ceus_Is64-1-9_sermao.docx` |

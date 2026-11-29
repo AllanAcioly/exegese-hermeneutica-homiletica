@@ -198,6 +198,9 @@ context/                            — documentos de referência metodológica
 assets/                             — identidade visual e recursos gráficos
   identidade-visual-ipe.md          — especificações de cores, fontes, layout IPE
   farol.png / farol.svg             — logo da IP Esperança
+  build_sermao.js                   — gera o DOCX do sermão (layout IPE, notas de
+                                      rodapé reais do Word) a partir do .md:
+                                      node assets/build_sermao.js <md> <docx> "<CABEÇALHO>"
 
 ilustracoes/                        — banco vivo de ilustrações de pregação
   banco-ilustracoes.md              — acervo com fonte, tags, fim homilético e
