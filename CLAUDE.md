@@ -158,6 +158,12 @@ sermão de Keller sobre o mesmo texto), todo sermão segue a Fase 6a.2 de
 - **Onde o texto confronta, o sermão vai até o fim**
 - **Fugir do óbvio e do senso comum**: cada ponto tem um achado do texto
 - **Desafiar o povo**: a aplicação custa e alcança quem está confortável
+- **Nenhuma suavização por causa de visitantes** (2026-11-29): a Palavra é
+  incisiva e plena, sobretudo na correção do pecado. Nunca amaciar, pular
+  versículos duros ou pôr ressalvas para "não constranger" visitantes. O alvo
+  é que o ouvinte se arrependa e volte, ou se ofenda com o evangelho e não
+  volte. A ofensa tem de ser a do evangelho, e não a do pregador
+  (grosseria e caricatura não entram)
 
 ## Princípios hermenêuticos não-negociáveis
 

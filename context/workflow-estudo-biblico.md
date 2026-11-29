@@ -614,6 +614,26 @@ Convicts", Redeemer, 7 mar. 1999). Vale para todo sermão e se soma à
 - O sermão pergunta onde ele alcança quem está confortável, e não só quem
   está ferido.
 
+**6. Nenhuma suavização por causa de visitantes** (regra do Allan,
+2026-11-29)
+- A Palavra é incisiva e plena em todos os momentos, sobretudo quando
+  corrige pecado. A presença de visitantes, de membros novos ou de
+  famílias não cristãs **nunca** é motivo para:
+  - amaciar o confronto;
+  - pular versículos duros (por exemplo, ler Rm 1.24-32 inteiro, e não
+    só os versos "seguros");
+  - trocar o nome do pecado por eufemismo;
+  - acrescentar ressalvas do tipo "com tato" ou "sem constranger".
+- O alvo é o do evangelho: que o ouvinte se arrependa e volte, ou que se
+  ofenda com o evangelho e decida não voltar (1Co 1.23; 2Co 2.15-16).
+- **A ofensa tem de ser a do evangelho, e não a do pregador.** O que
+  confronta é o texto, dito com clareza e amor. Grosseria, caricatura ou
+  piada à custa de alguém não entram, porque são ofensa nossa, e não da
+  cruz (Gl 5.11).
+- O visitante continua recebendo uma palavra **direta** dentro dos
+  movimentos de aplicação (6a.1). Essa palavra é chamado ao
+  arrependimento e à fé, e não acolhimento diluído.
+
 **Verificação (na 6a e na 6c.3)**:
 - A Big Idea cabe numa frase anunciável?
 - Os pontos a defendem?
@@ -621,6 +641,8 @@ Convicts", Redeemer, 7 mar. 1999). Vale para todo sermão e se soma à
 - Qual é o achado de cada ponto?
 - Onde o sermão confronta?
 - O que nele é óbvio, e o que foi feito com isso?
+- Algum trecho foi amaciado ou cortado "por causa dos visitantes"? Se
+  sim, restaurar.
 
 **Em estudos e aulas** (documento de estudo, `aula-indutiva-ipe`): o
 mesmo princípio — o nó do texto aparece cedo como a pergunta que guia a
