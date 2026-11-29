@@ -94,7 +94,7 @@ abrigados no Filho que tu mandaste. Em nome de Jesus, amém.
 > — Isaías 64.2-3
 
 1. *Lembram o Sinai.* O monte que tremeu, o fogo que desceu, o Egito derrotado. Com o templo em cinzas, querem que Deus faça de novo.
-2. *O propósito.* "Para fazeres notório o teu nome": o alvo não é a vingança deles, é que Deus seja conhecido.
+2. *O propósito.* "Para fazeres notório o teu nome": o alvo não é a vingança deles, é que Deus seja conhecido. Quem ora assim não está pedindo um campeão para o seu time. Está pedindo que a glória de Deus apareça, e a glória de Deus, quando aparece, começa julgando a casa onde aparece.
 3. *Isso é pedir a ira de Deus.* Não mau humor nem ego ferido: a oposição firme, constante e incorruptível de Deus contra o mal; a garantia de que nenhuma conta fica sem acerto.[^8]
 4. *No Rio.* Mais de um terço da Região Metropolitana vive sob grupos armados.[^9] Diga à mãe que enterrou o filho da bala perdida que Deus não julga ninguém.
 
@@ -323,7 +323,7 @@ pecado: confesse.**
 > perdoado.
 > — Isaías 6.5-7
 
-   - Um impuro viu o Rei e não morreu. O fogo de Deus ou consome ou purifica, e o que decide é de onde vem a brasa: do altar, o lugar onde um sacrifício morria no lugar de outro.[^28]
+   - Um impuro viu o Rei e não morreu. O fogo de Deus ou consome ou purifica, e o que decide é de onde vem a brasa: do altar, o lugar onde um sacrifício morria no lugar de outro. A brasa que purificou o lábio do profeta já tinha custado uma vida.[^28]
 3. *Quem seria o sacrifício?* Não havia intercessor (Is 59.16). Então Isaías mostra o Servo:
 
 > ⁶ Todos nós andávamos desgarrados como ovelhas; cada um se desviava pelo
@@ -364,13 +364,13 @@ pecado: confesse.**
 > ³⁸ E o véu do santuário se rasgou em duas partes, de alto a baixo.
 > — Marcos 15.38
 
-   - De alto a baixo: quem rasgou foi Deus. A terra tremeu e as rochas se partiram (Mt 27.51). E um homem das nações tremeu:
+   - De alto a baixo: quem rasgou foi Deus. O céu foi rasgado no começo do evangelho, o véu no fim. O que estava fechado por cima abriu-se por dentro. A terra tremeu e as rochas se partiram (Mt 27.51). E um homem das nações tremeu:
 
 > ³⁹ O centurião que estava em frente de Jesus, vendo que assim havia
 > expirado, disse: — Verdadeiramente este homem era o Filho de Deus.
 > — Marcos 15.39
 
-   - Os montes e as nações tremendo: o eco de Is 64.1-2 no Calvário.
+   - Os montes e as nações tremendo: o eco de Is 64.1-2 no Calvário. O nome de Deus ficou notório a um adversário, como o versículo 2 pedia.
 5. *O véu era a carne:*
 
 > ²⁰ pelo novo e vivo caminho que ele nos abriu por meio do véu, isto é,
@@ -487,7 +487,7 @@ roupas.**
 > — 1 Coríntios 11.26-28
 
    - O pão diz que ele já desceu. O cálice diz que o fogo caiu sobre ele. O "até que ele venha" diz que ele vai descer de novo.
-   - Examine-se. Venha como barro, e não como credor. A mesa não é prêmio para quem se tornou digno: é o alimento da aliança para quem descansa em Cristo.
+   - Examine-se. Venha como barro, e não como credor. A mesa não é para quem chegou limpo, mas para quem chegou faminto. Não é prêmio para quem se tornou digno: é o alimento da aliança para quem descansa em Cristo.
 
 **Perguntas para o coração**
 

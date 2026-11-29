@@ -117,7 +117,7 @@ derrotado. Com o templo em cinzas e os inimigos rindo, querem que Deus
 faça de novo. Que desça, que o fogo caia, que os opressores virem cinza.
 Mas repare no propósito que o próprio versículo dá: "para fazeres notório
 o teu nome". O alvo da descida não é a vingança deles. É que Deus seja
-conhecido.
+conhecido. Quem ora assim não está pedindo um campeão para o seu time. Está pedindo que a glória de Deus apareça, e a glória de Deus, quando aparece, começa julgando a casa onde aparece.
 
 Isso é pedir a ira de Deus. A ira de Deus na Bíblia não é mau humor, nem
 ego ferido, nem explosão de quem perdeu o controle. É a oposição firme,
@@ -454,7 +454,7 @@ O próprio Isaías já tinha visto a resposta, no dia em que foi chamado:
 Um homem impuro viu o Rei e não morreu. O fogo tocou nele e não o
 consumiu: purificou.[^28] O fogo de Deus ou consome ou purifica, e o
 que decide é de onde vem a brasa: do altar, o lugar onde um sacrifício
-morria no lugar de outro.
+morria no lugar de outro. A brasa que purificou o lábio do profeta já tinha custado uma vida.
 
 E quem seria o sacrifício? O versículo 7 dizia que ninguém invocava. O
 mesmo Isaías conta que o Senhor viu "que não houvesse um intercessor"
@@ -508,7 +508,7 @@ Deus rasgou outra coisa:
 > ³⁸ E o véu do santuário se rasgou em duas partes, de alto a baixo.
 > — Marcos 15.38
 
-De alto a baixo: quem rasgou foi Deus. Mateus conta que, naquele
+De alto a baixo: quem rasgou foi Deus. O céu foi rasgado no começo do evangelho, o véu no fim. O que estava fechado por cima abriu-se por dentro. Mateus conta que, naquele
 instante, a terra tremeu e as rochas se partiram (Mt 27.51). E um homem
 das nações tremeu diante dele:
 
@@ -517,7 +517,7 @@ das nações tremeu diante dele:
 > — Marcos 15.39
 
 Os montes tremendo e as nações tremendo: o eco de Isaías 64.1-2 no
-Calvário. E Hebreus diz o que era aquele véu:
+Calvário. O nome de Deus ficou notório a um adversário, como o versículo 2 pedia. E Hebreus diz o que era aquele véu:
 
 > ²⁰ pelo novo e vivo caminho que ele nos abriu por meio do véu, isto é,
 > pela sua carne,
@@ -681,8 +681,7 @@ porque outro levou a culpa.
 
 O pão diz que ele já desceu. O cálice diz que o fogo caiu sobre ele. E o
 "até que ele venha" diz que ele vai descer de novo. Por isso, examine-se.
-Venha como barro, e não como credor. Esta mesa não é prêmio para quem se
-tornou digno. É o alimento da aliança para quem descansa em Cristo.
+Venha como barro, e não como credor. A mesa não é para quem chegou limpo, mas para quem chegou faminto. Não é prêmio para quem se tornou digno. É o alimento da aliança para quem descansa em Cristo.
 
 **Perguntas para o coração**
 
