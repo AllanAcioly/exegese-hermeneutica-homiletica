@@ -570,3 +570,48 @@ horizonte de Mc 13 e 1Co 1.
 antes da versão final em DOCX): páginas de Volf, Lewis (x2), Smith e Ogden
 e Sterk; editoras de Motyer (PT), Calvino (comentário e *Institutas*) e
 Moody; URL de Ortlund; a atribuição a Barth na nota 31.
+
+---
+
+## Revisão v3: mudanças aprovadas ou propostas, ainda NÃO aplicadas ao sermão (2026-11-29)
+
+Aguardando as observações finais do Allan para aplicar tudo de uma vez e
+gerar de novo os dois DOCX (tópicos e redigido).
+
+1. **Romanos 1.18–2.1** (aprovado: "não apenas uma citação"):
+   - Rm 1.18 ("do céu") × Is 64.1, no ponto II;
+   - Rm 1.21 × Is 64.7 ("ninguém invoca");
+   - Rm 1.24-32 lido **inteiro**, com a espiral do "entregou" (regra de
+     não suavizar);
+   - Rm 2.1 como o giro de Paulo nas duas tribos;
+   - a cadeia do "entregou" (Rm 1.24, 28 → Rm 4.25 → Rm 8.32) no clímax;
+   - Rm 1.25 numa frase no Destino;
+   - Dt 31.17 vira menção;
+   - notas: Grego (*paradidōmi*), Aprofundamento (a Septuaginta de Is
+     64.6 hebraico: "nos entregaste") e Fonte (Oswalt).
+2. **O fio do "rasgar"** (pedido do Allan): o povo devia rasgar as vestes
+   (o luto) e pede que Deus rasgue o céu.
+   - Em Marcos há três rasgos: os céus (Mc 1.10), as vestes do sumo
+     sacerdote (Mc 14.63) e o véu (Mc 15.38).
+   - Hb 10.19-20: o véu "isto é, a sua carne". Deus rasgou o céu, rasgou
+     o véu, e o Filho foi rasgado.
+   - E agora pede de nós uma coisa rasgada: o coração (Jl 2.13), como
+     ponte para a confissão antes da Ceia.
+3. **Do esboço do Allan**:
+   - "a ausência de Deus e a paralisia do homem se alimentam mutuamente"
+     (v. 7) → no ponto II, junto com Rm 1;
+   - "Não se encontram intercessores" → Is 59.16 e Hb 7.25 no ponto III;
+   - "o apelo não é para que Deus ignore o pecado, mas para que volte ao
+     seu ateliê": Gn 2.7 (criação) // Is 64.8 (recriação) // Is 65.17 e
+     2Co 5.17 (nova criação), no ponto III;
+   - os ídolos podem ser vistos e tocados, e Deus age sem ser visto (v.
+     4), no ponto I (Destino);
+   - "a mudança abrupta do argumento judicial para o apelo pactual" (v.
+     8);
+   - o v. 5 lido como marcas de quem Deus encontra (lamento e pergunta
+     incluídos).
+4. **Palavras-chave ainda não aproveitadas no corpo**: o "sais ao
+   encontro" (v. 5) = "fez cair sobre ele" (53.6) = "intercedeu" (53.12),
+   ditos sem o termo hebraico; e o "despertar" (v. 7) × Ef 5.14.
+5. **Regra nova aplicada**: reler o sermão inteiro e restaurar qualquer
+   trecho amaciado por causa de visitantes.
