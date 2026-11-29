@@ -653,3 +653,11 @@ da v3" no fim deste arquivo.
 - **Fontes ainda "a conferir"**: páginas de Volf, Lewis (2), Smith e
   Ogden & Sterk; editoras de Motyer (pt), Calvino e Moody; URL de
   Ortlund; Barth (nota do "Juiz julgado"); redação da LXX de Is 64.7.
+
+## v4 (2026-11-29): contexto histórico + polir-sermao para 35-40 min
+
+Contexto histórico acrescentado na introdução (Is 64.10-12; 586 a.C.;
+autoria). Texto enxugado de cerca de 7.200 para 5.300 palavras faladas
+(36-38 min), com 34 notas. O log está em `64-1-9-polimento.md`. Os
+pontos 6c.3 da v3 seguem valendo: nó, fio do rasgar, Rm 1 inteiro e as
+duas tribos foram preservados.

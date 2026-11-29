@@ -113,3 +113,49 @@ Nenhuma nova. Todas as citações já estavam conferidas na NAA.
 | Visitante | Sim: sem termo técnico solto, e com uma palavra direta para ele na Aplicação 2 |
 | Verdade, não astúcia | Sim: nenhuma promessa além do texto |
 | Arquitetura 6a.1/6a.2 | Sim: o nó na introdução, de volta ao fim de I e II e desatado em III; títulos do texto; dois movimentos de aplicação |
+
+---
+
+# Polimento da v4 (2026-11-29): enxugar para 35-40 min
+
+Pedido do Allan: acrescentar o contexto histórico da oração, passar o
+polir-sermao e cortar "muita coisa desnecessária" para caber em 35 min,
+no máximo 40. Resultado: de cerca de 7.200 para 5.300 palavras faladas
+(leituras incluídas), uns 36-38 min; notas de 37 para 34.
+
+**Telos (Passe 0)**: o Espírito ensina o povo a pedir que Deus desça, a
+tremer com isso e a pedir mesmo assim, porque o Deus que desce é Pai, e
+em Cristo o fogo caiu sobre o Filho.
+
+## Log de mudanças (agrupado por tipo)
+
+| Tipo | Alteração | Razão |
+|------|-----------|-------|
+| **Acréscimo pedido** | Contexto histórico na introdução: Is 64.10-12 recuado, 586 a.C., o exílio, Isaías escrevendo mais de um século antes, a oração "pré-aprovada" sem resposta até o cap. 65; nota nova de Aprofundamento (data e autoria) | O ouvinte precisa saber por que o povo ora assim antes do v. 1 |
+| **Redundância** | A frase das ruínas no ponto I passou a eco ("com o templo em cinzas") | O contexto agora está na introdução |
+| **Redundância** | "Leia o motivo do pedido… a fé espera Alguém" fundido ao parágrafo "esperar Alguém" | Dizia a mesma coisa duas vezes seguidas |
+| **Prolixismo** | Parágrafo da série reduzido a uma frase; "Davi rasgou as vestes" saiu (fica Jacó); calendário de Natal enxugado; Calvino/estoicos/CFW em três frases; "estávamos determinados" fundido ao ʿôlām; folha e vento em uma frase; Jacó lido num só bloco (Gn 32.24-30) | Mesmo conteúdo, menos palavras |
+| **Citação de apoio cortada** | Calvino sobre o v. 1 ("voto mais ardente"); Volf (a objeção e a citação); Lewis, *Malcolm*; Oswalt, "círculo vicioso"; Keller, "quanto custou?"; Calvino, "asilo dos piedosos" | Ilustram o que o texto já diz; o telos não depende delas |
+| **Leitura secundária cortada** | 1Pe 4.17; Rm 1.21 (vira paráfrase de uma linha); Rm 4.25 (vai para nota); Mc 15.33 (fica o v. 34); Gn 33.10; Ef 5.14 (fica "acordar e chamar o nome dele"); Is 65.1; 1Co 1.9; Gl 4.6 (vira eco na conclusão: "Aba, Pai!") | Textos-prova que repetiam um argumento já provado |
+| **Trecho cortado** | Vento × mãos e Jr 31.34 ("lembrar") no ponto III | Bom, mas lateral ao nó; o v. 9 já é explicado pela ira "tanto" e "para sempre" |
+| **Perguntas** | Blocos dos pontos de 5 para 3; movimentos de aplicação de 3 para 2; final mantido com 3 | Regra 6a.2 item 7 permite de três a cinco; ficaram as mais incômodas |
+
+## Notas de preservação
+
+> **Rm 1.24-32 lido inteiro**: mantido pela regra de não amaciar e pelo
+> pedido do Allan.
+> **As duas tribos políticas, com a lista de Paulo**: mantidas; é o
+> confronto mais concreto do sermão.
+> **O fio do rasgar** (v. 1 → Mc 1.10 → 14.63 → 15.38 → Hb 10.20 →
+> Jl 2.13): mantido inteiro; é a cristologia específica do texto.
+> **O cunhado e o motivo das justiças**: mantidos; é o combate ao
+> moralismo. **Jacó segurado e o Destino em você**: mantidos; é o combate
+> ao antinomismo e ao fatalismo.
+
+## Recomendações
+
+> **Tempo**: 5.300 palavras dão uns 36 min a 150 palavras por minuto e
+> uns 38 min a 140. Se ainda passar de 40, o próximo corte é a citação de
+> Davis sobre a pomba (ponto III), mantendo só "Deus rasgou o céu".
+> **Citações inline curtas** (Is 59.16, Is 65.17, Dt 31.17-18) ficaram
+> como menção no corpo, e não recuadas: são fragmentos de uma linha.
