@@ -59,7 +59,7 @@ function inline(text, base, ctx = {}) {
 }
 
 const used = new Set();
-const B = { font: BODY, size: 23, color: INK };
+const B = { font: BODY, size: Number(process.env.BODY_SIZE || 23), color: INK };
 function para(text, opts = {}) {
   return new Paragraph({
     spacing: { after: opts.after ?? 150, line: 300, lineRule: LineRuleType.AUTO },
