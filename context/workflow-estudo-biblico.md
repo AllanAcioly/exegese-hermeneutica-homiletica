@@ -634,6 +634,23 @@ Convicts", Redeemer, 7 mar. 1999). Vale para todo sermão e se soma à
   movimentos de aplicação (6a.1). Essa palavra é chamado ao
   arrependimento e à fé, e não acolhimento diluído.
 
+**7. Aplicação em perguntas abertas** (regra do Allan, 2026-11-29)
+- **No fim de cada ponto principal**, antes da volta ao nó, vem um bloco
+  de **perguntas abertas e profundas**, de três a cinco, que o ouvinte
+  responde para si mesmo, diante de Deus, no coração.
+- As perguntas fazem a contextualização: trazem o dia a dia e a cultura
+  (o ídolo da Fase 4) e os põem em contraste com a Palavra e com o
+  evangelho.
+- **Perguntas abertas, e não fechadas.** Nada de "você confia em Deus?",
+  que se responde com sim ou não. As perguntas começam com "o quê",
+  "onde", "por que", "quando", "em que" e "quanto", e não cabem num sim.
+- Depois das perguntas, **só uma ou duas frases imperativas**, que saem
+  do tema do ponto.
+- **No fim do sermão como um todo**, o mesmo padrão: perguntas que juntam
+  o sermão inteiro e uma ou duas frases imperativas finais.
+- Os movimentos de aplicação (6a.1) seguem esse padrão: guiados por
+  perguntas, com o "como" de Adams reduzido a um ou dois passos concretos.
+
 **Verificação (na 6a e na 6c.3)**:
 - A Big Idea cabe numa frase anunciável?
 - Os pontos a defendem?
@@ -643,6 +660,8 @@ Convicts", Redeemer, 7 mar. 1999). Vale para todo sermão e se soma à
 - O que nele é óbvio, e o que foi feito com isso?
 - Algum trecho foi amaciado ou cortado "por causa dos visitantes"? Se
   sim, restaurar.
+- Cada ponto termina com perguntas abertas (contexto × evangelho) e só
+  uma ou duas frases imperativas? O sermão termina do mesmo jeito?
 
 **Em estudos e aulas** (documento de estudo, `aula-indutiva-ipe`): o
 mesmo princípio — o nó do texto aparece cedo como a pergunta que guia a

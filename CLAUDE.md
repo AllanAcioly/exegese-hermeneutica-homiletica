@@ -164,6 +164,11 @@ sermão de Keller sobre o mesmo texto), todo sermão segue a Fase 6a.2 de
   é que o ouvinte se arrependa e volte, ou se ofenda com o evangelho e não
   volte. A ofensa tem de ser a do evangelho, e não a do pregador
   (grosseria e caricatura não entram)
+- **Aplicação em perguntas abertas** (2026-11-29): no fim de cada ponto e
+  do sermão, de três a cinco perguntas abertas e profundas (a cultura e o
+  dia a dia em contraste com a Palavra e o evangelho), para o ouvinte
+  responder a si mesmo diante de Deus. Depois, só uma ou duas frases
+  imperativas
 
 ## Princípios hermenêuticos não-negociáveis
 

@@ -622,3 +622,8 @@ gerar de novo os dois DOCX (tópicos e redigido).
    elas não mudam; quem espera uma Pessoa continua, porque a Pessoa não
    falhou"). A introdução fica como está. Textos propostos na conversa de
    2026-11-29.
+7. **Aplicação em perguntas abertas** (regra nova 6a.2, item 7): um bloco
+   de perguntas no fim dos pontos I, II e III e no fim do sermão, com uma
+   ou duas frases imperativas cada. Os dois movimentos de aplicação passam
+   a ser guiados por perguntas, com o "como" reduzido a um ou dois passos.
+   Perguntas propostas na conversa de 2026-11-29.
