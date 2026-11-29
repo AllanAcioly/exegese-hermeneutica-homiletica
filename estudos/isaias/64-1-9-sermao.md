@@ -9,7 +9,7 @@ novembro de 2026, com Santa Ceia.
 **Ideia central**: Você precisa que Deus rasgue os céus, e deveria tremer
 com isso.
 
-*Rascunho (Fase 6c). Todas as citações bíblicas estão na NAA, conferidas
+*Rascunho revisado (Fase 6c + polir-sermao). Todas as citações bíblicas estão na NAA, conferidas
 na Bíblia Online, e vêm recuadas para leitura no púlpito.*
 
 ---
@@ -39,21 +39,21 @@ sem interferir, que consola sem julgar, que fica por perto sem
 incomodar. Um Deus de bolso, que a gente tira quando precisa e guarda
 quando não precisa mais.
 
-Mas repare no calendário. Ainda nem era dezembro e a cidade já tinha
+Agora olhe o calendário. Ainda nem era dezembro e a cidade já tinha
 acendido as luzes de Natal. Os shoppings já têm árvore, a orla já tem
 decoração, a playlist já tocou "Então é Natal". Uma cultura que não quer
 nenhum Deus interferindo na sua vida passa dezembro inteiro celebrando a
 chegada de alguém. Celebramos a chegada sem esperar ninguém. Pulamos a
 espera e vamos direto para a festa.
 
-O Advento existe para nos devolver a espera. E ele começa, em todo o
+Advento quer dizer *vinda*. E existe para nos devolver a espera. Ele começa, em todo o
 mundo cristão, com este texto. Não começa num presépio. Começa com um
 grito.
 
 ### A pergunta que todo mundo faz
 
-E esse grito não é estranho para nós. Quando a vida desaba, todo mundo
-faz a mesma pergunta, crente ou não. J. Alec Motyer, comentando este
+Esse grito não é estranho para nós. Quando a vida desaba, todo mundo faz
+a mesma pergunta, crente ou não. J. Alec Motyer, comentando este
 capítulo, deu voz a ela:
 
 > "Por que ele não fez algo para controlar o mal, para mudar as
@@ -66,25 +66,23 @@ o silêncio de Deus. Ele escreve as palavras que o povo vai precisar dizer
 quando Deus parecer calado. É uma oração que Deus mesmo deu ao seu povo,
 uma oração, como disse um comentarista, "pré-aprovada".[^3]
 
-### Onde estamos
+### O Rei prometido
 
-Hoje começamos a série *O Rei Prometido*. São seis mensagens até o fim
-do ano: quatro promessas do Antigo Testamento nos domingos do Advento
-(Is 64, Is 40, Is 61 e 2Sm 7), o cumprimento no Culto das Luzes (Jo 1) e
-o fechamento no dia 27 (Hb 1). É o caminho da promessa ao cumprimento, e
-do cumprimento à consumação: Deus falou pelos profetas e, nestes últimos
-dias, falou pelo Filho.
+Nos quatro domingos do Advento, a igreja ouve quatro promessas do Antigo
+Testamento: Isaías 64, Isaías 40, Isaías 61 e 2 Samuel 7. No Natal, o
+cumprimento, em João 1. E, no último domingo do ano, Hebreus 1 junta
+tudo: Deus falou pelos profetas e, nestes últimos dias, falou pelo Filho.
+É o caminho da promessa ao cumprimento, e do cumprimento à consumação.
 
 ### A ideia central
 
-Este texto quer convencer você de duas coisas que parecem não combinar.
+Isaías quer convencer você de duas coisas que parecem não combinar.
 
 > **Você precisa que Deus rasgue os céus, e deveria tremer com isso.**
 
 Primeiro, que você precisa, desesperadamente, que Deus desça. Segundo,
-que você deveria tremer só de pensar nisso. E a oração de Isaías vai nos
-levar a um lugar onde as duas coisas cabem juntas. Esse lugar tem nome,
-e nós vamos chegar até ele no fim.
+que você deveria tremer só de pensar nisso. E a oração dele termina num
+lugar onde as duas coisas cabem juntas. Esse lugar tem nome.
 
 ---
 
@@ -101,7 +99,7 @@ devia estar rasgando as próprias vestes pede que Deus rasgue o céu.[^4] É
 como se o céu fosse um teto costurado por dentro, uma cortina fechada, e
 a oração fosse a mão que tenta abrir.
 
-Repare num detalhe que a nossa tradução não consegue mostrar. No
+Há um detalhe que a nossa tradução não consegue mostrar. No
 original, o verbo olha para trás. É o desejo de algo que *já devia ter
 acontecido*: "Ah, se tu já tivesses rasgado!".[^5] Este não é o grito de
 quem está pedindo pela primeira vez. É o grito de quem já pediu muitas
@@ -172,7 +170,7 @@ que se afastavam dele e o trocavam por outros deuses:
 > se encurvarão à matança.
 > — Isaías 65.11-12
 
-Repare no jogo de palavras amargo. Quem serve ao deus Destino será
+O jogo de palavras é amargo. Quem serve ao deus Destino será
 "destinado" à espada. No original, as duas palavras vêm da mesma raiz.[^10]
 Quem trocou o Deus que desce por uma força sem rosto acaba entregue a
 ela.
@@ -191,9 +189,11 @@ trocar um Deus pessoal por uma força impessoal.
   transforma em fatalismo: "Deus já decidiu tudo, então para que orar?".
 
 Essa última é a mais perigosa, porque parece doutrina. Calvino recusou
-exatamente isso. Ele disse que chamar a providência de Deus de "destino
-dos estoicos" é caluniá-la. E a nossa Confissão de Fé ensina que Deus, na
-sua providência, usa meios, e a oração é um deles.[^11] A soberania de
+exatamente isso. Os estoicos, filósofos gregos, criam num destino cego
+que governa tudo. Calvino disse que confundir a providência de Deus com o
+"destino dos estoicos" é caluniá-la. E a Confissão de Fé de Westminster,
+que a nossa igreja subscreve, ensina que Deus, na sua providência, usa
+meios, e a oração é um deles.[^11] A soberania de
 Deus não é um Destino. O Destino não tem rosto. A soberania de Deus tem
 nome de Pai e ouve um "Ah!".
 
@@ -212,8 +212,7 @@ estrela sabe o seu nome.
 
 ### 5. O que você quer, quando pede que ele desça?
 
-E aqui o texto nos pega numa segunda camada. Leia de novo o motivo do
-pedido: "para fazeres notório o teu nome" (v. 2). Isaías não quer só que
+O texto nos pega numa segunda camada. Leia de novo o motivo do pedido: "para fazeres notório o teu nome" (v. 2). Isaías não quer só que
 os problemas acabem. Ele quer o próprio Deus.
 
 Muitas vezes a nossa oração quer as dádivas de Deus sem querer Deus.
@@ -224,7 +223,7 @@ O Destino promete *alguma coisa*. A fé espera *Alguém*.
 ### Volta ao nó
 
 Então peça que ele desça. Você precisa disso mais do que imagina. Mas,
-antes, repare no fogo do versículo 2: "como quando o fogo acende os
+antes, olhe o fogo do versículo 2: "como quando o fogo acende os
 gravetos". Fogo que desce sobre quem?
 
 ---
@@ -233,9 +232,9 @@ gravetos". Fogo que desce sobre quem?
 
 ### 1. A virada que ninguém esperava
 
-Tudo o que vimos até agora pode ser resumido assim: "Eles não são apenas
-um povo que sofre. São um povo que pecou." Este é o ponto em que o texto
-vira a mira.
+Até aqui, parecia que o problema estava lá fora: nos inimigos, nas
+ruínas, no silêncio de Deus. Agora o texto vira a mira. Eles não são
+apenas um povo que sofre. São um povo que pecou.
 
 Nos versículos 1 a 3, o povo pede que Deus desça e queime os inimigos
 como gravetos. Agora leia o versículo 6:
@@ -246,10 +245,9 @@ como gravetos. Agora leia o versículo 6:
 > — Isaías 64.6
 
 Quem murcha como a folha? Quem é levado pelo vento? *Eles.* O fogo que
-pediram para os outros chegou primeiro à casa de quem pediu. Os
-comentaristas chamam isso de a grande ironia entre as duas estrofes:
-esperavam que o rosto de Deus fizesse as nações tremerem, e descobrem que
-eles é que estão murchando diante desse rosto.[^13] Pedro diria isso
+pediram para os outros chegou primeiro à casa de quem pediu. Motyer chama isso de "uma enorme ironia": esperavam que o rosto de Deus
+fizesse as nações tremerem, e descobrem que eles é que estão murchando
+diante desse rosto.[^13] Pedro diria isso
 séculos depois:
 
 > ¹⁷ Porque chegou o tempo de começar o juízo pela casa de Deus; e, se
@@ -259,7 +257,7 @@ séculos depois:
 
 ### 2. Os discípulos já fizeram este pedido
 
-Esta não é uma tentação só de Israel. Os discípulos de Jesus caíram nela.
+A tentação não é só de Israel. Os discípulos de Jesus caíram nela.
 Jesus estava a caminho de Jerusalém, e uma aldeia de samaritanos se
 recusou a recebê-lo. Veja a reação de dois dos discípulos mais próximos:
 
@@ -313,8 +311,7 @@ sempre', também o faz nosso pecado!".[^16]
 
 E nós não pecamos por ignorância. Pecamos sabendo. Motyer traduz assim a
 confissão do povo: "estávamos determinados a continuar pecando apesar de
-sua ira certa". Isso é
-para quem está há anos na igreja. Você sabe exatamente o que Deus pensa
+sua ira certa". Isso é para quem está há anos na igreja. Você sabe exatamente o que Deus pensa
 sobre aquilo que você continua fazendo. E continua.
 
 ### 5. O que o fogo encontra em nós
@@ -410,7 +407,7 @@ ferveria".[^21]
 > para nós, por favor, pois todos nós somos o teu povo.
 > — Isaías 64.8-9
 
-Repare: entre o versículo 7 e o versículo 8, o povo não melhorou. Não fez
+Entre o versículo 7 e o versículo 8, o povo não melhorou. Não fez
 promessa, não fez campanha, não se consertou. A única coisa que mudou foi
 para quem ele olha. "Mas agora, Senhor, tu és o nosso Pai."
 
@@ -462,7 +459,7 @@ duas coisas são para sempre. Como podem caber juntas?
 
 ### 3. As mãos que não soltam
 
-Antes de responder, repare num contraste dentro do próprio texto. No
+Antes da resposta, um contraste dentro do próprio texto. No
 versículo 6, a folha é arrancada pelo vento das iniquidades. No
 versículo 8, o barro está nas mãos do oleiro. O vento arranca, as mãos
 seguram. E Jesus juntou as duas imagens:
@@ -506,7 +503,8 @@ consumido: foi purificado.[^28] O fogo de Deus ou consome ou purifica. E
 o que decide é de onde vem a brasa: **do altar**, do lugar do sacrifício.
 
 E o mesmo livro mostra quem seria o sacrifício. Onde ninguém invocava,
-onde ninguém intercedia, o Servo do Senhor levou a culpa de todos:
+onde ninguém intercedia, aparece a figura que Isaías chama de Servo do
+Senhor, e ele leva a culpa de todos:
 
 > ⁶ Todos nós andávamos desgarrados como ovelhas; cada um se desviava pelo
 > seu próprio caminho, mas o Senhor fez cair sobre ele a iniquidade de
@@ -517,7 +515,7 @@ O mesmo "todos nós" de Isaías 64.6, agora caindo sobre outro.
 
 ### 5. Os céus se rasgaram, e veio uma pomba
 
-Setecentos anos depois, num rio da Judeia, a oração de Isaías foi
+Setecentos anos depois, no rio Jordão, a oração de Isaías foi
 respondida:
 
 > ¹⁰ Logo ao sair da água, Jesus viu os céus se abrindo e o Espírito
@@ -616,7 +614,8 @@ E, antes da bênção, precisa dizer o próprio nome. "Jacó" quer dizer
 > face, e a minha vida foi salva."
 > — Gênesis 32.30
 
-Viu o rosto de Deus e não morreu. É Isaías 64 inteiro numa noite.[^33]
+Peniel quer dizer "face de Deus". Jacó viu o rosto de Deus e não morreu.
+É Isaías 64 inteiro numa noite.[^33]
 
 ### 1. Pare de pedir fogo para os outros (o juiz em você)
 
@@ -665,11 +664,11 @@ espera.
 O que você parou de pedir, e chamou essa desistência de maturidade, de
 soberania de Deus ou de "deixa a vida me levar"?
 
-Talvez você tenha chegado à IPE ferido de outra igreja e decidiu não
-esperar mais nada de ninguém, nem de Deus. Talvez você seja o visitante
-que pensa: "Se Deus existisse, já teria feito alguma coisa". Talvez você
-seja o crente reformado que fala bonito da soberania e não ora há meses.
-Ou o jovem que pergunta ao mapa astral o que não pergunta ao Pai.
+O membro que chegou à IPE ferido de outra igreja e decidiu não esperar
+mais nada de ninguém, nem de Deus. O visitante que pensa: "Se Deus
+existisse, já teria feito alguma coisa". O crente reformado que fala
+bonito da soberania e não ora há meses. O jovem que pergunta ao mapa
+astral o que não pergunta ao Pai.
 
 A expectativa zero não protege, ela amputa. Quem não espera nada também
 não recebe nada, e vai encolhendo a alma para caber na decepção. E quem
