@@ -661,3 +661,84 @@ autoria). Texto enxugado de cerca de 7.200 para 5.300 palavras faladas
 (36-38 min), com 34 notas. O log está em `64-1-9-polimento.md`. Os
 pontos 6c.3 da v3 seguem valendo: nó, fio do rasgar, Rm 1 inteiro e as
 duas tribos foram preservados.
+
+## Avaliação das críticas externas da v4 (LM, GPT, Adapta), 2026-11-29
+
+Filtro: telos, Permanecer na Linha e as regras permanentes do Allan
+(6a.1; 6a.2 itens 1-7). Textos novos conferidos na NAA.
+
+**Aplicar (fortalecem sem custo relevante)**
+1. v. 5 × v. 6 (Adapta): "Tu sais ao encontro daquele que pratica a
+   justiça" — quem? Ninguém: "todos nós somos como o imundo". Abre a seção
+   II como argumento e prepara o *pāgaʿ* de 53.6.
+2. Finalidade do v. 2 (Adapta): "para fazeres notório o teu nome" — uma
+   frase na seção I (estava no v3 e saiu no enxugamento).
+3. "Mas agora" (Adapta, com achado nosso): é a virada de Is 42.25 → 43.1
+   (Deus "ateou fogo… os queimou" → "Mas agora, assim diz o Senhor, que o
+   criou… e que o formou"). Mesmo par fogo/"mas agora"/formar de 64.7-8.
+   Termo hebraico só em nota.
+4. "Porque" do v. 7 (GPT): a causalidade circular passa do texto. Is 59.2
+   (NAA) dá a direção: "os pecados que vocês cometem o levam a esconder o
+   seu rosto". Manter a ideia do Allan (ausência × paralisia) ancorada aí.
+5. Boas obras (GPT): uma frase — Isaías não chama de má a obediência que o
+   Espírito produz; destrói a pretensão de usá-la como moeda (CFW XVI).
+   Protege o combate duplo.
+6. "Oleiro" (Adapta): é o particípio do verbo de Gn 2.7 ("vem do verbo").
+7. "Em todo o mundo cristão" (GPT): exagero. Is 64 abre o Advento no Ano
+   B (lecionário comum e romano). Corrigir.
+8. GENI (Adapta): 34,9% é "mais de um terço", não "perto de".
+9. Advertência da Ceia (Adapta): 1Co 11.27-29 — examine-se e venha como
+   barro, não como credor; a mesa é alimento da aliança, não prêmio
+   (GPT). Coerente com a regra de não amaciar.
+10. Confissão da igreja depois das tribos (Adapta): o texto é "todos
+    nós"; o parágrafo termina na igreja, e não só no país. Não suaviza:
+    aperta.
+11. Ponte II → III (LM): duas linhas — "se o texto parasse no v. 7…".
+12. Abertura (Adapta): ideia central dita três vezes em cinco linhas;
+    "esse lugar tem nome" passa a "aparece no versículo 8".
+13. Conclusão (Adapta): "desceu em Belém; rasgou o céu no Jordão e o véu
+    no Calvário; vai fazê-lo outra vez".
+14. Frase-refrão (GPT): "Peça que ele venha, ainda que ele venha mudando
+    você" volta na conclusão.
+15. Precisões de púlpito (GPT/Adapta): v. 1 "o hebraico permite ler…"
+    (nota já registra); Jordão "começou a ser respondida"; "o mesmo verbo"
+    de Mc 1.10 e 15.38 dito uma vez; série *O Rei Prometido* como eco
+    (Is 6.5 "viram o Rei"; Mc 1.11 = Sl 2.7).
+
+**Aplicar com ajuste**
+- Lv 21.10 (Adapta): a NAA confirma que o sumo sacerdote "não… rasgará
+  as suas roupas", mas o contexto é o luto, e a tradição judaica posterior
+  mandava rasgar diante de blasfêmia (Mishná, Sanhedrin 7.5 [conferir]).
+  Dizer "a Lei o proibia" passa da linha. Usar em nota de Aprofundamento.
+- Mt 27.51-54 / Mc 15.39 (Adapta): não substituir Mc 13.26 (é o Evangelho
+  do dia e a segunda vinda, que o refrão final exige). Acrescentar uma
+  frase: no véu rasgado "a terra tremeu" (Mt 27.51) e um homem das nações
+  confessou (Mc 15.39) — eco de Is 64.1-2, sem chamar de cumprimento
+  literal.
+- "Deus rasgou… o Filho" (GPT): Is 53.10 e Rm 8.32 sustentam a ação do
+  Pai; manter Hb 10.20, mas trocar a frase da ponte para Joel por "não
+  poupou o Filho", preservando a entrega voluntária.
+- Herbert "prova a minha carne" (Adapta): *meat* = alimento; usar "prova
+  do meu alimento", com eco de Jo 6.55 em nota.
+- Pausa depois das perguntas (LM): manter a regra 6a.2/7 (três a cinco
+  perguntas), mas ordenar cada bloco com a mais cortante por último e
+  marcar *(silêncio)*.
+
+**Não aplicar (conflitam com decisões ou regras do Allan)**
+- Reduzir as perguntas a uma por ponto ou dissolver blocos (LM, GPT,
+  Adapta) — regra 6a.2 item 7.
+- Encurtar Rm 1.24-32 para vv. 24, 25, 28 (Adapta) — pedido expresso do
+  Allan, regra de não amaciar.
+- Tornar o parágrafo político "menos partidário" (GPT) — o Allan pediu
+  "mais forte ainda"; a simetria já é justa com os dois lados.
+- Reestruturar em quatro movimentos ou cortar para 28-30 min (GPT,
+  Adapta) — meta do Allan: 35-40 min.
+- Cortar ou mover Jacó (LM, GPT) — aprovado pelo Allan e já reduzido na
+  v4 a um bloco.
+- Hedging da data de Is 63–64 no púlpito (Adapta) — decisão do Allan;
+  a nota 3 já registra a leitura crítica.
+
+**Compensação de tempo**: os acréscimos somam cerca de 300 palavras.
+Compensar com Hb 7.25 e 2Co 5.17 como menção (Adapta: redundantes com Is
+53.12 e Is 65.17) e a citação de Davis sobre a pomba. Saldo: cerca de
+5.500 palavras, 37-39 min.
