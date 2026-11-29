@@ -159,3 +159,30 @@ em Cristo o fogo caiu sobre o Filho.
 > Davis sobre a pomba (ponto III), mantendo só "Deus rasgou o céu".
 > **Citações inline curtas** (Is 59.16, Is 65.17, Dt 31.17-18) ficaram
 > como menção no corpo, e não recuadas: são fragmentos de uma linha.
+
+---
+
+# v5 (2026-11-29): críticas externas aplicadas
+
+Base: avaliação das críticas LM, GPT e Adapta, registrada em
+`64-1-9-esboco.md`. Decisões do Allan: manter a data na introdução; só
+Hb 7.25 vira menção (2Co 5.17 e Davis ficam); *(silêncio)* depois da
+pergunta mais cortante; Lv 21.10 só em nota. Estrutura mantida (três
+pontos + aplicação + conclusão).
+
+| Tipo | Alteração |
+|------|-----------|
+| Argumento | Seção II abre com v. 5 × v. 6 ("Deus procura um justo e não encontra… até o dia em que houver Um") |
+| Precisão | v. 7: o "porque" ancorado em Is 59.2 (lido), sem causalidade circular; Dt 31.17-18 saiu |
+| Achado | "Mas agora": Is 42.25 → 43.1 (fogo, "mas agora", o Deus que forma), com ponte II → III ("se o texto parasse no v. 7…") e nota *wəʿattâ* |
+| Combate duplo | Frase sobre boas obras: a obediência que o Espírito produz não é má; o que cai é a justiça como moeda |
+| Finalidade | v. 2: "para fazeres notório o teu nome" volta à seção I |
+| Coletivo | Tribos terminam na confissão da igreja: "É esta igreja, e é hoje, antes da mesa" |
+| Ceia | 1Co 11.26-28 lido; "venha como barro, e não como credor"; a mesa como alimento da aliança |
+| Cristo | Mc 15.39 lido e Mt 27.51 mencionado (eco de Is 64.1-2 no Calvário); "não poupou o próprio Filho" na ponte para Joel; Mc 1.11 = Sl 2 (o Rei, eco da série); o mesmo verbo de Mc 1.10 e 15.38; o altar como lugar do sacrifício substitutivo |
+| Precisão | "em todo o mundo cristão" → "neste ano, boa parte da igreja" (nota do lecionário); "mais de um terço" (GENI); "oleiro vem do verbo"; Jordão "começou a ser respondida"; v. 1 "o hebraico permite ler" (nota com a leitura precativa); conclusão "desceu em Belém; rasgou o céu no Jordão e o véu no Calvário"; Herbert "prova do meu alimento" |
+| Oralidade | Refrão "peça que ele venha, ainda que ele venha mudando você" volta na conclusão; perguntas reordenadas com a mais cortante por último e *(silêncio)* |
+| Cortes | Hb 7.25 vira menção; citações de Calvino (cerimônias, ordem) viram nota; enxugados o Destino, os ídolos, Jacó e a oração final |
+| Notas | 37 (novas: lecionário, *wəʿattâ*, Lv 21.10/Mishná; ampliadas: *lû*, Herbert) |
+
+Tempo: cerca de 5.660 palavras faladas, uns 38-40 min.

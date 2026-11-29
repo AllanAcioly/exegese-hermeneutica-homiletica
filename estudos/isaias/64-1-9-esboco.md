@@ -662,7 +662,7 @@ autoria). Texto enxugado de cerca de 7.200 para 5.300 palavras faladas
 pontos 6c.3 da v3 seguem valendo: nó, fio do rasgar, Rm 1 inteiro e as
 duas tribos foram preservados.
 
-## Avaliação das críticas externas da v4 (LM, GPT, Adapta), 2026-11-29
+## Avaliação das críticas externas da v4 (LM, GPT, Adapta), 2026-11-29 — APLICADA na v5
 
 Filtro: telos, Permanecer na Linha e as regras permanentes do Allan
 (6a.1; 6a.2 itens 1-7). Textos novos conferidos na NAA.
