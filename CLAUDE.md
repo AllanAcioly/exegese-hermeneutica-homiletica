@@ -214,6 +214,10 @@ assets/                             — identidade visual e recursos gráficos
   build_sermao.js                   — gera o DOCX do sermão (layout IPE, notas de
                                       rodapé reais do Word) a partir do .md:
                                       node assets/build_sermao.js <md> <docx> "<CABEÇALHO>"
+                                      (MODE=esboco gera o esboço em tópicos no
+                                      formato de Um Reino de Amigos: quadro
+                                      :::coord, minutagem {N min}, listas
+                                      numeradas e caixas "→ O nó volta")
 
 ilustracoes/                        — banco vivo de ilustrações de pregação
   banco-ilustracoes.md              — acervo com fonte, tags, fim homilético e

@@ -11,6 +11,18 @@ com isso.
 
 ---
 
+:::coord
+**Telos (Fase 2):** o Espírito Santo incluiu esta passagem para ensinar o povo de Deus, quando Deus parece ausente e calado por causa do pecado desse mesmo povo, a clamar para que ele rasgue os céus e desça: confessando que não tem justiça alguma para merecer essa vinda e esperando nele somente por causa do que ele é — Pai, oleiro e dono de um povo que é dele.
+
+**Ideia central:** você precisa que Deus rasgue os céus, e deveria tremer com isso.
+
+**O nó:** pedimos que Deus desça e queime os outros. Mas, quando Deus desce, o fogo começa por quem pediu. Como pedir a vinda de um Deus diante de quem nós mesmos murchamos?
+
+**Ídolo (Fase 3):** acostumar-se com a ausência de Deus. Dois rostos: o do **juiz particular** (controle: "eu faço a justiça", "minhas justiças bastam") e o do **Destino** (resignação: "ele não vai descer", fatalismo, desistência).
+
+**Tempo-alvo:** 38 a 40 minutos. Os minutos de cada parte estão no título.
+:::
+
 **Leitura**: Isaías 64.1-9 (NAA)
 
 > ¹ Ah! Se fendesses os céus e descesses! Se os montes tremessem na tua presença, ² como quando o fogo acende os gravetos, como quando faz ferver a água, para fazeres notório o teu nome aos teus adversários, e para que as nações tremam diante de ti! ³ Quando fizeste coisas terríveis, que nós nem esperávamos, desceste, e os montes tremeram diante de ti. ⁴ Porque desde a antiguidade não se ouviu, nem com os ouvidos se percebeu, nem com os olhos se viu Deus além de ti, que trabalha para aquele que nele espera. ⁵ Tu sais ao encontro daquele que com alegria pratica a justiça, daqueles que se lembram de ti nos teus caminhos. Eis que te iraste, porque pecamos. Por muito tempo temos pecado; como, então, seremos salvos? ⁶ Todos nós somos como o imundo, e todas as nossas justiças são como trapo da imundícia. Todos nós murchamos como a folha; e as nossas iniquidades nos arrastam como um vento. ⁷ Não há ninguém que invoque o teu nome, que se disponha a apegar-se a ti. Porque escondes de nós o teu rosto e nos consomes por causa das nossas iniquidades. ⁸ Mas agora, Senhor, tu és o nosso Pai. Nós somos o barro, e tu és o nosso oleiro; e todos nós somos obra das tuas mãos. ⁹ Não te enfureças tanto, ó Senhor, nem te lembres para sempre da nossa iniquidade. Olha para nós, por favor, pois todos nós somos o teu povo.[^1]
@@ -26,40 +38,20 @@ abrigados no Filho que tu mandaste. Em nome de Jesus, amém.
 
 ---
 
-## Introdução
+## Introdução: um Deus que desce {5 min}
 
-### O Deus que não incomoda
-
-Pouca gente hoje quer um Deus que desce. Queremos um Deus que ajuda sem
-interferir, que consola sem julgar, que fica por perto sem incomodar. Um
-Deus de bolso: a gente tira quando precisa e guarda quando não precisa
-mais.
-
-Mas olhe o calendário. Ainda nem era dezembro e a cidade já tinha acendido
-as luzes de Natal. Uma cultura que não quer nenhum Deus interferindo na
-sua vida passa o mês inteiro celebrando a chegada de alguém. Celebramos a
-chegada sem esperar ninguém. Pulamos a espera e vamos direto para a
-festa.
-
-Advento quer dizer *vinda*. E o Advento existe para nos devolver a
-espera. Por isso, neste ano, boa parte da igreja cristã começa o Advento
-com este texto.[^2] Não começa num presépio. Começa com um grito.
-
-### A pergunta que todo mundo faz
-
-Esse grito não é estranho para nós. Quando a vida desaba, todo mundo faz
-a mesma pergunta, crente ou não. J. Alec Motyer, comentando este
-capítulo, deu voz a ela:
+1. **O Deus de bolso**
+   - Queremos um Deus que ajuda sem interferir, consola sem julgar, fica por perto sem incomodar: a gente tira quando precisa e guarda quando não precisa mais.
+   - A cidade acendeu as luzes de Natal antes de dezembro. Uma cultura que não quer Deus interferindo celebra a chegada de alguém. Celebramos a chegada sem esperar ninguém.
+   - Advento quer dizer *vinda*: existe para nos devolver a espera. Neste ano, boa parte da igreja começa o Advento com este texto.[^2] Não com um presépio, mas com um grito.
+2. **A pergunta que todo mundo faz**
 
 > "Por que ele não fez algo para controlar o mal, para mudar as
 > circunstâncias e as pessoas, para resgatar os seus — em vez de, como
 > parece, não ter feito nada!"[^3]
 
-### Por que esta oração existe
-
-Isaías 64 é a resposta de Deus a essa pergunta. E a resposta vem num
-formato surpreendente: uma oração. Para entendê-la, leia os versículos
-que vêm logo depois dela:
+3. **Por que esta oração existe**
+   - Isaías 64 responde à pergunta com uma oração. Para entendê-la, leia o que vem logo depois:
 
 > ¹⁰ As tuas santas cidades estão desertas. Sião virou um deserto;
 > Jerusalém está arrasada. ¹¹ O nosso templo santo e glorioso, em que
@@ -68,57 +60,32 @@ que vêm logo depois dela:
 > conter, ó Senhor? Ficarias calado e nos afligirias ainda mais?
 > — Isaías 64.10-12
 
-É o ano 586 antes de Cristo. A Babilônia derrubou os muros de Jerusalém,
-queimou o templo e levou o povo para o exílio. E o povo sabe por quê: não
-foi descuido de Deus, foi o pecado deles. O mais impressionante é que
-Isaías escreveu estas palavras mais de um século antes de isso
-acontecer.[^4] Deus pôs na boca do seu povo a oração de que ele ia
-precisar antes de o desastre chegar. É uma oração, como disse um
-comentarista, "pré-aprovada".[^5] E ela termina sem resposta:
-"Ficarias calado?". A resposta só vem no capítulo seguinte.
-
-### A ideia central
-
-É o primeiro sermão da série *O Rei Prometido*: quatro promessas no
-Advento, o cumprimento no Natal. E Isaías quer convencer você de duas
-coisas que parecem não combinar:
+   - 586 a.C.: a Babilônia derruba os muros, queima o templo e leva o povo para o exílio. Não por descuido de Deus, mas pelo pecado do povo.
+   - Isaías escreveu mais de um século antes.[^4] Deus pôs na boca do povo a oração de que ele ia precisar, antes do desastre: uma oração "pré-aprovada".[^5]
+   - Ela termina sem resposta ("Ficarias calado?"). A resposta só vem no capítulo 65.
+4. **A ideia central**
+   - Primeiro sermão de *O Rei Prometido*: quatro promessas no Advento, o cumprimento no Natal.
 
 > **Você precisa que Deus rasgue os céus, e deveria tremer com isso.**
 
-A oração termina num lugar onde as duas coisas cabem juntas. Esse lugar
-tem nome, mas só aparece no versículo 8. Até lá, o texto nos deixa com o
-grito.
+   - A oração termina num lugar onde as duas coisas cabem juntas. Esse lugar tem nome, mas só aparece no versículo 8. Até lá, o texto nos deixa com o grito.
 
 ---
 
-## I. Você precisa que ele desça: sem um Deus que desce, sobram a espada, o desespero ou o Destino (vv. 1-4)
+## I. Você precisa que ele desça: sem um Deus que desce, sobram a espada, o desespero ou o Destino (vv. 1-4) {8 min}
 
-### 1. O verbo do luto: rasgar
+### A. O grito: "Ah! Se fendesses os céus!" (v. 1)
 
 > ¹ Ah! Se fendesses os céus e descesses! Se os montes tremessem na tua
 > presença,
 > — Isaías 64.1
 
-"Fender" é rasgar. É o verbo de quem rasga a roupa no luto e no
-arrependimento, como Jacó fez quando pensou que José estava morto. O povo
-que devia rasgar as próprias vestes, de luto pelo próprio pecado, pede
-que Deus rasgue o céu.[^6] É como se o céu fosse um tecido fechado,
-costurado por dentro, que só Deus pode romper. A oração é a mão que puxa
-a costura.
+1. *O verbo do luto.* "Fender" é rasgar, como se rasga a roupa no luto (Jacó por José). O povo que devia rasgar as vestes pelo próprio pecado pede que Deus rasgue o céu.[^6]
+   - O céu como tecido costurado por dentro, que só Deus rompe. A oração é a mão que puxa a costura.
+   - **Guarde esse verbo. Ele vai voltar.**
+2. *Um grito atrasado.* O hebraico permite ler: "Ah, se tu já tivesses rasgado!".[^7] É o grito de quem já pediu muitas vezes: por que ainda não?
 
-Guarde esse verbo. Ele vai voltar.
-
-### 2. Um grito atrasado
-
-E há um detalhe que a nossa tradução não mostra. O hebraico permite ler
-o verbo olhando para trás, e muitos o leem assim: "Ah, se tu já tivesses
-rasgado!".[^7] Não é o grito de
-quem pede pela primeira vez. É o grito de quem já pediu muitas vezes e
-agora pergunta: por que ainda não?
-
-### 3. Um Deus que acerte as contas
-
-E o que eles pedem? Não é consolo. É justiça.
+### B. O pedido: um Deus que acerte as contas (vv. 2-3)
 
 > ² como quando o fogo acende os gravetos, como quando faz ferver a água,
 > para fazeres notório o teu nome aos teus adversários, e para que as
@@ -126,35 +93,16 @@ E o que eles pedem? Não é consolo. É justiça.
 > nem esperávamos, desceste, e os montes tremeram diante de ti.
 > — Isaías 64.2-3
 
-Eles se lembram do Sinai: o monte que tremeu, o fogo que desceu, o Egito
-derrotado. Com o templo em cinzas e os inimigos rindo, querem que Deus
-faça de novo. Que desça, que o fogo caia, que os opressores virem cinza.
-Mas repare no propósito que o próprio versículo dá: "para fazeres notório
-o teu nome". O alvo da descida não é a vingança deles. É que Deus seja
-conhecido.
+1. *Lembram o Sinai.* O monte que tremeu, o fogo que desceu, o Egito derrotado. Com o templo em cinzas, querem que Deus faça de novo.
+2. *O propósito.* "Para fazeres notório o teu nome": o alvo não é a vingança deles, é que Deus seja conhecido.
+3. *Isso é pedir a ira de Deus.* Não mau humor nem ego ferido: a oposição firme, constante e incorruptível de Deus contra o mal; a garantia de que nenhuma conta fica sem acerto.[^8]
+4. *No Rio.* Mais de um terço da Região Metropolitana vive sob grupos armados.[^9] Diga à mãe que enterrou o filho da bala perdida que Deus não julga ninguém.
 
-Isso é pedir a ira de Deus. A ira de Deus na Bíblia não é mau humor, nem
-ego ferido, nem explosão de quem perdeu o controle. É a oposição firme,
-constante e incorruptível de Deus contra o mal. É a garantia de que
-nenhuma conta neste mundo vai ficar sem acerto.[^8]
+### C. Sem um Deus que desce, sobram três saídas
 
-### 4. Sem um Deus que desce, sobram três saídas
-
-Traga isso para o Rio. Mais de um terço da população da Região
-Metropolitana vive sob o controle ou a influência de grupos armados.[^9]
-Vá dizer a uma mãe que enterrou o filho atingido por uma bala perdida que
-Deus não julga ninguém. Sem um Deus que desce para acertar as contas,
-sobram três saídas.
-
-**A primeira é a espada**: se ninguém vai fazer justiça, eu faço com as
-minhas mãos. É o "bandido bom é bandido morto". **A segunda é o desespero**:
-nada nunca será acertado, e a vida é uma sequência de injustiças sem
-sentido. **A terceira é a mais sutil, e talvez a mais carioca: o Destino.**
-
-### 5. O Destino: o deus que nunca desce
-
-Isaías conhecia essa terceira saída. No capítulo seguinte, Deus fala dos
-que se afastavam dele:
+1. **A espada:** "eu faço justiça com as minhas mãos" ("bandido bom é bandido morto").
+2. **O desespero:** nada nunca será acertado.
+3. **O Destino:** a mais sutil, e talvez a mais carioca.
 
 > ¹¹ Mas quanto a vocês que se afastam do Senhor, que se esquecem do meu
 > santo monte, que preparam uma mesa para a deusa Fortuna e misturam
@@ -162,49 +110,26 @@ que se afastavam dele:
 > se encurvarão à matança.
 > — Isaías 65.11-12
 
-O jogo de palavras é amargo: quem serve ao deus Destino será "destinado"
-à espada.[^10] Quem troca o Deus que desce por uma força sem rosto
-acaba entregue a ela. É o que Paulo diria depois:
+   - Quem serve ao Destino é "destinado" à espada.[^10] Quem troca o Deus que desce por uma força sem rosto acaba entregue a ela:
 
 > ²⁵ Eles trocaram a verdade de Deus pela mentira, adorando e servindo a
 > criatura em lugar do Criador […]
 > — Romanos 1.25
 
-O Destino hoje não é só aposta. É toda troca de um Deus pessoal por uma
-força impessoal: "era a hora dele", "tava escrito", "deixa a vida me
-levar", o mapa astral, o "manifestar" para o universo. O evangélico "determina" e "decreta", e isso é o
-Destino com vocabulário cristão: troca a súplica por uma técnica de
-controle. E o presbiteriano às vezes transforma a soberania de Deus em
-fatalismo: "Deus já decidiu tudo, então para que orar?".
+   - **Hoje:** "era a hora dele", "tava escrito", "deixa a vida me levar"; o mapa astral e o "manifestar"; o evangélico que "determina" e "decreta" (o Destino com vocabulário cristão: técnica no lugar da súplica); o presbiteriano que faz da soberania fatalismo ("então para que orar?").
+   - **O mais perigoso, porque parece doutrina.** Calvino chamou de calúnia confundir a providência com o destino dos estoicos; a Confissão ensina que Deus usa meios, e a oração é um deles.[^11] O Destino não tem rosto. A soberania de Deus tem nome de Pai e ouve um "Ah!".
 
-Essa última é a mais perigosa, porque parece doutrina. Calvino chamou de
-calúnia confundir a providência de Deus com o destino cego dos estoicos.
-E a nossa Confissão de Fé ensina que Deus, na sua providência, usa meios,
-e a oração é um deles.[^11] O Destino não tem rosto. A soberania de
-Deus tem nome de Pai e ouve um "Ah!".
-
-### 6. O Deus que ninguém viu e que trabalha
+### D. O Deus que trabalha por quem espera (v. 4)
 
 > ⁴ Porque desde a antiguidade não se ouviu, nem com os ouvidos se
 > percebeu, nem com os olhos se viu Deus além de ti, que trabalha para
 > aquele que nele espera.
 > — Isaías 64.4
 
-Os ídolos se veem e se tocam: o bilhete se compra, o mapa se imprime. O
-Deus de Israel ninguém viu, e é o único que trabalha por quem espera
-nele. Ele é Salvador.[^12] O Destino não trabalha para ninguém. Só
-acontece.
+1. *Os ídolos se veem; Deus ninguém viu.* E é o único que trabalha por quem espera nele. Ele é Salvador.[^12] O Destino não trabalha para ninguém: só acontece.
+2. *Esperar alguma coisa ou esperar Alguém.* Não quem espera algo, mas quem espera *nele*. A igreja não espera que o ano termine melhor: espera uma Pessoa. Não "Senhor, deixa a situação mais confortável", mas "Senhor, vem!". O Destino promete alguma coisa. A fé espera Alguém.
 
-### 7. Esperar alguma coisa ou esperar Alguém
-
-E repare: não é quem espera alguma coisa, é quem espera *nele*. Dá para
-esperar que as circunstâncias melhorem, e dá para esperar Alguém. No
-Advento, a igreja não espera que o ano termine melhor, que a economia
-ajude ou que o diagnóstico mude. Espera uma Pessoa. O "Ah!" de Isaías não
-diz "Senhor, deixa a situação um pouco mais confortável". Diz "Senhor,
-vem!". O Destino promete alguma coisa. A fé espera Alguém.
-
-### Perguntas para o coração
+**Perguntas para o coração**
 
 - Se Deus lhe desse neste ano tudo o que você pediu (a saúde, o dinheiro,
   a reconciliação, o filho de volta) e nunca mais aparecesse, quanto tempo
@@ -219,19 +144,13 @@ vem!". O Destino promete alguma coisa. A fé espera Alguém.
 **Pare de pedir só que as coisas mudem. Peça que ele venha, ainda que ele
 venha mudando você.**
 
-### Volta ao nó
-
-Então peça que ele desça. Mas olhe de novo o fogo do versículo 2: "como
-quando o fogo acende os gravetos". Fogo que desce sobre quem?
+> **→ O nó volta:** então peça que ele desça. Mas olhe de novo o fogo do v. 2: "como quando o fogo acende os gravetos". Fogo que desce sobre quem?
 
 ---
 
-## II. E deveria tremer: quando Deus desce, o fogo começa por quem pediu (vv. 5-7)
+## II. E deveria tremer: quando Deus desce, o fogo começa por quem pediu (vv. 5-7) {9 min}
 
-### 1. Deus procura um justo e não encontra
-
-Até aqui, o problema parecia estar lá fora: nos inimigos, nas ruínas, no
-silêncio de Deus. Agora o texto vira a mira.
+### A. Deus procura um justo e não encontra (vv. 5-6)
 
 > ⁵ Tu sais ao encontro daquele que com alegria pratica a justiça,
 > daqueles que se lembram de ti nos teus caminhos. Eis que te iraste,
@@ -239,110 +158,59 @@ silêncio de Deus. Agora o texto vira a mira.
 > salvos?
 > — Isaías 64.5
 
-Deus sai ao encontro de quem pratica a justiça. Quem? Onde está esse
-justo? O versículo 6 responde, e a resposta é devastadora: ninguém.
+1. *Quem?* Deus sai ao encontro de quem pratica a justiça. Onde está esse justo? O v. 6 responde: ninguém.
 
 > ⁶ Todos nós somos como o imundo, e todas as nossas justiças são como
 > trapo da imundícia. Todos nós murchamos como a folha; e as nossas
 > iniquidades nos arrastam como um vento.
 > — Isaías 64.6
 
-Deus procura gente justa com quem se encontrar, e não encontra. A Bíblia
-inteira vai viver dessa tensão, até o dia em que houver Um.
-
-### 2. O fogo chega primeiro a quem pediu
-
-O fogo que pediram para os outros chegou primeiro à casa de quem pediu.
-Motyer chama isso de "uma enorme ironia".[^13] E a tentação não é só de
-Israel:
+   - A Bíblia inteira vai viver dessa tensão, até o dia em que houver Um.
+2. *A ironia.* O fogo pedido para os outros chega primeiro à casa de quem pediu.[^13] Tiago e João fizeram o mesmo pedido:
 
 > ⁵⁴ Vendo isto, os discípulos Tiago e João perguntaram: — Senhor, quer
 > que mandemos descer fogo do céu para os consumir? ⁵⁵ Mas Jesus,
 > voltando-se, os repreendeu.
 > — Lucas 9.54-55
 
-"Descer fogo do céu" é Isaías 64.1-2 pedido contra os outros. E Jesus os
-repreende, porque estava indo a Jerusalém para receber o fogo ele
-mesmo.[^14]
+   - Jesus os repreende: ele ia a Jerusalém receber o fogo ele mesmo.[^14]
+3. *Duas persistências.* "Desde a antiguidade" (v. 4) e "por muito tempo" (v. 5) são a mesma palavra: Deus persiste em ser quem é, e nós persistimos no pecado.[^15]
+   - Não por ignorância: "estávamos determinados a continuar pecando apesar de sua ira certa" (Motyer). Você sabe o que Deus pensa daquilo que continua fazendo. E continua.
 
-### 3. Duas persistências
+### B. O que o fogo encontra em nós (v. 6)
 
-Volte ao versículo 5. No original, o "desde a antiguidade" do versículo 4 e o "por muito tempo"
-do versículo 5 são a mesma palavra. Deus persiste para sempre em ser quem
-é, e nós persistimos para sempre no nosso pecado.[^15] E não por
-ignorância. Motyer traduz a confissão assim: "estávamos determinados a
-continuar pecando apesar de sua ira certa". Você sabe exatamente o que
-Deus pensa daquilo que você continua fazendo. E continua.
+1. *Imundo.* A palavra do leproso, de roupa rasgada, gritando "Impuro!", fora da presença de Deus.[^16]
+2. *Trapo.* Não os nossos *pecados*: as nossas *justiças*. Como o bem pode cheirar mal? Pelo motivo: faço o mal para ser o meu senhor; faço o bem para ser o meu salvador, pôr Deus em dívida comigo e não precisar de graça.[^17]
+   - **O teste do cunhado:** fiel, honesto, presente no culto, e irritado porque a vida do cunhado que não liga para Deus dá certo. Por que você fazia tudo certo? Se era para Deus lhe dever, a sua justiça é trapo.
+   - **Salvaguarda:** Isaías não chama de má a obediência que o Espírito produz em quem crê. Destrói a pretensão de usar qualquer justiça nossa como moeda para comprar Deus.
+3. *Folha e vento.* O pecado é uma força que arrasta a vida. E "todos nós": nem o profeta se exclui.
 
-### 4. O que o fogo encontra em nós
-
-Agora as imagens do versículo 6. "Imundo" é a palavra do leproso, que
-andava de roupa rasgada gritando "Impuro!" e não podia entrar na presença
-de Deus.[^16] O povo que pedia que Deus descesse se descobre do lado de
-fora do templo.
-
-Depois vem a frase mais chocante. Isaías não diz que os nossos *pecados*
-são trapo. Isso todo mundo aceita. Diz "todas as nossas *justiças*". Como
-o bem pode cheirar mal? Pelo motivo. Faço o mal porque quero ser o meu
-próprio senhor. Faço o bem porque quero ser o meu próprio salvador: pôr
-Deus em dívida comigo e não precisar de graça.[^17]
-
-Quer um teste? Você é fiel no casamento, honesto no trabalho, presente no
-culto. E vive irritado, porque a sua vida não dá certo, e a do seu
-cunhado, que não está nem aí para Deus, dá. "Eu faço tudo certo e olha o
-que eu ganho." Por que você fazia tudo certo? Se era para Deus lhe dever
-alguma coisa, a sua justiça é trapo. Isaías não está dizendo que a
-obediência que o Espírito produz em quem crê é má. Está destruindo a
-pretensão de usar qualquer justiça nossa como moeda para comprar Deus.
-
-E a folha e o vento: o pecado não é só uma lei quebrada, é uma força que
-arrasta a vida para onde ninguém quer ir. E repare no "todos nós". Nem o
-profeta se exclui.
-
-### 5. O sintoma mais grave: ninguém chama
-
-Então vem o sintoma mais grave.
+### C. O sintoma mais grave: ninguém chama (v. 7)
 
 > ⁷ Não há ninguém que invoque o teu nome, que se disponha a apegar-se a
 > ti. Porque escondes de nós o teu rosto e nos consomes por causa das
 > nossas iniquidades.
 > — Isaías 64.7
 
-O pior diagnóstico não é o pecado. É ninguém orar. "Se disponha" é,
-literalmente, "se desperte": ninguém acorda, ninguém se agarra a Deus.
-Uma igreja que cresce, como a nossa, pode ter culto, programação e
-reunião de oração funcionando, e ninguém invocar o nome de verdade.[^18]
-
-### 6. O rosto escondido: Deus entrega
-
-E leia o "porque". Ninguém invoca, porque Deus escondeu o rosto. E por
-que ele escondeu o rosto? O próprio Isaías já tinha respondido:
+1. *Ninguém ora.* "Se disponha" é "se desperte": ninguém acorda, ninguém se agarra a Deus. Uma igreja que cresce pode ter tudo funcionando e ninguém invocar o nome de verdade.[^18]
+2. *O rosto escondido.* Ninguém invoca porque Deus escondeu o rosto. E por que ele o escondeu?
 
 > ² Mas as iniquidades de vocês fazem separação entre vocês e o seu Deus;
 > e os pecados que vocês cometem o levam a esconder o seu rosto de vocês,
 > para não ouvir os seus pedidos.
 > — Isaías 59.2
 
-O pecado esconde o rosto de Deus, e o rosto escondido deixa o povo sem
-oração. A ausência de Deus e a paralisia do homem se alimentam uma da
-outra.
+   - O pecado esconde o rosto de Deus, e o rosto escondido deixa o povo sem oração. A ausência de Deus e a paralisia do homem se alimentam uma da outra.
+3. *Deus entrega.* "Nos consomes" é "nos derretes na mão das nossas iniquidades"; a tradução grega: "nos entregaste".[^19] Deus não precisou de raio: bastou soltar o povo nas mãos do que ele escolheu.
 
-E a última frase, "nos consomes", é literalmente "nos derretes na mão das
-nossas iniquidades". A antiga tradução grega leu: "nos entregaste".[^19]
-Deus não precisou de raio. Bastou soltar o povo nas mãos daquilo que ele
-mesmo escolheu. Paulo descreve isso com o mesmo verbo:
-
-### 7. Romanos 1: a ira que já está descendo
+### D. Romanos 1: a ira que já está descendo
 
 > ¹⁸ A ira de Deus se revela do céu contra toda impiedade e injustiça dos
 > seres humanos que, por meio da sua injustiça, suprimem a verdade.
 > — Romanos 1.18
 
-"Do céu." O povo de Isaías pediu que a ira descesse do céu sobre os
-outros. Paulo diz que ela já está descendo, sem raio e sem barulho. A
-raiz é a mesma de Isaías 64.7: não glorificaram a Deus nem lhe deram
-graças. E então ele repete três vezes "Deus os entregou", cada vez mais
-fundo:
+1. *"Do céu".* O povo pediu ira do céu sobre os outros; Paulo diz que ela já está descendo, sem raio e sem barulho. A raiz é a do v. 7: não glorificaram a Deus nem lhe deram graças.
+2. *Três vezes "Deus os entregou", cada vez mais fundo:*
 
 > ²⁴ Por isso, Deus os entregou à impureza, pelos desejos do coração deles,
 > para desonrarem o seu corpo entre si. ²⁵ Eles trocaram a verdade de Deus
@@ -365,41 +233,27 @@ fundo:
 > que as praticam.
 > — Romanos 1.24-32
 
-Entregues aos desejos, depois às paixões, por fim à própria mente. É a
-folha arrastada pelo vento. O silêncio de Deus não é Deus parado. É Deus
-fazendo a coisa mais terrível de todas: entregando você àquilo que você
-escolheu. "Por que ele não faz nada?" Às vezes a resposta é esta: ele
-está fazendo. Está deixando.
+   - Aos desejos, às paixões, à própria mente: a folha arrastada pelo vento. O silêncio de Deus não é Deus parado: é Deus entregando você ao que você escolheu. "Por que ele não faz nada?" Ele está fazendo. Está deixando.
 
-### 8. O giro de Paulo e as duas tribos
+### E. O giro de Paulo e as duas tribos
 
-E aqui todo religioso aplaude: os pagãos, os imorais, os "de fora". Até
-que Paulo vira a mira, como Isaías:
+1. *Todo religioso aplaude, até que Paulo vira a mira:*
 
 > ¹ Por isso, você é indesculpável quando julga os outros, não importando
 > quem você é. Pois, naquilo que julga o outro, você está condenando a si
 > mesmo, porque pratica as mesmas coisas que condena.
 > — Romanos 2.1
 
-Faz menos de dois meses que este país foi às urnas. Quantos aqui oraram o
-versículo 1 nas eleições? "Desce, Senhor, e faz as nações tremerem." E
-cada um sabia quais eram as nações. De um lado, o crente que chama o
-outro de "comunista" e "inimigo da família" e pede que Deus varra "essa
-gente" do mapa. Do outro, o crente que chama o primeiro de "fascista" e
-"fundamentalista" e pede justiça contra "esse tipo de gente". Grupos de
-família rachados. Irmãos de igreja que não se cumprimentam desde
-outubro. Leia de novo a lista de Paulo: "difamadores, caluniadores,
-insolentes, arrogantes". E o fim dela: "aprovam os que as praticam". Você
-aplaude a calúnia quando ela sai do seu lado? Os dois lados oram por
-fogo, e os dois oram pelo mesmo endereço: a casa do vizinho.
+2. *As eleições.* Menos de dois meses atrás, quantos oraram o v. 1 nas urnas? Cada um sabia quais eram as "nações".
+   - De um lado, o crente que chama o outro de "comunista" e "inimigo da família" e pede que Deus varra "essa gente" do mapa.
+   - Do outro, o crente que chama o primeiro de "fascista" e "fundamentalista" e pede justiça contra "esse tipo de gente".
+   - Famílias rachadas; irmãos de igreja que não se cumprimentam desde outubro.
+   - A lista de Paulo: "difamadores, caluniadores, insolentes, arrogantes"… "aprovam os que as praticam". Você aplaude a calúnia quando ela sai do seu lado?
+   - Os dois lados oram por fogo, e pelo mesmo endereço: a casa do vizinho.
+3. *O versículo 1 sem o versículo 6.* Conservadores e progressistas dizem a mesma frase: "se todo mundo fosse como eu, o mundo não estaria em crise".[^20]
+   - **Não é só o país que precisa de confissão. É esta igreja, e é hoje, antes da mesa.**
 
-Keller observou que religiosos e irreligiosos, conservadores e
-progressistas, dizem no fundo a mesma frase: "se todo mundo fosse como
-eu, o mundo não estaria em crise".[^20] É o versículo 1 sem o
-versículo 6. Então não é só o país que precisa de confissão. É esta
-igreja, e é hoje, antes da mesa.
-
-### Perguntas para o coração
+**Perguntas para o coração**
 
 - Que pecado do "outro lado" você denuncia com fervor, enquanto o seu
   você chama de fraqueza, de fase ou de temperamento?
@@ -414,22 +268,15 @@ igreja, e é hoje, antes da mesa.
 **Ore o versículo 6 antes de orar o versículo 1. Pare de explicar o seu
 pecado: confesse.**
 
-### Volta ao nó, apertado ao máximo
-
-E agora a pergunta do versículo 5 ficou insuportável: "como, então,
-seremos salvos?".[^21] Andrew Davis responde sem rodeio: se não fosse pelo
-sangue de Jesus, "todos nós seríamos a lenha que se inflamaria; seríamos
-a água que ferveria".[^22]
-
-Precisamos que ele desça. E seríamos os primeiros a queimar.
+> **→ O nó apertado ao máximo:** "como, então, seremos salvos?" (v. 5).[^21] Se não fosse pelo sangue de Jesus, "todos nós seríamos a lenha que se inflamaria; seríamos a água que ferveria" (Davis).[^22] Precisamos que ele desça. E seríamos os primeiros a queimar.
 
 ---
 
-## III. Mas pode pedir: porque o Deus que desce é Pai, e em Jesus o fogo caiu sobre ele (vv. 8-9)
+## III. Mas pode pedir: porque o Deus que desce é Pai, e em Jesus o fogo caiu sobre ele (vv. 8-9) {9 min}
 
-Se o texto parasse no versículo 7, não haveria saída. O fogo seria o
-nosso único destino. Mas o versículo 8 começa com duas palavras que mudam
-tudo:
+### A. "Mas agora": do tribunal para a família (vv. 8-9)
+
+- **Ponte:** se o texto parasse no v. 7, não haveria saída. O fogo seria o nosso único destino. Mas o v. 8 começa com duas palavras que mudam tudo:
 
 > ⁸ Mas agora, Senhor, tu és o nosso Pai. Nós somos o barro, e tu és o
 > nosso oleiro; e todos nós somos obra das tuas mãos. ⁹ Não te enfureças
@@ -437,60 +284,35 @@ tudo:
 > para nós, por favor, pois todos nós somos o teu povo.
 > — Isaías 64.8-9
 
-### 1. "Mas agora": do tribunal para a família
-
-"Mas agora." Isaías já tinha usado essa virada. No capítulo 42, Deus
-conta que pôs fogo no seu povo e o queimou (Is 42.25). E o capítulo 43
-começa assim:
+1. *Isaías já tinha usado essa virada.* Em 42.25, Deus pôs fogo no seu povo e o queimou. E o capítulo 43 começa:
 
 > ¹ Mas agora, assim diz o Senhor, que o criou, ó Jacó, e que o formou,
 > ó Israel: "Não tenha medo, porque eu o remi; eu o chamei pelo seu nome;
 > você é meu."
 > — Isaías 43.1
 
-Depois do fogo, o "mas agora" do Deus que forma.[^23] É uma mudança
-brusca: do argumento de tribunal para o apelo de família.
-Entre o versículo 7 e o 8, o povo não melhorou. Não fez promessa, não se
-consertou. A única coisa que mudou foi para quem ele olha. Não alega
-mérito nenhum. Refugia-se na aliança.[^24]
+   - Depois do fogo, o "mas agora" do Deus que forma.[^23]
+2. *Nada mudou do nosso lado.* Entre o v. 7 e o v. 8 o povo não melhorou. Mudou para quem ele olha. Não alega mérito: refugia-se na aliança.[^24]
+3. *A ira é pressuposta, não negada.* Não "tu és Pai, então não te ires", mas "não te enfureças *tanto*… nem te lembres *para sempre*". Pedem que a ira tenha fim.[^25]
 
-### 2. O amor que se ira
+### B. O amor que se ira e o ateliê do oleiro
 
-E repare no que o texto não diz. Não diz: "Tu és nosso Pai, então não te
-ires". Diz: "Não te enfureças *tanto*… nem te lembres *para sempre*". A
-ira não é negada, é pressuposta. O povo não usa a paternidade de Deus
-para anular a ira. Usa para pedir que ela tenha fim.[^25]
-
-Pai e oleiro: os dois se iram justamente porque amam. Um pai que vê o
-filho se destruir e não se importa não é pai, é indiferente. C. S. Lewis
-disse que o Deus que temos não é "uma benevolência senil", mas
+1. *Pai e oleiro se iram porque amam.* O pai que não se importa é indiferente. Lewis: não "uma benevolência senil", mas
 
 > "o próprio fogo consumidor, o Amor que fez os mundos, persistente como
 > o amor do artista por sua obra… como o amor de um pai por um filho".[^26]
 
-Artista e obra, pai e filho: Isaías 64.8. O oposto do amor não é a ira, é
-a indiferença.
-
-### 3. De volta ao ateliê
-
-E olhe o pedido por dentro. O povo não pede que Deus finja que o pecado
-não existe. Pede que o oleiro volte ao ateliê. "Oleiro" vem do verbo de
-Gênesis 2.7, quando Deus "formou o homem do pó da terra". O barro
-quebrado pede para ser moldado de novo pelas mãos que o fizeram. Não é
-pedido de vista grossa. É pedido de recriação. E Deus respondeu: "eu crio
-novos céus e nova terra" (Is 65.17). Em Cristo, a resposta já começou:
+   - O oposto do amor não é a ira, é a indiferença.
+2. *De volta ao ateliê.* O povo não pede vista grossa: pede que o oleiro volte ao ateliê. "Oleiro" vem do verbo de Gn 2.7 ("formou o homem do pó da terra"). É pedido de recriação, e Deus respondeu: "eu crio novos céus e nova terra" (Is 65.17). Em Cristo, já começou:
 
 > ¹⁷ E, assim, se alguém está em Cristo, é nova criatura; as coisas
 > antigas já passaram; eis que se fizeram novas.
 > — 2 Coríntios 5.17
 
-### 4. A brasa do altar
+### C. A brasa do altar e o intercessor que faltava
 
-Mas como? Motyer leva a tensão ao ponto mais alto: Deus é "imutável em
-suas exigências" e "igualmente imutável em graça e misericórdia".[^27]
-As duas coisas são para sempre. Como cabem juntas?
-
-O próprio Isaías já tinha visto a resposta, no dia em que foi chamado:
+1. *A tensão no ponto mais alto.* Deus é "imutável em suas exigências" e "igualmente imutável em graça e misericórdia" (Motyer).[^27] Como cabem juntas?
+2. *Isaías já tinha visto a resposta:*
 
 > ⁵ Então eu disse: — Ai de mim! Estou perdido! Porque sou homem de lábios
 > impuros, e habito no meio de um povo de lábios impuros; e os meus olhos
@@ -501,124 +323,87 @@ O próprio Isaías já tinha visto a resposta, no dia em que foi chamado:
 > perdoado.
 > — Isaías 6.5-7
 
-Um homem impuro viu o Rei e não morreu. O fogo tocou nele e não o
-consumiu: purificou.[^28] O fogo de Deus ou consome ou purifica, e o
-que decide é de onde vem a brasa: do altar, o lugar onde um sacrifício
-morria no lugar de outro.
-
-### 5. O intercessor que faltava
-
-E quem seria o sacrifício? O versículo 7 dizia que ninguém invocava. O
-mesmo Isaías conta que o Senhor viu "que não houvesse um intercessor"
-(Is 59.16), e então mostra o seu Servo:
+   - Um impuro viu o Rei e não morreu. O fogo de Deus ou consome ou purifica, e o que decide é de onde vem a brasa: do altar, o lugar onde um sacrifício morria no lugar de outro.[^28]
+3. *Quem seria o sacrifício?* Não havia intercessor (Is 59.16). Então Isaías mostra o Servo:
 
 > ⁶ Todos nós andávamos desgarrados como ovelhas; cada um se desviava pelo
 > seu próprio caminho, mas o Senhor fez cair sobre ele a iniquidade de
 > todos nós.
 > — Isaías 53.6
 
-O mesmo "todos nós" de 64.6, agora caindo sobre outro. E, no original, o
-"sais ao encontro" do versículo 5 é o mesmo verbo de "fez cair sobre ele"
-e de "intercedeu" (Is 53.12).[^29] O Deus que vai ao encontro do justo
-fez a nossa culpa ir ao encontro do Servo. Onde não havia intercessor,
-agora há um, que vive "sempre para interceder" por nós (Hb 7.25).
+   - O mesmo "todos nós" de 64.6, caindo sobre outro.
+   - "Sais ao encontro" (v. 5), "fez cair sobre ele" e "intercedeu" (53.12) são o mesmo verbo.[^29] Deus fez a nossa culpa ir ao encontro do Servo. Onde não havia intercessor, agora há um, que vive "sempre para interceder" por nós (Hb 7.25).
 
-### 6. Deus rasgou o céu, o véu e o Filho
+### D. Deus rasgou o céu, o véu e o Filho
 
-Agora volte ao verbo do primeiro versículo. Setecentos anos depois, no
-rio Jordão, a oração começou a ser respondida:
+1. *O céu rasgado no Jordão.* Setecentos anos depois, a oração começou a ser respondida:
 
 > ¹⁰ Logo ao sair da água, Jesus viu os céus se abrindo e o Espírito
 > descendo como pomba sobre ele. ¹¹ Então veio uma voz dos céus, que
 > dizia: — Você é o meu Filho amado; em você me agrado.
 > — Marcos 1.10-11
 
-Marcos usa o verbo de rasgar: os céus estão "sendo rasgados".[^30] É o
-mesmo verbo que ele vai usar no fim, para o véu. E a voz usa as palavras
-do Salmo 2, o salmo da coroação do Rei. Deus rasgou o céu. Mas,
-como diz Andrew Davis, "em vez de um Deus aterrador que lançasse raios
-para devastar os ímpios da terra, uma pomba desceu serenamente e pousou
-sobre Jesus, o Cordeiro de Deus!".[^31]
-
-O fogo foi cancelado? Não. Foi desviado para o Cordeiro. Na noite do
-julgamento, alguém fez o gesto do luto pelo motivo errado:
+   - Marcos usa o verbo de rasgar: os céus "sendo rasgados".[^30] É o verbo que ele vai usar para o véu. A voz usa o Salmo 2, o salmo da coroação do Rei.
+   - Mas "em vez de um Deus aterrador que lançasse raios para devastar os ímpios da terra, uma pomba desceu serenamente e pousou sobre Jesus, o Cordeiro de Deus!" (Davis).[^31]
+2. *O fogo foi desviado para o Cordeiro.* As vestes rasgadas pelo motivo errado:
 
 > ⁶³ O sumo sacerdote, rasgando as suas vestes, disse: — Por que ainda
 > precisamos de testemunhas?
 > — Marcos 14.63
 
-O homem que devia rasgar as vestes pelo próprio pecado rasgou-as
-escandalizado com Cristo.[^32] No dia seguinte, o rosto escondido do versículo
-7 se escondeu do Filho:
+   - Quem devia rasgar as vestes pelo próprio pecado rasgou-as escandalizado com Cristo.[^32]
+3. *O rosto escondido do v. 7 se escondeu do Filho:*
 
 > ³⁴ E às três horas, Jesus clamou em alta voz: — Eloí, Eloí, lemá
 > sabactani? — Isso quer dizer: "Deus meu, Deus meu, por que me
 > desamparaste?"
 > — Marcos 15.34
 
-O silêncio que o povo não suportava caiu sobre ele. E, quando ele morreu,
-Deus rasgou outra coisa:
+4. *O véu rasgado:*
 
 > ³⁸ E o véu do santuário se rasgou em duas partes, de alto a baixo.
 > — Marcos 15.38
 
-De alto a baixo: quem rasgou foi Deus. Mateus conta que, naquele
-instante, a terra tremeu e as rochas se partiram (Mt 27.51). E um homem
-das nações tremeu diante dele:
+   - De alto a baixo: quem rasgou foi Deus. A terra tremeu e as rochas se partiram (Mt 27.51). E um homem das nações tremeu:
 
 > ³⁹ O centurião que estava em frente de Jesus, vendo que assim havia
 > expirado, disse: — Verdadeiramente este homem era o Filho de Deus.
 > — Marcos 15.39
 
-Os montes tremendo e as nações tremendo: o eco de Isaías 64.1-2 no
-Calvário. E Hebreus diz o que era aquele véu:
+   - Os montes e as nações tremendo: o eco de Is 64.1-2 no Calvário.
+5. *O véu era a carne:*
 
 > ²⁰ pelo novo e vivo caminho que ele nos abriu por meio do véu, isto é,
 > pela sua carne,
 > — Hebreus 10.20
 
-Deus rasgou o céu, rasgou o véu, e o que se rasgou no véu foi a carne do
-Filho.[^33] O caminho que o "imundo" do versículo 6 não podia atravessar
-foi aberto num corpo rasgado. O Juiz foi julgado.[^34] A exigência de
-Deus foi cumprida inteira, e a graça de Deus foi dada inteira.
+   - O que se rasgou no véu foi a carne do Filho.[^33] O caminho que o "imundo" não podia atravessar foi aberto num corpo rasgado. O Juiz foi julgado.[^34] A exigência cumprida inteira; a graça dada inteira.
 
-### 7. O Deus que entrega entregou o Filho
-
-E lembra do "Deus os entregou" de Romanos 1? Paulo usa o mesmo verbo de
-novo:
+### E. O Deus que entrega entregou o Filho
 
 > ³² Aquele que não poupou o seu próprio Filho, mas por todos nós o
 > entregou, será que não nos dará graciosamente com ele todas as coisas?
 > — Romanos 8.32
 
-O Deus que entrega pecadores ao seu pecado entregou o Filho pelos
-pecadores.[^35] "Por todos nós": os mesmos "todos nós" que eram
-imundos em Isaías 64.6.
-
-### 8. Ele descerá outra vez
-
-E ainda não acabou:
+1. *O verbo de Romanos 1.* O Deus que entrega pecadores ao seu pecado entregou o Filho pelos pecadores.[^35] "Por todos nós": os "todos nós" imundos de 64.6.
+2. *Ele descerá outra vez:*
 
 > ²⁶ Então verão o Filho do Homem vindo nas nuvens, com grande poder e
 > glória.
 > — Marcos 13.26
 
-Naquele dia, os montes vão tremer de verdade, e o fogo vai descer. Mas os
-que são dele não serão consumidos, porque já foram purificados pela brasa
-do altar. O nó não se desata porque ficamos limpos para suportar a descida
-de Deus. Desata-se porque o Deus que desce nos limpa.
+   - Os montes vão tremer de verdade. Mas os que são dele já foram purificados pela brasa do altar.
 
-### 9. A única coisa que ele pede rasgada
+> **→ O nó se desata:** não porque ficamos limpos para suportar a descida de Deus, mas porque o Deus que desce nos limpa.
 
-E o Deus que rasgou o céu e o véu, e não poupou o próprio Filho, pede de
-nós uma única coisa rasgada:
+3. *A única coisa que ele pede rasgada.* O Deus que rasgou o céu e o véu, e não poupou o próprio Filho, pede de nós:
 
 > ¹³ Rasguem o coração, e não as suas roupas. Convertam-se ao Senhor, seu
 > Deus, porque ele é bondoso e compassivo, tardio em irar-se e grande em
 > misericórdia […]
 > — Joel 2.13
 
-### Perguntas para o coração
+**Perguntas para o coração**
 
 - Se o seu deus nunca se ira com o que você faz, de onde você tira a
   certeza de que ele se importa com você?
@@ -635,16 +420,9 @@ roupas.**
 
 ---
 
-## Aplicação
+## Aplicação: a noite de Jacó {4 min}
 
-### A noite de Jacó
-
-A doença deste texto tem dois rostos: um juiz particular no lugar do
-Deus que desce, ou um céu fechado. E há um homem, em Gênesis, que
-atravessa os dois.
-
-Jacó passou a vida enganando. Agora volta para casa, e o irmão que ele
-traiu vem ao seu encontro com quatrocentos homens. É noite:
+**Princípio:** a doença deste texto tem dois rostos: um juiz particular no lugar do Deus que desce, ou um céu fechado. Jacó atravessa os dois.
 
 > ²⁴ Jacó ficou sozinho, e um homem lutava com ele, até o romper do dia.
 > […] ²⁶ Então o homem disse: — Deixe-me ir, pois já rompeu o dia. Jacó
@@ -654,97 +432,52 @@ traiu vem ao seu encontro com quatrocentos homens. É noite:
 > a face, e a minha vida foi salva."
 > — Gênesis 32.24, 26-27, 30
 
-Ele se agarra a Deus, exatamente o que Isaías 64.7 diz que ninguém fazia.
-Antes da bênção, precisa dizer o próprio nome, e "Jacó" quer dizer
-"aquele que engana". É uma confissão. Depois sai mancando, tendo visto o
-rosto de Deus sem morrer. É Isaías 64 inteiro numa noite.[^36]
+- O enganador, com o irmão traído vindo com quatrocentos homens, se agarra a Deus: o que Is 64.7 diz que ninguém fazia. Diz o próprio nome ("aquele que engana"): confissão. Sai mancando, tendo visto o rosto de Deus sem morrer. É Isaías 64 numa noite.[^36]
 
-### 1. Pare de pedir fogo para os outros (o juiz em você)
+**Movimento 1: pare de pedir fogo para os outros (o juiz em você)**
 
-O primeiro rosto da doença é o juiz em você. Sem um Juiz, ninguém
-consegue perdoar, porque acaba ocupando o cargo dele. A Escritura não
-manda fingir que não houve injustiça. Manda entregar:
+- Sem um Juiz, ninguém consegue perdoar, porque acaba ocupando o cargo dele. A Escritura manda entregar:
 
 > ¹⁹ Meus amados, não façam justiça com as próprias mãos, mas deem lugar à
 > ira de Deus, pois está escrito: "A mim pertence a vingança; eu é que
 > retribuirei, diz o Senhor."
 > — Romanos 12.19
 
-Quem crê que Deus acerta as contas pode largar a espada. E quem descobriu
-que é a folha do versículo 6 não consegue mais olhar ninguém de cima.
-
+- Quem crê que Deus acerta as contas pode largar a espada. Quem descobriu que é a folha do v. 6 não olha ninguém de cima.
 - Quem é a pessoa que você ainda não perdoou, e o que você está esperando
   que ela pague antes?
 - Se essa pessoa entrasse agora por aquela porta, o que o seu rosto diria
   antes da sua boca?
+- **Como:** escreva o nome e a dívida num papel e entregue a conta a Deus em voz alta. Depois, se for o caso, vá ao encontro da pessoa, como Jacó foi a Esaú. Quem viu o rosto de Deus consegue olhar o rosto do irmão.
 
-Escreva num papel o nome e a dívida, e entregue essa conta a Deus em voz
-alta. Depois, se for o caso, vá ao encontro da pessoa, como Jacó foi ao
-encontro de Esaú. Quem viu o rosto de Deus e saiu vivo consegue olhar o
-rosto do irmão.
+**Movimento 2: pare de se conformar com o céu fechado (o Destino em você)**
 
-### 2. Pare de se conformar com o céu fechado (o Destino em você)
-
-O segundo rosto é o Destino em você. O membro que chegou ferido de outra
-igreja e decidiu não esperar mais nada de ninguém, nem de Deus. O
-visitante que pensa: "Se Deus existisse, já teria feito alguma coisa". O
-reformado que fala bonito da soberania e não ora há meses.
-
-Talvez você tenha desistido porque esperava a coisa errada. Quem espera
-que as circunstâncias melhorem desiste quando elas não melhoram. Quem
-espera uma Pessoa continua, porque a Pessoa não falhou. A sua fé não se
-cansou de Deus. Cansou de esperar o que você queria que ele fizesse. E
-quem troca o Deus que desce pelo Destino recebe o Destino.
-
+- O ferido de outra igreja que não espera mais nada; o visitante que diz "se Deus existisse, já teria feito alguma coisa"; o reformado que fala bonito da soberania e não ora há meses.
+- Quem espera circunstâncias desiste quando elas não mudam. Quem espera uma Pessoa continua, porque a Pessoa não falhou. A sua fé não se cansou de Deus: cansou de esperar o que você queria que ele fizesse. Quem troca o Deus que desce pelo Destino recebe o Destino.
 - O que você parou de pedir, e que nome bonito deu a essa desistência?
 - Quem você espera de verdade quando diz que está "esperando em Deus": o
   Senhor, ou uma versão dele que finalmente faça o que você quer?
+- **Como:** escolha uma ruína da sua vida e ore por ela todos os dias até o Natal: "Ah! Se fendesses os céus e descesses!". Comece pela identidade, não pelo sentimento: "Mas agora, Senhor, tu és o nosso Pai".
 
-Neste Advento, escolha uma ruína da sua vida e ore por ela todos os dias
-até o Natal com as palavras do texto: "Ah! Se fendesses os céus e
-descesses!". Comece cada oração pela identidade, e não pelo sentimento:
-"Mas agora, Senhor, tu és o nosso Pai".
-
-### Se você ainda não é cristão
-
-Se você ainda não é cristão, o primeiro passo não é se consertar. É
-acordar e chamar o nome dele:
+**Ao incrédulo:** o primeiro passo não é se consertar. É acordar e chamar o nome dele:
 
 > ¹³ Porque: "Todo aquele que invocar o nome do Senhor será salvo."
 > — Romanos 10.13
 
-### Um cuidado com Jacó
-
-E um cuidado com Jacó. Ele se agarrou com toda a força, mas quem o
-segurava de verdade era o outro: bastou um toque para deslocar a coxa
-dele. A sua segurança não está na sua mão segurando Deus. Está na mão de
-Deus segurando você. É isso que separa a fé do esforço.
+**Salvaguarda (fé, não esforço):** Jacó se agarrou com toda a força, mas quem o segurava era o outro: um toque deslocou a coxa dele. A sua segurança está na mão de Deus segurando você.
 
 ---
 
-## Conclusão
+## Conclusão: a mesa entre duas descidas {3 min}
 
-### Entre duas descidas
-
-Ele desceu em Belém. Rasgou o céu no Jordão e o véu no Calvário. E vai
-fazê-lo outra vez. A vela da esperança marca esse intervalo. E, no
-intervalo, ele não está ausente: o Espírito que desceu como pomba mora no
-coração de quem crê e clama ali "Aba, Pai!". Então peça que ele venha,
-ainda que ele venha mudando você.
-
-### A mesa
-
-Daqui a pouco esta mesa vai ser posta. George Herbert, poeta e pastor
-inglês do século XVII, escreveu sobre ela. A alma chega ao banquete, mas
-recua, "culpada de pó e de pecado". O Amor a convida, e ela diz que não é
-digna. Então o Amor pergunta:
+1. **Entre duas descidas.** Ele desceu em Belém. Rasgou o céu no Jordão e o véu no Calvário. E vai fazê-lo outra vez. No intervalo, o Espírito mora no coração de quem crê e clama "Aba, Pai!". Então peça que ele venha, ainda que ele venha mudando você.
+2. **A mesa.** Herbert: a alma recua, "culpada de pó e de pecado"; o Amor a convida:
 
 > "E não sabes quem levou a culpa?"
 > "Senta-te", diz o Amor, "e prova do meu alimento."
 > Então eu me sentei e comi.[^37]
 
-O povo que se descobriu "imundo" no versículo 6 é convidado a sentar-se,
-porque outro levou a culpa.
+   - O povo que se descobriu "imundo" no v. 6 é convidado a sentar-se, porque outro levou a culpa.
 
 > ²⁶ Porque, todas as vezes que comerem este pão e beberem o cálice,
 > vocês anunciam a morte do Senhor, até que ele venha. ²⁷ Por isso,
@@ -753,12 +486,10 @@ porque outro levou a culpa.
 > assim, coma do pão e beba do cálice.
 > — 1 Coríntios 11.26-28
 
-O pão diz que ele já desceu. O cálice diz que o fogo caiu sobre ele. E o
-"até que ele venha" diz que ele vai descer de novo. Por isso, examine-se.
-Venha como barro, e não como credor. Esta mesa não é prêmio para quem se
-tornou digno. É o alimento da aliança para quem descansa em Cristo.
+   - O pão diz que ele já desceu. O cálice diz que o fogo caiu sobre ele. O "até que ele venha" diz que ele vai descer de novo.
+   - Examine-se. Venha como barro, e não como credor. A mesa não é prêmio para quem se tornou digno: é o alimento da aliança para quem descansa em Cristo.
 
-### Perguntas para o coração
+**Perguntas para o coração**
 
 - Se Cristo rasgasse o céu hoje, antes do fim deste culto, como ele
   encontraria você: pedindo fogo para os outros, conformado com o céu
@@ -773,7 +504,7 @@ tornou digno. É o alimento da aliança para quem descansa em Cristo.
 **Venha à mesa como quem foi convidado por quem levou a culpa. E saia
 daqui orando: "Vem, Senhor Jesus!"**
 
-O Deus que veio é o Deus que virá.
+> **O Deus que veio é o Deus que virá.**
 
 ---
 
@@ -782,9 +513,8 @@ O Deus que veio é o Deus que virá.
 Mas agora, Senhor, tu és o nosso Pai. Nós somos o barro, e tu és o nosso
 oleiro. Tira de nós o fogo que pedimos para os outros e a desistência a
 que chamamos de paz. Rasga o nosso coração. Obrigado porque o teu fogo
-caiu sobre o teu Filho. E, enquanto
-o céu não se rasga outra vez, ensina a tua igreja a dizer com a última
-página da Bíblia:
+caiu sobre o teu Filho. E, enquanto o céu não se rasga outra vez, ensina
+a tua igreja a dizer com a última página da Bíblia:
 
 > ²⁰ Amém! Vem, Senhor Jesus!
 > — Apocalipse 22.20

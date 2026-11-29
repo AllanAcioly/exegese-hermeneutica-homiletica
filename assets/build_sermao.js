@@ -1,5 +1,12 @@
 /* Gera o DOCX do sermão (layout IPE) a partir do markdown do projeto.
  * Uso: node build_sermao.js <entrada.md> <saida.docx> "<TÍTULO CABEÇALHO>"
+ * Variáveis: BODY_SIZE (meios-pontos, padrão 23); MODE=esboco (capa de
+ * "Esboço em tópicos").
+ * Marcações extras (esboço em tópicos, como em Um Reino de Amigos):
+ *   :::coord ... :::            quadro COORDENADAS
+ *   ## Título {8 min}           minutagem à direita do título
+ *   1. item  /  "   - subitem"  lista numerada e subitens
+ *   > **→ O nó volta:** ...     caixa do nó
  */
 const fs = require('fs');
 const {
@@ -110,9 +117,23 @@ function destaque(text) {
   return [box(kids, PALEGOLD, GOLD, 18), gap(160)];
 }
 function h2(text) {
+  const mm = text.match(/^(.*?)\s*\{([^}]+)\}\s*$/);
+  const kids = inline(mm ? mm[1] : text, { font: DISPLAY, size: 30, bold: true, color: NAVY }, { used });
+  if (mm) kids.push(new TextRun({ text: "  " + mm[2], font: DISPLAY, size: 20, bold: false, color: GOLDDK }));
   return new Paragraph({ keepNext: true, spacing: { before: 320, after: 140 },
     border: { bottom: { style: BorderStyle.SINGLE, size: 8, color: GOLD, space: 4 } },
-    children: inline(text, { font: DISPLAY, size: 30, bold: true, color: NAVY }, { used }) });
+    children: kids });
+}
+function coord(textParas) {
+  const kids = [new Paragraph({ spacing: { after: 100 }, children: [new TextRun({ text: "COORDENADAS", font: DISPLAY, size: 18, bold: true, color: GOLDDK, characterSpacing: 40 })] })];
+  textParas.forEach((t, i) => kids.push(new Paragraph({ spacing: { after: i === textParas.length - 1 ? 0 : 100, line: 276, lineRule: LineRuleType.AUTO },
+    children: inline(t, { font: BODY, size: 21, color: INK }, { used, boldColor: NAVY }) })));
+  return [box(kids, PARCH, NAVY, 18), gap(200)];
+}
+function no(text) {
+  const kids = [new Paragraph({ spacing: { after: 0, line: 288, lineRule: LineRuleType.AUTO },
+    children: inline(text, { font: BODY, size: 22, color: NAVY }, { used, boldColor: NAVY }) })];
+  return [gap(60), box(kids, PALEGOLD, NAVY, 14), gap(180)];
 }
 function h3(text) {
   return new Paragraph({ keepNext: true, spacing: { before: 220, after: 100 },
@@ -143,7 +164,8 @@ const cover = [
   new Paragraph({ alignment: AlignmentType.CENTER, spacing: { after: 240 }, border: { bottom: { style: BorderStyle.SINGLE, size: 12, color: GOLD, space: 1 } }, children: [] }),
   new Paragraph({ alignment: AlignmentType.CENTER, spacing: { before: 200, after: 120 }, children: [new TextRun({ text: "Isaías 64.1-9", font: DISPLAY, size: 30, color: NAVY })] }),
   new Paragraph({ alignment: AlignmentType.CENTER, spacing: { after: 120 }, children: [new TextRun({ text: subtitle, font: BODY, size: 22, italics: true, color: GOLDDK })] }),
-  new Paragraph({ alignment: AlignmentType.CENTER, spacing: { after: 600 }, children: [new TextRun({ text: "29 de novembro de 2026", font: BODY, size: 22, color: INK })] }),
+  new Paragraph({ alignment: AlignmentType.CENTER, spacing: { after: process.env.MODE === 'esboco' ? 120 : 600 }, children: [new TextRun({ text: "29 de novembro de 2026", font: BODY, size: 22, color: INK })] }),
+  ...(process.env.MODE === 'esboco' ? [new Paragraph({ alignment: AlignmentType.CENTER, spacing: { after: 480 }, children: [new TextRun({ text: "Esboço em tópicos, com notas de rodapé", font: BODY, size: 20, italics: true, color: GOLDDK })] })] : []),
   new Paragraph({ alignment: AlignmentType.CENTER, spacing: { after: 80 }, children: [new TextRun({ text: "IDEIA CENTRAL", font: DISPLAY, size: 16, bold: true, color: GOLDDK, characterSpacing: 50 })] }),
   new Paragraph({ alignment: AlignmentType.CENTER, children: [new TextRun({ text: "Você precisa que Deus rasgue os céus, e deveria tremer com isso.", font: DISPLAY, size: 26, italics: true, color: NAVY })] }),
 ];
@@ -159,6 +181,7 @@ function flushQuote(qlines) {
   let ref = null;
   if (raw.length && /^—\s/.test(raw[raw.length - 1].trim())) { ref = raw.pop().trim().replace(/^—\s*/, ''); }
   const nonEmpty = raw.filter(x => x.trim() !== '');
+  if (!ref && /^\*\*→/.test((nonEmpty[0] || '').trim())) return no(nonEmpty.map(x => x.trim()).join(' '));
   if (!ref && nonEmpty.length === 1 && /^\*\*.*\*\*$/.test(nonEmpty[0].trim())) return destaque(nonEmpty[0].trim());
   const poem = nonEmpty.length >= 3 && nonEmpty.every(x => x.length < 60);
   // agrupa parágrafos (linha vazia separa)
@@ -170,7 +193,7 @@ function flushQuote(qlines) {
 }
 function citacoes(p) { return citacao(p); }
 
-let bufPara = [], bufQuote = [], firstLeitura = true;
+let bufPara = [], bufQuote = [], firstLeitura = true, numInst = 0, numOpen = false;
 function flushPara() {
   if (!bufPara.length) return;
   const t = bufPara.join(' ').trim(); bufPara = [];
@@ -186,13 +209,31 @@ for (; i < lines.length; i++) {
   if (bufQuote.length) { children.push(...flushQuote(bufQuote)); bufQuote = []; }
   if (l.trim() === '') { flushPara(); continue; }
   if (l.trim() === '---') { flushPara(); children.push(ornament()); continue; }
-  if (l.startsWith('## ')) { flushPara(); children.push(h2(l.slice(3).trim())); continue; }
-  if (l.startsWith('### ')) { flushPara(); children.push(h3(l.slice(4).trim())); continue; }
+  if (l.trim() === ':::coord') {
+    flushPara(); const cl = [];
+    while (i + 1 < lines.length && lines[i + 1].trim() !== ':::') cl.push(lines[++i]);
+    i++;
+    const cp = []; let cur = '';
+    cl.forEach(x => { if (x.trim() === '') { if (cur) cp.push(cur); cur = ''; } else cur += (cur ? ' ' : '') + x.trim(); });
+    if (cur) cp.push(cur);
+    children.push(...coord(cp)); continue;
+  }
+  if (l.startsWith('## ')) { flushPara(); numOpen = false; children.push(h2(l.slice(3).trim())); continue; }
+  if (l.startsWith('### ')) { flushPara(); numOpen = false; children.push(h3(l.slice(4).trim())); continue; }
+  const nl = l.match(/^(\d+)\.\s+(.*)$/);
+  if (nl) {
+    flushPara();
+    if (!numOpen) { numInst++; numOpen = true; }
+    let t = nl[2]; while (lines[i + 1] && /^\s{2,}\S/.test(lines[i + 1]) && !/^\s*- /.test(lines[i + 1])) t += ' ' + lines[++i].trim();
+    children.push(para(t, { after: 90, numbering: { reference: "num", level: 0, instance: numInst } }));
+    continue;
+  }
   const bl = l.match(/^(\s*)- (.*)$/);
   if (bl) {
     flushPara();
+    const lvl = bl[1].length >= 3 ? 1 : 0;
     let t = bl[2]; while (lines[i + 1] && /^\s{2,}\S/.test(lines[i + 1]) && !/^\s*- /.test(lines[i + 1])) t += ' ' + lines[++i].trim();
-    children.push(para(t, { after: 90, numbering: { reference: "bul", level: 0 } }));
+    children.push(para(t, { after: 90, numbering: { reference: "bul", level: lvl } }));
     continue;
   }
   bufPara.push(l.trim());
@@ -218,7 +259,12 @@ const doc = new Document({
   title: title + " — Isaías 64.1-9",
   styles: { default: { document: { run: { font: BODY, size: 23, color: INK } } } },
   footnotes,
-  numbering: { config: [{ reference: "bul", levels: [{ level: 0, format: LevelFormat.BULLET, text: "—", alignment: AlignmentType.LEFT, style: { run: { color: GOLD }, paragraph: { indent: { left: 460, hanging: 280 } } } }] }] },
+  numbering: { config: [
+    { reference: "bul", levels: [
+      { level: 0, format: LevelFormat.BULLET, text: "—", alignment: AlignmentType.LEFT, style: { run: { color: GOLD }, paragraph: { indent: { left: 460, hanging: 280 } } } },
+      { level: 1, format: LevelFormat.BULLET, text: "·", alignment: AlignmentType.LEFT, style: { run: { color: GOLDDK, bold: true }, paragraph: { indent: { left: 920, hanging: 260 } } } }] },
+    { reference: "num", levels: [
+      { level: 0, format: LevelFormat.DECIMAL, text: "%1.", alignment: AlignmentType.LEFT, style: { run: { color: GOLDDK, bold: true, font: DISPLAY }, paragraph: { indent: { left: 460, hanging: 340 } } } }] }] },
   sections: [
     { properties: { page: { size: { width: 11906, height: 16838 }, margin: { top: 1440, bottom: 1440, left: 1620, right: 1620 } } },
       children: cover },
