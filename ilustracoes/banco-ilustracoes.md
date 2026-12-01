@@ -39,6 +39,410 @@ Nunca forçar uma boa ilustração num lugar que ela não serve.
 
 <!-- Novas entradas entram abaixo desta linha, mais recentes no topo -->
 
+## [IL-041] "Por que celebrar a Páscoa?": o domingo que já confessa a ressurreição
+
+- **Fonte**: Varredura mensal
+- **Origem específica**: Guilherme de Carvalho (pastor da Igreja Esperança,
+  Belo Horizonte), coluna "Por que celebrar a Páscoa?", Gazeta do Povo,
+  seção Vozes
+  (gazetadopovo.com.br/vozes/guilherme-de-carvalho/por-que-celebrar-a-pascoa/)
+- **Tags**: `#ressurreição` `#culto-dominical` `#Páscoa` `#coerência-cristã`
+  `#1Co15`
+- **Descrição**: Carvalho observa que a igreja se reúne todo domingo por
+  causa da ressurreição de Cristo — mas muitos cristãos guardam esse ritmo
+  semanal sem saber por quê, e ao mesmo tempo tratam a celebração anual da
+  Páscoa como dispensável ou "coisa católica". Ele argumenta que é
+  inconsistente manter um hábito fundado na ressurreição e, ao mesmo tempo,
+  desprezar a celebração explícita do próprio evento que o fundamenta.
+- **Fim homilético**: a ressurreição de Cristo não é um dado doutrinário
+  entre outros, mas o próprio fundamento do culto cristão semanal — quem se
+  reúne no domingo já está, mesmo sem perceber, confessando que Cristo
+  ressuscitou. Serve ao ponto de sermão sobre a centralidade da
+  ressurreição (1Co 15) ou sobre o porquê do "dia do Senhor", sobretudo
+  diante de uma prática de culto que se tornou hábito vazio de conteúdo.
+- **Adicionada em**: 2026-12-01
+
+### Usos
+
+| Data | Sermão/Perícope | Conexão específica que justificou o reuso |
+|------|------------------|---------------------------------------------|
+| —    | —                | —                                            |
+
+---
+
+## [IL-040] A loja de reparos do evangelho
+
+- **Fonte**: Varredura mensal
+- **Origem específica**: Sinclair Ferguson, artigo "What Is Our Theology?",
+  Ligonier Ministries, 12 de agosto de 2021
+  (learn.ligonier.org/articles/what-is-our-theology)
+- **Tags**: `#teologia` `#santificação` `#graça-restauradora`
+  `#doutrina-e-vida`
+- **Descrição**: Ferguson parte do programa de TV *The Repair Shop*, em que
+  pessoas levam objetos de família arruinados pelo tempo — quebrados,
+  descolorados, quase destruídos — para que artesãos especialistas os
+  restaurem com paciência e habilidade, peça por peça, até devolvê-los à
+  beleza original.
+- **Fim homilético**: a teologia cristã não é especulação abstrata e
+  distante da vida, mas a "loja de reparos" pela qual Deus toma vidas
+  arruinadas pelo pecado e as conduz, com paciência e método, à
+  restauração final em Cristo. Serve ao ponto de sermão que precisa
+  justificar por que doutrina importa pastoralmente — ela é o processo de
+  restauração, não um exercício teórico separado dele.
+- **Adicionada em**: 2026-12-01
+
+### Usos
+
+| Data | Sermão/Perícope | Conexão específica que justificou o reuso |
+|------|------------------|---------------------------------------------|
+| —    | —                | —                                            |
+
+---
+
+## [IL-039] "E se Satanás tomasse conta de uma cidade?" — Barnhouse via Horton
+
+- **Fonte**: Varredura mensal
+- **Origem específica**: Michael Horton, livro *Christless Christianity:
+  The Alternative Gospel of the American Church* (Baker Books, 2008),
+  abertura do livro — Horton atribui o experimento mental original a
+  Donald Grey Barnhouse (1895-1960), pastor presbiteriano e pregador
+  radiofônico norte-americano
+- **Tags**: `#cristocentrismo` `#moralismo` `#religiosidade-vazia`
+  `#idolatria-sutil`
+- **Descrição**: Barnhouse imaginava Satanás assumindo o controle total de
+  uma cidade — e a cena resultante não era caos nem imoralidade visível,
+  mas uma cidade ordeira, educada e religiosa, com todas as igrejas cheias
+  e funcionando normalmente... só que sem Cristo sendo verdadeiramente
+  pregado em nenhuma delas.
+- **Fim homilético**: o maior perigo para a igreja nem sempre é a
+  imoralidade flagrante, mas uma religiosidade "decente", moralista e
+  centrada no homem que esvaziou Cristo do centro da pregação sem que
+  ninguém perceba a ausência. Serve ao ponto de sermão que precisa
+  confrontar moralismo evangélico respeitável, não só pecado óbvio — útil
+  para textos sobre a suficiência de Cristo ou sobre pregação
+  cristocêntrica.
+- **Adicionada em**: 2026-12-01
+
+### Usos
+
+| Data | Sermão/Perícope | Conexão específica que justificou o reuso |
+|------|------------------|---------------------------------------------|
+| —    | —                | —                                            |
+
+---
+
+## [IL-038] O teatro da doutrina: o pastor como diretor de cena
+
+- **Fonte**: Varredura mensal
+- **Origem específica**: Kevin Vanhoozer, livro *The Drama of Doctrine: A
+  Canonical-Linguistic Approach to Christian Theology* (Westminster John
+  Knox Press, 2005)
+- **Tags**: `#doutrina-e-vida` `#ortopraxia` `#papel-do-pregador`
+  `#identidade-em-cristo`
+- **Descrição**: Vanhoozer propõe que o evangelho é um drama que Deus já
+  escreveu e já consumou em Cristo; a doutrina, nessa figura, não é o
+  drama em si, mas o roteiro que orienta a igreja a interpretar fielmente
+  o papel que o evangelho já lhe deu — o pregador funciona como diretor de
+  cena, não como autor de um papel novo.
+- **Fim homilético**: a doutrina não é teoria divorciada da prática — ela
+  é a direção que torna possível viver, com fidelidade e sem improviso, o
+  papel que o evangelho já escreveu para o crente. Serve ao ponto de
+  sermão sobre a relação entre crer e viver, ou sobre a tarefa do
+  pregador: dirigir a igreja a atuar o que já é verdade em Cristo, não
+  inventar um papel novo.
+- **Adicionada em**: 2026-12-01
+
+### Usos
+
+| Data | Sermão/Perícope | Conexão específica que justificou o reuso |
+|------|------------------|---------------------------------------------|
+| —    | —                | —                                            |
+
+---
+
+## [IL-037] O shopping como capela: liturgias que formam o desejo
+
+- **Fonte**: Varredura mensal
+- **Origem específica**: James K. A. Smith, livro *Desiring the Kingdom:
+  Worship, Worldview, and Cultural Formation* (Baker Academic, 2009),
+  primeiro volume da série *Cultural Liturgies*
+- **Tags**: `#idolatria` `#formação-do-coração` `#liturgia`
+  `#cultura-de-consumo`
+- **Descrição**: Smith argumenta que espaços como o shopping center ou o
+  estádio funcionam como "liturgias seculares" — rituais repetidos, com
+  sua própria arquitetura, sequência e corpo envolvido, que não apenas
+  expressam o que já amamos, mas treinam, por hábito e repetição, o que
+  passamos a amar.
+- **Fim homilético**: a formação do coração não é primariamente um debate
+  de ideias, mas um treino de hábitos — rituais repetidos de consumo,
+  trabalho ou redes sociais discipulam secretamente o desejo rumo a
+  ídolos, o que explica por que o culto cristão semanal, repetido e
+  corporal, é indispensável como contra-liturgia que forma o coração para
+  Deus. Serve ao ponto de sermão sobre idolatria cultural cotidiana, ou
+  sobre por que a disciplina do culto regular importa além da doutrina
+  correta.
+- **Adicionada em**: 2026-12-01
+
+### Usos
+
+| Data | Sermão/Perícope | Conexão específica que justificou o reuso |
+|------|------------------|---------------------------------------------|
+| —    | —                | —                                            |
+
+---
+
+## [IL-036] O marinheiro na tempestade, de John Flavel
+
+- **Fonte**: Varredura mensal
+- **Origem específica**: John Flavel (1627-1691), exposição de Sl
+  107.23-28 sobre a providência de Deus, desenvolvida ao longo de sua obra
+  sobre o tema (*The Mystery of Providence*; cf. também *Navigation
+  Spiritualized*) — Flavel, que sobreviveu a um naufrágio, usou a figura
+  do marinheiro em tempestade ao longo do ministério; referido em artigo
+  "A Good Time to Reflect on Providence with Flavel", The Aquila Report
+- **Tags**: `#providência` `#soberania-de-deus` `#crise-súbita` `#Sl107`
+- **Descrição**: Flavel usa a imagem do marinheiro em alto-mar,
+  surpreendido por uma tempestade súbita e violenta, para ensinar que o
+  vento e as ondas não governam o navio por acaso — a causa primeira de
+  toda tempestade, mesmo a mais caótica e ameaçadora, é a vontade e o
+  beneplácito de Deus, não uma força cega e independente dele.
+- **Fim homilético**: a providência de Deus não governa apenas as
+  aflições longas e previsíveis, mas também a crise súbita e
+  descontrolada — a tempestade inesperada não é exceção ao governo de
+  Deus, é instrumento dele. Serve ao ponto de sermão sobre providência
+  diante de uma crise repentina (acidente, diagnóstico, perda abrupta), em
+  contraste com o sofrimento prolongado já coberto por outras entradas do
+  banco (cf. IL-005).
+- **Adicionada em**: 2026-12-01
+
+### Usos
+
+| Data | Sermão/Perícope | Conexão específica que justificou o reuso |
+|------|------------------|---------------------------------------------|
+| —    | —                | —                                            |
+
+---
+
+## [IL-035] "Estar matando o pecado, ou ele estará matando você" — Owen
+
+- **Fonte**: Pregador: Puritanos (John Owen)
+- **Origem específica**: *The Mortification of Sin in Believers* (1656), exposição de Rm 8.13
+- **Tags**: `#santificação` `#pecado` `#combate-espiritual` `#Rm8.13`
+  `#antinomismo`
+- **Descrição**: Owen descreve a vida cristã como um combate que não tem
+  pausa: ou o crente está ativamente matando o pecado que ainda vive nele,
+  ou esse pecado — deixado sem combate — vai, pouco a pouco, matando o
+  crente por dentro. Não existe estado neutro, de trégua, entre os dois.
+- **Fim homilético**: ilustra Rm 8.13 de forma concreta e urgente — a
+  mortificação do pecado não é uma opção para cristãos "mais dedicados",
+  mas a condição normal e contínua de quem vive pelo Espírito. Serve ao
+  ponto de sermão sobre santificação que precisa confrontar o antinomismo
+  passivo ("Deus já me aceitou, não preciso lutar contra isso") sem cair
+  no moralismo de uma luta que confia na própria força.
+- **Adicionada em**: 2026-11-01
+
+### Usos
+
+| Data | Sermão/Perícope | Conexão específica que justificou o reuso |
+|------|------------------|---------------------------------------------|
+| —    | —                | —                                            |
+
+---
+
+## [IL-034] "Hallelujah" quebrado: a adoração que não espera estar inteira para louvar
+
+- **Fonte**: Música: Leonard Cohen — "Hallelujah" (álbum *Various
+  Positions*, 1984)
+- **Origem específica**: tema e estrutura da canção (não a letra, que não
+  é reproduzida aqui) — Cohen descreveu o objetivo da canção como afirmar
+  a vida e a possibilidade de reconciliação mesmo em meio à confusão e à
+  queda, contrastando um "hallelujah" de celebração fácil com um
+  "hallelujah frio e quebrado" oferecido depois do fracasso
+- **Tags**: `#adoração` `#lamento` `#quebrantamento` `#graça`
+  `#louvor-em-meio-à-queda`
+- **Descrição**: a canção é lida por comentaristas, cristãos e seculares,
+  como um contraste entre dois tipos de "aleluia": um que só aparece
+  quando tudo vai bem, e outro — o "quebrado" — que ainda assim é erguido
+  a Deus no meio da queda, da culpa e da confusão, sem esperar estar
+  moralmente arrumado primeiro.
+- **Fim homilético**: ilustra que o louvor genuíno a Deus não é
+  condicionado a sentir-se "inteiro" ou merecedor antes de adorar — os
+  salmos de lamento (ex: Sl 51; Sl 130) já modelam esse "aleluia
+  quebrado", erguido do fundo do fracasso, não depois dele resolvido.
+  Serve ao ponto de sermão sobre adoração/arrependimento que precisa
+  libertar quem acha que só pode se aproximar de Deus "depois de se
+  consertar".
+- **Adicionada em**: 2026-11-01
+
+### Usos
+
+| Data | Sermão/Perícope | Conexão específica que justificou o reuso |
+|------|------------------|---------------------------------------------|
+| —    | —                | —                                            |
+
+---
+
+## [IL-033] Andy Dufresne e os dezenove anos atrás do pôster
+
+- **Fonte**: Filme: *Um Sonho de Liberdade* (*The Shawshank Redemption*,
+  dir. Frank Darabont, 1994, baseado em novela de Stephen King)
+- **Origem específica**: a revelação, no final do filme, de que Andy
+  Dufresne escavou um túnel de fuga através da parede de sua cela por
+  quase vinte anos, escondido atrás de pôsteres, sem nunca deixar
+  transparecer a ninguém a esperança que o sustentava
+- **Tags**: `#esperança` `#perseverança` `#paciência` `#fé-que-não-se-vê`
+  `#escatologia`
+- **Descrição**: por quase duas décadas, Andy trabalha em silêncio e sem
+  testemunhas numa fuga que ninguém mais sabe que existe — sustentado não
+  por otimismo vago, mas por um plano concreto em que ele confia, mesmo
+  sem poder mostrar progresso a ninguém. Red resume o risco desse tipo de
+  esperança como perigoso numa prisão que prefere o conformismo; mas é
+  essa esperança obstinada que o filme celebra: "get busy living, or get
+  busy dying" (ocupar-se em viver, ou ocupar-se em morrer).
+- **Fim homilético**: a cena funciona como eco de forma — não
+  equivalência — da esperança que persevera sem evidência visível de
+  progresso; mas a diferença precisa ser nomeada: a esperança de Andy
+  repousa num plano próprio e secreto, enquanto a esperança cristã
+  repousa numa obra já consumada por Cristo e numa promessa já dada
+  publicamente (Rm 8.24-25; Hb 11.1). Serve ao ponto de sermão sobre
+  perseverança em meio a circunstâncias que não mudam visivelmente,
+  cuidando para não transformar a esperança bíblica em mera força de
+  vontade.
+- **Adicionada em**: 2026-11-01
+
+### Usos
+
+| Data | Sermão/Perícope | Conexão específica que justificou o reuso |
+|------|------------------|---------------------------------------------|
+| —    | —                | —                                            |
+
+---
+
+## [IL-032] "Eu te perdoo, irmão": Corrie ten Boom diante do guarda de Ravensbrück
+
+- **Fonte**: Evento histórico / testemunho pessoal: Corrie ten Boom
+- **Origem específica**: relato autobiográfico de Corrie ten Boom
+  (sobrevivente do campo de concentração de Ravensbrück), publicado em
+  artigo na revista *Guideposts* — encontro numa igreja em Munique,
+  Alemanha, 1947, com um ex-guarda do campo que lhe pediu perdão
+- **Tags**: `#perdão` `#graça` `#vontade-vs-sentimento` `#reconciliação`
+  `#sofrimento`
+- **Descrição**: num culto em Munique, dois anos após a guerra, um homem
+  se aproxima de Corrie ten Boom e se identifica como um dos guardas do
+  campo onde sua irmã morreu — e pede perdão. Ela estende a mão e diz
+  "eu te perdoo, irmão", mas relata que a decisão veio antes do
+  sentimento: por semanas depois, ela ainda fervia por dentro, até que o
+  perdão declarado se tornasse real no coração.
+- **Fim homilético**: ilustra que o perdão cristão é, antes de tudo, um
+  ato da vontade que obedece a um mandamento — não a espera por um
+  sentimento de que "já não dói mais" — e que a paz emocional genuína
+  costuma vir depois, não antes, da decisão de perdoar. Serve à aplicação
+  pastoral sobre perdão que precisa confrontar tanto quem usa "ainda não
+  sinto" como desculpa para não perdoar quanto quem finge que perdoar
+  significa deixar de sentir a dor.
+- **Adicionada em**: 2026-11-01
+
+### Usos
+
+| Data | Sermão/Perícope | Conexão específica que justificou o reuso |
+|------|------------------|---------------------------------------------|
+| —    | —                | —                                            |
+
+---
+
+## [IL-031] O "sonho-desejo" de comunidade, de Bonhoeffer
+
+- **Fonte**: Pregador (voz cristã ampla): Dietrich Bonhoeffer
+- **Origem específica**: livro *Vida em Comunhão* (*Gemeinsames Leben*,
+  1939), capítulo de abertura, escrito a partir da experiência de
+  Bonhoeffer no seminário clandestino de Finkenwalde
+- **Tags**: `#comunhão` `#igreja` `#desilusão` `#graça` `#idealismo`
+- **Descrição**: Bonhoeffer descreve o cristão que chega à comunidade
+  cristã carregando um "sonho-desejo" — uma imagem idealizada de como a
+  igreja deveria ser. Ele ensina que Deus precisa despedaçar esse sonho
+  através de desilusões, para que a comunidade real, feita de pecadores e
+  sustentada pela graça, possa nascer; quem ama o próprio sonho de
+  comunhão mais do que a comunhão real e concreta à sua frente acaba,
+  mesmo com boas intenções, destruindo-a.
+- **Fim homilético**: ilustra que a decepção com a igreja real (seus
+  defeitos, suas brigas, sua gente imperfeita) não é prova de que algo
+  deu errado, mas o processo pelo qual Deus substitui um ideal humano por
+  comunhão genuína baseada em graça, não em expectativa. Serve ao ponto
+  de sermão sobre vida em igreja que precisa confrontar tanto o desânimo
+  de quem quer desistir da igreja quanto o idealismo de quem exige dela o
+  que só o céu dará.
+- **Adicionada em**: 2026-11-01
+
+### Usos
+
+| Data | Sermão/Perícope | Conexão específica que justificou o reuso |
+|------|------------------|---------------------------------------------|
+| —    | —                | —                                            |
+
+---
+
+## [IL-030] Chesterton e a cerca na estrada
+
+- **Fonte**: Pregador (voz cristã ampla): G.K. Chesterton
+- **Origem específica**: livro *The Thing: Why I Am a Catholic* (1929),
+  ensaio "The Drift from Domesticity" — a parábola ficou depois conhecida
+  como "a cerca de Chesterton"
+- **Tags**: `#tradição` `#lei-como-graça` `#reforma-presunçosa`
+  `#sabedoria-histórica` `#hermenêutica`
+- **Descrição**: Chesterton imagina um reformador apressado que encontra
+  uma cerca ou portão atravessado numa estrada e, não vendo utilidade
+  imediata, quer derrubá-lo. Chesterton responde que o reformador
+  inteligente primeiro descobre por que a cerca foi erguida — só depois,
+  sabendo a razão, pode julgar com segurança se ela deve mesmo cair.
+- **Fim homilético**: ilustra que descartar um mandamento, uma prática
+  histórica da igreja ou um limite que a Escritura estabelece, só porque
+  sua razão não é imediatamente óbvia, é precipitação, não sabedoria —
+  primeiro é preciso entender por que Deus, ou a igreja através dos
+  séculos, ergueu aquela cerca. Serve ao ponto de sermão sobre a lei de
+  Deus como proteção, ou sobre cautela diante de inovações que descartam
+  prática reformada sem entender seu propósito.
+- **Adicionada em**: 2026-11-01
+
+### Usos
+
+| Data | Sermão/Perícope | Conexão específica que justificou o reuso |
+|------|------------------|---------------------------------------------|
+| —    | —                | —                                            |
+
+---
+
+## [IL-029] C.S. Lewis: a casa que Deus está reconstruindo
+
+- **Fonte**: Pregador (voz cristã ampla): C.S. Lewis
+- **Origem específica**: livro *Mere Christianity* (1952), Livro IV,
+  capítulo 9 "Contando o Custo" (Counting the Cost); Lewis atribui a
+  imagem a George MacDonald
+- **Tags**: `#santificação` `#sofrimento` `#providência` `#transformação`
+  `#confiança-em-deus`
+- **Descrição**: Lewis compara o crente a uma casa velha que Deus está
+  reformando. No início, as reformas parecem razoáveis — Deus conserta o
+  encanamento, remenda o telhado, tudo o que se esperaria de uma "casinha
+  decente". Mas depois Ele começa a derrubar paredes de um jeito que dói
+  e não faz sentido — porque não está construindo uma casinha, está
+  construindo um palácio, pois pretende, nas palavras de Lewis, "vir
+  morar nela Ele mesmo".
+- **Fim homilético**: ilustra que o sofrimento e as mudanças dolorosas e
+  inexplicáveis na vida do crente não são sinal de descuido ou abandono
+  de Deus, mas evidência de que Ele tem um projeto maior do que o próprio
+  crente imaginava para si — a santificação dói precisamente porque o
+  alvo é mais alto do que "ser uma pessoa decente". Serve ao ponto de
+  sermão sobre providência/santificação que precisa responder à pergunta
+  "por que Deus está permitindo isso, se eu já melhorei?"
+- **Adicionada em**: 2026-11-01
+
+### Usos
+
+| Data | Sermão/Perícope | Conexão específica que justificou o reuso |
+|------|------------------|---------------------------------------------|
+| —    | —                | —                                            |
+
+---
+
 ## [IL-026] A cultura carrega vítimas, não culpados
 
 - **Fonte**: Própria (Allan)
