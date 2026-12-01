@@ -288,8 +288,32 @@ commit/push direto em `main` — só adiciona, nunca remove.
   as pessoas mudam*), J. K. A. Smith (*Você é aquilo que ama*), Schaeffer
   (*A morte da razão*), Sandel (*A tirania do mérito*) e, desde
   2026-11-14, 40 artigos de Keller e da Redeemer City to City (RCC, em
-  inglês, com página do artigo); as outras obras estão em `FILA.md`, e a
-  regra de conversão em `MANUTENCAO.md`. Origem
+  inglês, com página do artigo) e, desde 2026-11-16, o lote 2 (coração,
+  pecado e mudança): Tripp (*Guerra de palavras*), Welch (*Quando as
+  pessoas são grandes…*), Filipe Fontes (*Idolatria do coração*), Lewis
+  (*Cristianismo puro e simples*; *Cartas de um diabo*), Challies,
+  Keller (*Toda a vida é arrependimento*) e Driscoll (*Death by Love*;
+  *Pecado sexual*, com ressalva sobre o autor) e, desde 2026-11-18, o
+  lote 3 (cultura, secularismo e apologética): Keller (*A fé na era do
+  ceticismo*; *Deus na era secular*), Trueman, Pearcey (*Verdade
+  absoluta*; *A busca da verdade*; *Ama teu corpo*), Reinke, Jonas
+  Madureira, Peter Jones e Chesterton (*Ortodoxia*; *Os hereges*, em
+  tradução automática; *O que há de errado com o mundo*) e o lote 4
+  (cosmovisão): Schaeffer (*O Deus que intervém*; *O Deus que se
+  revela*; *Como viveremos?*), Smith (trilogia *Liturgias culturais*),
+  Grudem (*Política segundo a Bíblia*, com paginação) e Heber Campos Jr.
+  (*Amando a Deus no mundo*, só o cap. 1) e, desde 2026-11-24, o lote 5
+  (igreja, missão e pregação): Keller (*Igreja centrada*, com paginação;
+  *Como reconquistar o Ocidente*; *Por que Deus fez cidades*), Horton
+  (*Cristianismo sem Cristo*; *Pragmatismo religioso*), Mohler (*Deus não
+  está em silêncio*) e Köstenberger e Kruger (*A heresia da ortodoxia*)
+  e, desde 2026-12-01, o lote 6 de interlocutores (só diagnóstico, ver
+  `INTERLOCUTOR.md`): Sandel (*Justiça*; *O que o dinheiro não compra*),
+  Twenge (*iGen*), Duckworth (*Garra*), Wallace (*Isto é água*), Olavo
+  de Carvalho, Sanahuja e *Perseguidos* — 52 obras, 546 fichas; a fila
+  original está toda convertida;
+  as outras obras estão em `FILA.md`, e a regra de conversão em
+  `MANUTENCAO.md`. Origem
   dos arquivos: `C:\Users\Allan\Documents\Book-to-skill (demo)`.
   Cuidados: sem paginação das edições impressas (nunca inventar página);
   *Deuses falsos* é tradução automática (só paráfrase)
