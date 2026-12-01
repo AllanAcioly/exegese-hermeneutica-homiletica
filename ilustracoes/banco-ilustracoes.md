@@ -39,6 +39,190 @@ Nunca forçar uma boa ilustração num lugar que ela não serve.
 
 <!-- Novas entradas entram abaixo desta linha, mais recentes no topo -->
 
+## [IL-033] "Por que celebrar a Páscoa?": o domingo que já confessa a ressurreição
+
+- **Fonte**: Varredura mensal
+- **Origem específica**: Guilherme de Carvalho (pastor da Igreja Esperança,
+  Belo Horizonte), coluna "Por que celebrar a Páscoa?", Gazeta do Povo,
+  seção Vozes
+  (gazetadopovo.com.br/vozes/guilherme-de-carvalho/por-que-celebrar-a-pascoa/)
+- **Tags**: `#ressurreição` `#culto-dominical` `#Páscoa` `#coerência-cristã`
+  `#1Co15`
+- **Descrição**: Carvalho observa que a igreja se reúne todo domingo por
+  causa da ressurreição de Cristo — mas muitos cristãos guardam esse ritmo
+  semanal sem saber por quê, e ao mesmo tempo tratam a celebração anual da
+  Páscoa como dispensável ou "coisa católica". Ele argumenta que é
+  inconsistente manter um hábito fundado na ressurreição e, ao mesmo tempo,
+  desprezar a celebração explícita do próprio evento que o fundamenta.
+- **Fim homilético**: a ressurreição de Cristo não é um dado doutrinário
+  entre outros, mas o próprio fundamento do culto cristão semanal — quem se
+  reúne no domingo já está, mesmo sem perceber, confessando que Cristo
+  ressuscitou. Serve ao ponto de sermão sobre a centralidade da
+  ressurreição (1Co 15) ou sobre o porquê do "dia do Senhor", sobretudo
+  diante de uma prática de culto que se tornou hábito vazio de conteúdo.
+- **Adicionada em**: 2026-12-01
+
+### Usos
+
+| Data | Sermão/Perícope | Conexão específica que justificou o reuso |
+|------|------------------|---------------------------------------------|
+| —    | —                | —                                            |
+
+---
+
+## [IL-032] A loja de reparos do evangelho
+
+- **Fonte**: Varredura mensal
+- **Origem específica**: Sinclair Ferguson, artigo "What Is Our Theology?",
+  Ligonier Ministries, 12 de agosto de 2021
+  (learn.ligonier.org/articles/what-is-our-theology)
+- **Tags**: `#teologia` `#santificação` `#graça-restauradora`
+  `#doutrina-e-vida`
+- **Descrição**: Ferguson parte do programa de TV *The Repair Shop*, em que
+  pessoas levam objetos de família arruinados pelo tempo — quebrados,
+  descolorados, quase destruídos — para que artesãos especialistas os
+  restaurem com paciência e habilidade, peça por peça, até devolvê-los à
+  beleza original.
+- **Fim homilético**: a teologia cristã não é especulação abstrata e
+  distante da vida, mas a "loja de reparos" pela qual Deus toma vidas
+  arruinadas pelo pecado e as conduz, com paciência e método, à
+  restauração final em Cristo. Serve ao ponto de sermão que precisa
+  justificar por que doutrina importa pastoralmente — ela é o processo de
+  restauração, não um exercício teórico separado dele.
+- **Adicionada em**: 2026-12-01
+
+### Usos
+
+| Data | Sermão/Perícope | Conexão específica que justificou o reuso |
+|------|------------------|---------------------------------------------|
+| —    | —                | —                                            |
+
+---
+
+## [IL-031] "E se Satanás tomasse conta de uma cidade?" — Barnhouse via Horton
+
+- **Fonte**: Varredura mensal
+- **Origem específica**: Michael Horton, livro *Christless Christianity:
+  The Alternative Gospel of the American Church* (Baker Books, 2008),
+  abertura do livro — Horton atribui o experimento mental original a
+  Donald Grey Barnhouse (1895-1960), pastor presbiteriano e pregador
+  radiofônico norte-americano
+- **Tags**: `#cristocentrismo` `#moralismo` `#religiosidade-vazia`
+  `#idolatria-sutil`
+- **Descrição**: Barnhouse imaginava Satanás assumindo o controle total de
+  uma cidade — e a cena resultante não era caos nem imoralidade visível,
+  mas uma cidade ordeira, educada e religiosa, com todas as igrejas cheias
+  e funcionando normalmente... só que sem Cristo sendo verdadeiramente
+  pregado em nenhuma delas.
+- **Fim homilético**: o maior perigo para a igreja nem sempre é a
+  imoralidade flagrante, mas uma religiosidade "decente", moralista e
+  centrada no homem que esvaziou Cristo do centro da pregação sem que
+  ninguém perceba a ausência. Serve ao ponto de sermão que precisa
+  confrontar moralismo evangélico respeitável, não só pecado óbvio — útil
+  para textos sobre a suficiência de Cristo ou sobre pregação
+  cristocêntrica.
+- **Adicionada em**: 2026-12-01
+
+### Usos
+
+| Data | Sermão/Perícope | Conexão específica que justificou o reuso |
+|------|------------------|---------------------------------------------|
+| —    | —                | —                                            |
+
+---
+
+## [IL-030] O teatro da doutrina: o pastor como diretor de cena
+
+- **Fonte**: Varredura mensal
+- **Origem específica**: Kevin Vanhoozer, livro *The Drama of Doctrine: A
+  Canonical-Linguistic Approach to Christian Theology* (Westminster John
+  Knox Press, 2005)
+- **Tags**: `#doutrina-e-vida` `#ortopraxia` `#papel-do-pregador`
+  `#identidade-em-cristo`
+- **Descrição**: Vanhoozer propõe que o evangelho é um drama que Deus já
+  escreveu e já consumou em Cristo; a doutrina, nessa figura, não é o
+  drama em si, mas o roteiro que orienta a igreja a interpretar fielmente
+  o papel que o evangelho já lhe deu — o pregador funciona como diretor de
+  cena, não como autor de um papel novo.
+- **Fim homilético**: a doutrina não é teoria divorciada da prática — ela
+  é a direção que torna possível viver, com fidelidade e sem improviso, o
+  papel que o evangelho já escreveu para o crente. Serve ao ponto de
+  sermão sobre a relação entre crer e viver, ou sobre a tarefa do
+  pregador: dirigir a igreja a atuar o que já é verdade em Cristo, não
+  inventar um papel novo.
+- **Adicionada em**: 2026-12-01
+
+### Usos
+
+| Data | Sermão/Perícope | Conexão específica que justificou o reuso |
+|------|------------------|---------------------------------------------|
+| —    | —                | —                                            |
+
+---
+
+## [IL-029] O shopping como capela: liturgias que formam o desejo
+
+- **Fonte**: Varredura mensal
+- **Origem específica**: James K. A. Smith, livro *Desiring the Kingdom:
+  Worship, Worldview, and Cultural Formation* (Baker Academic, 2009),
+  primeiro volume da série *Cultural Liturgies*
+- **Tags**: `#idolatria` `#formação-do-coração` `#liturgia`
+  `#cultura-de-consumo`
+- **Descrição**: Smith argumenta que espaços como o shopping center ou o
+  estádio funcionam como "liturgias seculares" — rituais repetidos, com
+  sua própria arquitetura, sequência e corpo envolvido, que não apenas
+  expressam o que já amamos, mas treinam, por hábito e repetição, o que
+  passamos a amar.
+- **Fim homilético**: a formação do coração não é primariamente um debate
+  de ideias, mas um treino de hábitos — rituais repetidos de consumo,
+  trabalho ou redes sociais discipulam secretamente o desejo rumo a
+  ídolos, o que explica por que o culto cristão semanal, repetido e
+  corporal, é indispensável como contra-liturgia que forma o coração para
+  Deus. Serve ao ponto de sermão sobre idolatria cultural cotidiana, ou
+  sobre por que a disciplina do culto regular importa além da doutrina
+  correta.
+- **Adicionada em**: 2026-12-01
+
+### Usos
+
+| Data | Sermão/Perícope | Conexão específica que justificou o reuso |
+|------|------------------|---------------------------------------------|
+| —    | —                | —                                            |
+
+---
+
+## [IL-028] O marinheiro na tempestade, de John Flavel
+
+- **Fonte**: Varredura mensal
+- **Origem específica**: John Flavel (1627-1691), exposição de Sl
+  107.23-28 sobre a providência de Deus, desenvolvida ao longo de sua obra
+  sobre o tema (*The Mystery of Providence*; cf. também *Navigation
+  Spiritualized*) — Flavel, que sobreviveu a um naufrágio, usou a figura
+  do marinheiro em tempestade ao longo do ministério; referido em artigo
+  "A Good Time to Reflect on Providence with Flavel", The Aquila Report
+- **Tags**: `#providência` `#soberania-de-deus` `#crise-súbita` `#Sl107`
+- **Descrição**: Flavel usa a imagem do marinheiro em alto-mar,
+  surpreendido por uma tempestade súbita e violenta, para ensinar que o
+  vento e as ondas não governam o navio por acaso — a causa primeira de
+  toda tempestade, mesmo a mais caótica e ameaçadora, é a vontade e o
+  beneplácito de Deus, não uma força cega e independente dele.
+- **Fim homilético**: a providência de Deus não governa apenas as
+  aflições longas e previsíveis, mas também a crise súbita e
+  descontrolada — a tempestade inesperada não é exceção ao governo de
+  Deus, é instrumento dele. Serve ao ponto de sermão sobre providência
+  diante de uma crise repentina (acidente, diagnóstico, perda abrupta), em
+  contraste com o sofrimento prolongado já coberto por outras entradas do
+  banco (cf. IL-005).
+- **Adicionada em**: 2026-12-01
+
+### Usos
+
+| Data | Sermão/Perícope | Conexão específica que justificou o reuso |
+|------|------------------|---------------------------------------------|
+| —    | —                | —                                            |
+
+---
+
 ## [IL-027] "Estar matando o pecado, ou ele estará matando você" — Owen
 
 - **Fonte**: Pregador: Puritanos (John Owen)
