@@ -4175,3 +4175,159 @@ Owen — cada voz tem seu peso próprio.
 | 2026-11-15 | Gl 6.1-10 — *O custo da amizade* | II.A.4, em paráfrase e sem o nome de Edwards | a pergunta de Edwards é o custo do v. 2 |
 
 ---
+
+## [CT-214] A confiança por essas pessoas, mas não nelas — Lane e Tripp
+
+- **Autor**: Timothy S. Lane e Paul David Tripp, conselheiros bíblicos (CCEF)
+- **Origem**: *Como as pessoas mudam*. Tradução de Meire Portes Santos. São Paulo: Cultura Cristã, 2011. cap. 3, p. 54. Ficha CPM-03 da skill `biblioteca-cosmovisao-e-cultura` (edição publicada, com paginação)
+- **Tags**: `#Fp1.6` `#confiança` `#perseverança` `#controle` `#igreja`
+- **Texto**:
+  > "A confiança de Paulo é por essas pessoas, mas não nelas."
+- **Contexto**: comentando Fp 1.3-11, os autores mostram que Paulo ama e espera muito dos filipenses porque confia no Deus que começou a obra neles
+- **Fim argumentativo**: separa as duas confianças do texto (no Deus que completa ou na carne, 3.3-4). Desmonta as duas faces do controle: o ativista confia em si, o espectador não confia em ninguém
+- **Adicionada em**: 2026-11-20
+
+### Usos
+
+| Data | Sermão/Perícope | Onde entrou | Conexão que justificou |
+|------|------------------|-------------|-----------------------|
+| 2026-11-22 | Fp 1.3-11 — *Amigos que avançam o reino juntos* | II.B | o "estou certo" do v. 6 |
+
+---
+
+## [CT-215] "Relaxemos e deixemos que a obra prossiga" — Lloyd-Jones
+
+- **Autor**: D. Martyn Lloyd-Jones (1899-1981), pastor da Westminster Chapel, Londres
+- **Origem**: *A vida de alegria*: comentário sobre Filipenses. v. 1. São Paulo: PES [ano a conferir na folha de rosto]. cap. 4, "Amor, conhecimento e juízo", p. 51-52
+- **Tags**: `#Fp1.6` `#Fp1.9` `#quietismo` `#oração` `#perseverança` `#controle`
+- **Texto**:
+  > Muitos leem o v. 6 e dizem: "se isso é obra de Deus [...], por que orar por essas pessoas? [...] Relaxemos e deixemos que a obra prossiga. Está tudo bem." (p. 51)
+  >
+  > "Deus, agindo em nós, faz-nos agir." (p. 52)
+- **Contexto**: Lloyd-Jones explica por que Paulo, certo de que Deus completa a obra (v. 6), ainda ora por eles (vv. 9-11)
+- **Fim argumentativo**: dá voz à face espectadora do controle (o abuso do v. 6) e responde com 2.12-13: a soberania de Deus produz ação, e não passividade
+- **Adicionada em**: 2026-11-20
+
+### Usos
+
+| Data | Sermão/Perícope | Onde entrou | Conexão que justificou |
+|------|------------------|-------------|-----------------------|
+| 2026-11-22 | Fp 1.3-11 — *Amigos que avançam o reino juntos* | II, espelho (face espectadora) | o v. 6 lido como desculpa |
+
+---
+
+## [CT-216] A arte de saber o que abandonar — Lloyd-Jones
+
+- **Autor**: D. Martyn Lloyd-Jones (1899-1981)
+- **Origem**: *A vida de alegria*: comentário sobre Filipenses. v. 1. São Paulo: PES [ano a conferir]. cap. 4, p. 61
+- **Tags**: `#Fp1.10` `#discernimento` `#prioridades` `#coisas-excelentes`
+- **Texto**:
+  > "A arte geral da vida, às vezes penso, é a arte de saber o que abandonar, o que ignorar, o que pôr de lado. Quão propensos somos para dissipar as nossas energias [...] dedicando-nos a questões de segunda e terceira categorias."
+- **Contexto**: comentário a "aprovem as coisas excelentes" (v. 10). Para Lloyd-Jones, o que é vital é conhecer a Cristo (3.10)
+- **Fim argumentativo**: traduz *dokimazein ta diapheronta* para a vida comum: discernir não é só separar o certo do errado, mas o essencial do secundário
+- **Adicionada em**: 2026-11-20
+
+### Usos
+
+| Data | Sermão/Perícope | Onde entrou | Conexão que justificou |
+|------|------------------|-------------|-----------------------|
+| 2026-11-22 | Fp 1.3-11 — *Amigos que avançam o reino juntos* | III.C | "aprovem as coisas excelentes" |
+
+---
+
+## [CT-217] O amor não é cego; é vinculado — Chesterton
+
+- **Autor**: G. K. Chesterton (1874-1936), escritor e apologista inglês
+- **Origem**: *Ortodoxia*. Tradução de Almiro Pisetta. São Paulo: Mundo Cristão, 2008. cap. V, "A bandeira do mundo" (início na p. 68; página exata a conferir no impresso). Ficha ORT-05 da skill `biblioteca-cosmovisao-e-cultura`. Hansen cita a mesma frase sobre Fp 1.9
+- **Tags**: `#Fp1.9` `#amor` `#discernimento` `#lealdade` `#igreja` `#crítica`
+- **Texto**:
+  > "O amor não é cego; essa é a última coisa que ele é. O amor é vinculado; e quanto mais vinculado for tanto menos cego será."
+- **Contexto**: Chesterton defende a lealdade antes da reforma: quem ama um lugar "por uma razão" o destrói; quem o ama por ser seu pode reformá-lo
+- **Fim argumentativo**: o amor do v. 9 vê com clareza porque está comprometido. Serve contra o crítico de igreja (ama por uma razão e vai embora) e contra o amor sentimental que nada vê
+- **Adicionada em**: 2026-11-20
+
+### Usos
+
+| Data | Sermão/Perícope | Onde entrou | Conexão que justificou |
+|------|------------------|-------------|-----------------------|
+| 2026-11-22 | Fp 1.3-11 — *Amigos que avançam o reino juntos* | III.B | "em conhecimento e toda a percepção" |
+
+---
+
+## [CT-218] Amar os de longe é fácil — Gordon Fee
+
+- **Autor**: Gordon D. Fee (1934-2022), exegeta do Novo Testamento (Regent College)
+- **Origem**: *Comentario de la Epístola a los Filipenses*. Viladecavalls: Clie, 2004. p. 149 (orig.: *Paul's Letter to the Philippians*, NICNT. Grand Rapids: Eerdmans, 1995)
+- **Tags**: `#Fp1.9` `#amor-fraterno` `#família` `#atrito` `#igreja`
+- **Texto** (tradução nossa do espanhol):
+  > "Muitas vezes nos é mais fácil demonstrar amor aos de fora, aos que conhecemos pouco e com quem convivemos com menos frequência. Mas mostrar amor às pessoas com quem convivemos constantemente, e com quem por isso há mais perigo de atrito, é outra história."
+- **Contexto**: Fee explica por que Paulo pede que o amor deles "aumente": não por falta de amor, mas para que o egoísmo e a vanglória (2.3) não desgastem o que os caracterizava
+- **Fim argumentativo**: o amor do v. 9 é uns pelos outros, e o difícil é amar quem está perto. Espelho para a igreja que acolhe bem os de fora e mal os de dentro
+- **Adicionada em**: 2026-11-20
+
+### Usos
+
+| Data | Sermão/Perícope | Onde entrou | Conexão que justificou |
+|------|------------------|-------------|-----------------------|
+| 2026-11-22 | Fp 1.3-11 — *Amigos que avançam o reino juntos* | III.A | o amor que já existe e precisa crescer |
+
+---
+
+## [CT-219] O amor divino faz dos de fora gente de dentro — G. Walter Hansen
+
+- **Autor**: G. Walter Hansen, exegeta do Novo Testamento
+- **Origem**: *The letter to the Philippians*. Grand Rapids: Eerdmans; Nottingham: Apollos, 2009. (Pillar New Testament Commentary). Sobre Fp 1.8 [página a conferir; o arquivo do Allan não tem paginação]
+- **Tags**: `#Fp1.7-8` `#afeto` `#inclusão` `#todos` `#amor-de-Cristo`
+- **Texto** (tradução nossa):
+  > "O amor humano não consegue ser tão consistentemente inclusivo; alguns sempre ficam de fora. O amor divino abraça a todos [...]. O amor divino faz dos de fora gente de dentro."
+- **Contexto**: comentário ao "todos vocês" repetido e ao "profundo afeto de Cristo Jesus" (v. 8)
+- **Fim argumentativo**: o afeto de Paulo por todos não é temperamento; é o afeto de Cristo nele. Serve ao espelho de quem guarda alguns no coração e outros na lista negra
+- **Adicionada em**: 2026-11-20
+
+### Usos
+
+| Data | Sermão/Perícope | Onde entrou | Conexão que justificou |
+|------|------------------|-------------|-----------------------|
+| 2026-11-22 | Fp 1.3-11 — *Amigos que avançam o reino juntos* | II.F | "todos vocês" e o afeto de Cristo (v. 8) |
+
+---
+
+## [CT-220] Alegria olha para trás; oração, para a frente — João Calvino
+
+- **Autor**: João Calvino (1509-1564), reformador de Genebra
+- **Origem**: *Gálatas, Efésios, Filipenses e Colossenses*. Tradução de Valter Graciano Martins. São José dos Campos: Fiel, 2010. Comentário a Fp 1.4 e 1.6, p. 373-384 [página exata a conferir no Logos]
+- **Tags**: `#Fp1.4` `#Fp1.6` `#oração` `#alegria` `#fidelidade-de-Deus`
+- **Texto**:
+  > "Alegria aponta para o passado; oração, para o futuro." (v. 4)
+  >
+  > "Deus não é como os homens a ponto de se cansar ou sentir-se exausto em conferir bondade." (v. 6)
+- **Contexto**: a primeira explica por que Paulo agradece e suplica ao mesmo tempo. A segunda fundamenta a certeza do v. 6, com Sl 138.8
+- **Fim argumentativo**: a gratidão pelo que Deus já fez não dispensa a súplica pelo que falta; e a súplica descansa num Deus que não se cansa
+- **Adicionada em**: 2026-11-20
+
+### Usos
+
+| Data | Sermão/Perícope | Onde entrou | Conexão que justificou |
+|------|------------------|-------------|-----------------------|
+| 2026-11-22 | Fp 1.3-11 — *Amigos que avançam o reino juntos* | I.B (a primeira); IV.C, em nota (a segunda) | "com alegria, súplicas" (v. 4) e a certeza do v. 6 |
+
+---
+
+## [CT-221] A casa viva: o palácio onde ele pretende morar — C. S. Lewis
+
+- **Autor**: C. S. Lewis (1898-1963), a partir de George MacDonald
+- **Origem**: *Cristianismo puro e simples*. Tradução de Gabriele Greggersen. Rio de Janeiro: Thomas Nelson Brasil, 2017. Livro IV, cap. 9 [sem paginação no arquivo; conferir no impresso]. Ficha CPS-17 da skill `biblioteca-cosmovisao-e-cultura`
+- **Tags**: `#Fp1.6` `#santificação` `#obra-de-Deus` `#casa` `#construção`
+- **Texto**:
+  > "Você achava que seria transformado em uma cabaninha modesta, mas ele está construindo um palácio e, além disso, pretende vir e viver nele pessoalmente."
+- **Contexto**: Lewis imagina a pessoa como uma casa que Deus reforma: primeiro conserta goteiras, depois derruba paredes e ergue alas novas
+- **Fim argumentativo**: a obra que Deus começou não para no conserto; vai até o palácio. Combina com a imagem da laje e da obra parada. Ressalva: não usar as partes do capítulo sobre purgatório e livre-arbítrio (CFW 32.1)
+- **Adicionada em**: 2026-11-20
+
+### Usos
+
+| Data | Sermão/Perícope | Onde entrou | Conexão que justificou |
+|------|------------------|-------------|-----------------------|
+| 2026-11-22 | Fp 1.3-11 — *Amigos que avançam o reino juntos* | IV.D | "há de completá-la" (v. 6) |
+
+---

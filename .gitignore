@@ -9,3 +9,11 @@ Thumbs.db
 # IDE / editor
 .vscode/
 .idea/
+
+# Ferramentas locais de conversão/OCR (não fazem parte do projeto)
+node_modules/
+markitdown/
+package.json
+package-lock.json
+*.traineddata
+.claude/skills/*.zip

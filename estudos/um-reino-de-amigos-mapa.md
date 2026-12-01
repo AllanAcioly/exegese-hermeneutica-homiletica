@@ -17,6 +17,8 @@ Distribui o material da skill `teologia-da-amizade`, dos comentários e dos arqu
 
 **Sermão 2 (Pv 27)**: Théoden e Éomer; Eustáquio; Rm 16; licença para pescar; sociedade de admiração recíproca; 1Co 4.5; Goodwin (joia rara); Spurgeon (ato heroico); serrote e bisturi; Natã; Piper (adoradores isolados). Ficaram só em nota, ou saíram na revisão pós-crítica, e continuam livres: a chave da promessa (Bunyan), Beecher, Absalão, Schaeffer, a piscadela no escuro (Waltke), o Sr. Castor ("perigosíssimo. Mas acontece que é bom") e a esposa de Hunter nos encontros de amigos. Goodwin, Hubbard, Spurgeon e Hunter seguem como ideia, sem nome no corpo, com a nota de Fonte.
 
+**Sermão 4 (Fp 1)**: ferros espetados na laje; mutirão da laje (canteiro × salão de festas); Lewis, lado a lado e "quem não vai a lugar nenhum" (p. 93-94); sócios no barco (Lc 5.10); Lídia, a escrava e o carcereiro; a coroa partilhada (Crisóstomo); a casa viva (Lewis, *Cristianismo puro e simples*); Chesterton, "o amor não é cego"; Carey e a corda (só em nota). O tambor de polir pedras (Jeff White) e a oração dos cinco dedos (Barclay) saíram nas versões 2 e continuam livres.
+
 ## 15/11: Gl 6.1-10, O custo da amizade
 
 | Material | Fonte | Uso possível |

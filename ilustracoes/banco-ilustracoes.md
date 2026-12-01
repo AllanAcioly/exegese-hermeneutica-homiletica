@@ -443,6 +443,40 @@ Nunca forçar uma boa ilustração num lugar que ela não serve.
 
 ---
 
+## [IL-028] O mutirão da laje: canteiro de obras × salão de festas
+
+- **Fonte**: Própria (Allan)
+- **Origem específica**: exegese cultural do sermão de Fp 1.3-11 (Fase 4, 18 nov. 2026); o contraste "canteiro × salão de festas" amadureceu na revisão de 20 nov. 2026
+- **Tags**: `#koinonia` `#Fp1.5` `#parceria` `#comunhão` `#cultura-carioca` `#mutirão` `#consumismo-de-igreja`
+- **Descrição**: no dia de "bater a laje", vizinhos se juntam: um mexe a massa, outro passa o balde, outro sobe a escada, alguém cuida da panela. Ninguém bate a laje sozinho, e ninguém fica só olhando. Quando a última lata sobe, todos comem juntos, sujos de cimento. Há comunhão de salão de festas (abraço, comida, cada um vai embora) e comunhão de canteiro de obras (a gente se suja junto). A primeira é boa, mas sozinha não aguenta uma crise
+- **Fim homilético**: ilustra a *koinōnia* como participação numa obra comum, e não só afeto (Entrar: o carioca conhece a alegria de trabalhar junto). Serve ao espelho do espectador ("sócio ou cliente?") e ao ativista ("ninguém bate a laje sozinho"). O fim do mutirão com a mesa aponta para a ceia das bodas do Cordeiro (Ap 19.9)
+- **Adicionada em**: 2026-11-20
+
+### Usos
+
+| Data | Sermão/Perícope | Conexão específica que justificou o reuso |
+|------|------------------|---------------------------------------------|
+| 2026-11-22 | Fp 1.3-11 — *Amigos que avançam o reino juntos* | Espelho de I; movimento 1 da aplicação; conclusão |
+
+---
+
+## [IL-027] Os ferros espetados na laje: a obra parada
+
+- **Fonte**: Própria (Allan)
+- **Origem específica**: introdução do sermão de Fp 1.3-11 (20 nov. 2026)
+- **Tags**: `#Fp1.6` `#perseverança` `#fidelidade-de-Deus` `#obra-inacabada` `#cultura-carioca` `#santificação`
+- **Descrição**: em qualquer bairro do Rio se vê a casa de um andar com os vergalhões espetados para cima, à espera do segundo andar. Às vezes ele vem; muitas vezes, não: o dinheiro acaba, a família briga, o dono morre, e os ferros enferrujam no telhado por vinte anos. Toda obra começada faz a mesma pergunta: vai terminar?
+- **Fim homilético**: monta o nó de Fp 1.6 (quem garante que a obra termina, se os parceiros são fracos?), volta ao fim de cada ponto e se resolve na cruz: "Deus não deixa ferro espetado". Casa com a casa viva de Lewis (CT-221). Cuidado: o v. 6 fala da obra de Deus no povo, e não de projetos ou prédios da igreja
+- **Adicionada em**: 2026-11-20
+
+### Usos
+
+| Data | Sermão/Perícope | Conexão específica que justificou o reuso |
+|------|------------------|---------------------------------------------|
+| 2026-11-22 | Fp 1.3-11 — *Amigos que avançam o reino juntos* | Introdução; nós de I, II e III; IV.D |
+
+---
+
 ## [IL-026] A cultura carrega vítimas, não culpados
 
 - **Fonte**: Própria (Allan)
