@@ -3845,3 +3845,193 @@ Owen — cada voz tem seu peso próprio.
 | Data | Sermão/Perícope | Onde entrou | Conexão que justificou |
 |------|------------------|-------------|-----------------------|
 | 2026-11-29 | Is 64.1-9 — *Ah! Se fendesses os céus!* (IPE, série O Rei Prometido) | Conclusão (Ceia) | A mesa entre as duas descidas; o povo "imundo" (v. 6) convidado a sentar-se |
+
+---
+
+## [CT-197] "O grito de morte de toda confiança na criatura" — Charles Spurgeon
+
+- **Autor**: Charles H. Spurgeon (1834-1892), pregador batista inglês, "o príncipe dos pregadores"
+- **Origem**: exposição de Is 40.1-17, lida antes de um sermão no Metropolitan Tabernacle e publicada com ele (reunida nas *Verse Expositions* de Spurgeon). Volume e sermão do *Metropolitan Tabernacle Pulpit* [a conferir]. Arquivo do Allan: "Spurgeon – Isaías 40" (Drive)
+- **Tags**: `#ídolo-do-coração` `#transitoriedade` `#confiança` `#palavra-de-Deus` `#Is40`
+- **Texto**:
+  > "Esse é um clamor que todos precisamos ouvir: o grito de morte de toda confiança na criatura, pois o homem, no seu melhor, é só como a erva em flor. […] Enquanto não nos enjoarmos da criatura, não nos voltaremos para o Criador." (tradução nossa)
+- **Contexto**: comentário a Is 40.6-8; toda esperança apoiada no que se vê é temporal e há de passar
+- **Fim argumentativo**: sustenta que "toda carne é erva" não é melancolia, mas misericórdia: Deus desmonta a confiança na flor para que o coração se volte para ele (o "monte", a carne basta)
+- **Adicionada em**: 2026-12-04
+
+### Usos
+
+| Data | Sermão/Perícope | Onde entrou | Conexão que justificou |
+|------|------------------|-------------|-----------------------|
+| —    | —                | —           | — |
+
+---
+
+## [CT-198] "Com Cristo não há marcha forçada" — Charles Spurgeon
+
+- **Autor**: Charles H. Spurgeon (1834-1892), pregador batista inglês, "o príncipe dos pregadores"
+- **Origem**: exposição de Is 40.1-17 (mesma de CT-197) [volume a conferir]
+- **Tags**: `#bom-pastor` `#cuidado-pastoral` `#fracos` `#oficiais` `#Is40.11`
+- **Texto**:
+  > "Com Cristo não há marcha forçada. Às vezes os seus ministros, para endireitar o povo de Deus de um lado, o forçam demais do outro; é possível, ao repreender o hipócrita, entristecer o crente sincero. Mas o nosso Senhor é um pastor melhor do que os subpastores no seu melhor." (tradução nossa)
+- **Contexto**: comentário a "as que amamentam ele guiará mansamente" (Is 40.11)
+- **Fim argumentativo**: põe o ritmo do Pastor como medida e correção dos pastores e oficiais; serve à igreja que cresce e corre o risco de andar no passo dos fortes
+- **Adicionada em**: 2026-12-04
+
+### Usos
+
+| Data | Sermão/Perícope | Onde entrou | Conexão que justificou |
+|------|------------------|-------------|-----------------------|
+| —    | —                | —           | — |
+
+---
+
+## [CT-199] A fé, "senso comum santificado" — Charles Spurgeon
+
+- **Autor**: Charles H. Spurgeon (1834-1892), pregador batista inglês, "o príncipe dos pregadores"
+- **Origem**: exposição de Is 40.1-17 (mesma de CT-197) [volume a conferir]
+- **Tags**: `#fé` `#confiança` `#incredulidade` `#Is40`
+- **Texto**:
+  > "O espantoso é que confiemos na criatura, e mais espantoso ainda que não confiemos no Criador todo-poderoso. A fé, que parece tão difícil, afinal não passa de senso comum santificado. […] Confiar em qualquer outro lugar exige muita justificativa; confiar em Deus não precisa de desculpas." (tradução nossa)
+- **Contexto**: comentário a Is 40.12-17, depois da grandeza de Deus que mede as águas na concha da mão
+- **Fim argumentativo**: inverte a acusação do cínico (o "vale"): irracional não é crer na palavra de Deus, é apoiar-se no que murcha
+- **Adicionada em**: 2026-12-04
+
+### Usos
+
+| Data | Sermão/Perícope | Onde entrou | Conexão que justificou |
+|------|------------------|-------------|-----------------------|
+| —    | —                | —           | — |
+
+---
+
+## [CT-200] Os vales e os montes que impedem o consolo — Matthew Henry
+
+- **Autor**: Matthew Henry (1662-1714), pastor e comentarista puritano inglês
+- **Origem**: *An Exposition of the Old and New Testament* (1708-1710), comentário a Is 40.3-5. Arquivo do Allan: "Isaías - Matthew Henry" (Drive), em compilação em inglês [edição em português a conferir]
+- **Tags**: `#orgulho` `#desânimo` `#ídolo-do-coração` `#preparar-o-caminho` `#Is40.4`
+- **Texto**:
+  > "Os que são impedidos do consolo em Cristo pelos seus abatimentos e desalentos são os vales que precisam ser levantados. Os que são impedidos do consolo em Cristo por um conceito orgulhoso do próprio mérito e valor são os montes e as colinas que precisam ser rebaixados." (tradução nossa)
+- **Contexto**: aplicação espiritual do v. 4 a quem se prepara para receber a Cristo
+- **Fim argumentativo**: mostra que a leitura de monte (orgulho) e vale (desânimo) não é invenção moderna: já estava no comentário puritano, três séculos antes
+- **Adicionada em**: 2026-12-04
+
+### Usos
+
+| Data | Sermão/Perícope | Onde entrou | Conexão que justificou |
+|------|------------------|-------------|-----------------------|
+| —    | —                | —           | — |
+
+---
+
+## [CT-201] "Agora se avisa que ele chegou: eis o Cordeiro de Deus" — Matthew Henry
+
+- **Autor**: Matthew Henry (1662-1714), pastor e comentarista puritano inglês
+- **Origem**: *An Exposition of the Old and New Testament* (1708-1710), comentário a Is 40.9 [edição a conferir]
+- **Tags**: `#Cristo-no-AT` `#Advento` `#João-Batista` `#Is40.9` `#Jo1.29`
+- **Texto**:
+  > "A voz que clamava no deserto avisou que ele estava vindo; mas agora se avisa que ele chegou. Eis o Cordeiro de Deus: olhem bem para o seu Redentor. Eis o seu Rei, eis o seu Deus." (tradução nossa)
+- **Contexto**: aplicação do "Eis aí está o seu Deus!" à pregação dos apóstolos
+- **Fim argumentativo**: confirma, na tradição reformada, a ponte do clímax: o grito de Is 40.9 dito diante de Jesus é "Eis o Cordeiro de Deus" (Jo 1.29)
+- **Adicionada em**: 2026-12-04
+
+### Usos
+
+| Data | Sermão/Perícope | Onde entrou | Conexão que justificou |
+|------|------------------|-------------|-----------------------|
+| —    | —                | —           | — |
+
+---
+
+## [CT-202] "Não tenham medo de que não se prove verdade" — Matthew Henry
+
+- **Autor**: Matthew Henry (1662-1714), pastor e comentarista puritano inglês
+- **Origem**: *An Exposition of the Old and New Testament* (1708-1710), comentário a Is 40.9 [edição a conferir]
+- **Tags**: `#evangelização` `#medo` `#ousadia` `#Is40.9`
+- **Texto**:
+  > "Que proclamem tão alto quanto puderem […] e não tenham medo de que o inimigo os ouça e brigue com eles, nem de que a notícia não se prove verdade, ou não seja tão boa quanto pareceu." (tradução nossa)
+- **Contexto**: o "não tenha medo" dado a Sião, a mensageira
+- **Fim argumentativo**: nomeia o medo do arauto que o sermão diagnostica: não só o de ser atacado, mas o de ser desmentido
+- **Adicionada em**: 2026-12-04
+
+### Usos
+
+| Data | Sermão/Perícope | Onde entrou | Conexão que justificou |
+|------|------------------|-------------|-----------------------|
+| —    | —                | —           | — |
+
+---
+
+## [CT-203] O médico que remove primeiro a causa — João Calvino
+
+- **Autor**: João Calvino (1509-1564), reformador, teólogo e pastor em Genebra
+- **Origem**: *Commentarii in Isaiam prophetam* (1559), sobre Is 40.2. Arquivo do Allan: "Isaías - João Calvino" (Drive), tradução portuguesa [tradutor, editora e página a conferir]
+- **Tags**: `#perdão` `#consolo` `#justificação` `#Is40.2`
+- **Texto**:
+  > "Assim como os médicos, ao curar as doenças, removem primeiro as causas de que elas nascem, assim procede o Senhor conosco: os açoites com que nos castiga procedem dos nossos pecados. Portanto, para que cesse de ferir, é preciso que antes ele nos perdoe."
+- **Contexto**: por que o v. 2 põe o perdão junto do fim da "milícia"; Calvino conclui que o perdão "sempre precede na ordem, como causa"
+- **Fim argumentativo**: sustenta que o consolo de Deus começa pela culpa, e não pelo alívio dos sintomas; contra o consolo sem perdão
+- **Adicionada em**: 2026-12-04
+
+### Usos
+
+| Data | Sermão/Perícope | Onde entrou | Conexão que justificou |
+|------|------------------|-------------|-----------------------|
+| —    | —                | —           | — |
+
+---
+
+## [CT-204] O mais difícil é arrancar a confiança na própria sabedoria — João Calvino
+
+- **Autor**: João Calvino (1509-1564), reformador, teólogo e pastor em Genebra
+- **Origem**: *Commentarii in Isaiam prophetam* (1559), sobre Is 40.6 (mesma tradução de CT-203) [a conferir]
+- **Tags**: `#orgulho` `#autossuficiência` `#transitoriedade` `#ídolo-do-coração` `#Is40.6`
+- **Texto**:
+  > "Quanto à fragilidade da vida humana, todos estão suficientemente persuadidos, e os escritores profanos disputaram amplamente a respeito dela. Mas em arrancar a confiança que os homens concebem da falsa persuasão da sua sabedoria há muito mais dificuldade."
+- **Contexto**: Calvino lê a "glória" do v. 6 como os dons de que o homem se orgulha: prudência, habilidade, juízo, destreza nos negócios
+- **Fim argumentativo**: tira "toda carne é erva" do lugar-comum ("a vida é curta") e o leva ao ídolo: a confiança na própria competência
+- **Adicionada em**: 2026-12-04
+
+### Usos
+
+| Data | Sermão/Perícope | Onde entrou | Conexão que justificou |
+|------|------------------|-------------|-----------------------|
+| —    | —                | —           | — |
+
+---
+
+## [CT-205] "O Senhor sopra sobre nós" — João Calvino
+
+- **Autor**: João Calvino (1509-1564), reformador, teólogo e pastor em Genebra
+- **Origem**: *Commentarii in Isaiam prophetam* (1559), sobre Is 40.7 (mesma tradução de CT-203) [a conferir]
+- **Tags**: `#Espírito-Santo` `#humilhação` `#graça` `#consolo` `#Is40.7`
+- **Texto**:
+  > "Nada somos senão em Deus. E, para que nele comecemos a ser algo, é preciso antes que sejamos convencidos da nossa vaidade. Por isso o Senhor sopra sobre nós, para que entendamos que de nós mesmos nada somos."
+- **Contexto**: Calvino enfrenta a aparente contradição entre Is 40.7 (o Espírito que faz murchar) e Sl 104.30 (o Espírito que renova)
+- **Fim argumentativo**: mostra que o vento que seca a erva é o primeiro movimento da graça, e não o seu contrário; os homens "não são capazes [do consolo], se antes não forem reduzidos a nada"
+- **Adicionada em**: 2026-12-04
+
+### Usos
+
+| Data | Sermão/Perícope | Onde entrou | Conexão que justificou |
+|------|------------------|-------------|-----------------------|
+| —    | —                | —           | — |
+
+---
+
+## [CT-206] Medir pelo aspecto presente das coisas — João Calvino
+
+- **Autor**: João Calvino (1509-1564), reformador, teólogo e pastor em Genebra
+- **Origem**: *Commentarii in Isaiam prophetam* (1559), sobre Is 40.9 (mesma tradução de CT-203) [a conferir]
+- **Tags**: `#fé` `#incredulidade` `#desânimo` `#promessa` `#Is40.9`
+- **Texto**:
+  > "Nada é mais contrário à fé do que medir pelo aspecto presente das coisas aquilo que Deus anuncia pelos seus profetas."
+- **Contexto**: o arauto recebe ordem de subir e anunciar quando tudo em volta parece desmentir a notícia
+- **Fim argumentativo**: diagnostica o "vale": dar a última palavra ao que se vê; serve à aplicação sobre o desânimo e o cinismo
+- **Adicionada em**: 2026-12-04
+
+### Usos
+
+| Data | Sermão/Perícope | Onde entrou | Conexão que justificou |
+|------|------------------|-------------|-----------------------|
+| —    | —                | —           | — |

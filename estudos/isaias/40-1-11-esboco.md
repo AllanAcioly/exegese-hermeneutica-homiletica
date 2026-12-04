@@ -1,4 +1,4 @@
-# Isaías 40.1-11 — "Eis aí está o seu Deus!" — Esboço (Fase 6a, v. 1)
+# Isaías 40.1-11 — "Eis aí está o seu Deus!" — Esboço (Fase 6a, v. 1.1) + citações (6b)
 
 Série **O Rei Prometido**, 2/6. 06 dez. 2026, 2º Domingo do Advento (vela
 da paz, acesa pelos oficiais). Formato: tópicos e subtópicos, cerca de 35
@@ -6,9 +6,12 @@ min. Estudo completo: `estudos/isaias/40-1-11.md`.
 
 **Estado (2026-12-04, noite)**: esboço montado com o material já
 consolidado: os nove comentários, os dois sermões e as Fases 1 a 5
-validadas. **Spurgeon, Matthew Henry e Calvino** entram na 6b, depois que o
-Allan subir o material, e podem ajustar citações e subtópicos, mas não a
-arquitetura.
+validadas.
+
+**v. 1.1 (2026-12-04)**: Spurgeon, Matthew Henry e Calvino lidos (Lote 3,
+ver o estudo). Entraram como citações e reforços nos subtópicos,
+**sem mudar a arquitetura**. As marcas *(v. 1.1)* mostram o que é novo.
+A seção "Fase 6b" no fim lista as candidatas e a proposta de uso.
 
 **Convenções deste esboço**:
 - Texto bíblico pela NAA. As citações fora de Is 40.1-11 estão marcadas
@@ -146,7 +149,13 @@ fendesses os céus" (Is 64.1); hoje, a resposta: "Eis aí está o seu Deus!".
 1. **"Consolem, consolem o meu povo, diz o Deus de vocês"** (v. 1)
    - A repetição é urgência. E o verbo diz que Deus **continua** dizendo:
      não foi um consolo de uma vez, é uma fala que não para. *Nota
-     Hebraico* (o imperfeito).
+     Hebraico* (o imperfeito; Calvino o lê como futuro, depois de um longo
+     silêncio de Deus, cf. Sl 74.9: *Nota Aprofundamento*).
+   - *(v. 1.1)* Por que repetir? Matthew Henry: não porque os profetas não
+     quisessem consolar, mas "porque às vezes as almas do povo de Deus se
+     recusam a ser consoladas, e os que consolam precisam repetir as
+     coisas muitas vezes, até conseguirem fixar alguma" (tradução nossa;
+     *Nota Fonte*).
    - "Meu povo… o Deus de vocês" é a fórmula da aliança. O exílio parecia
      ter cancelado tudo ("vocês não são meu povo", Os 1.9 **[NAA]**). A
      primeira coisa que Deus faz é dizer de novo de quem eles são.
@@ -161,7 +170,9 @@ fendesses os céus" (Is 64.1); hoje, a resposta: "Eis aí está o seu Deus!".
 3. **As três notícias**, todas no passado, como coisa feita:
    1. "**o tempo da sua escravidão já acabou**". A palavra é de serviço
       militar: o tempo de alistamento forçado chegou ao fim. A guerra
-      acabou. *Nota Hebraico*.
+      acabou. *Nota Hebraico*. *(v. 1.1)* Calvino: a imagem é a da
+      **baixa dos soldados**: cumprido o serviço, "voltarão para casa como
+      veteranos, onde gozarão de descanso e de sossego".
    2. "**a sua iniquidade está perdoada**". Não é o verbo comum de
       perdoar. É o verbo do sacrifício **aceito** (Lv 1.4) e da dívida dada
       por **quitada** (Lv 26.41, 43 **[NAA]**). *Nota Hebraico*.
@@ -176,6 +187,10 @@ fendesses os céus" (Is 64.1); hoje, a resposta: "Eis aí está o seu Deus!".
      conferir]**.
    - O consolo de Deus começa **pela culpa**, e não pela autoestima. Um
      consolo que não trata o pecado é uma flor: bonito e passageiro.
+   - *(v. 1.1)* Calvino: "assim como os médicos, ao curar as doenças,
+     removem primeiro as causas de que elas nascem, assim procede o
+     Senhor conosco". O perdão "sempre precede na ordem, como causa"
+     (CT-203; *Nota Fonte*).
    - **A ordem do texto desmonta o moralismo**: o perdão (v. 2) vem
      **antes** do caminho (vv. 3-4). Deus não diz "endireitem-se e eu
      consolarei". Diz "a guerra acabou; agora abram caminho".
@@ -260,9 +275,16 @@ para o pecado que você não quer largar.
    - Ridderbos lê o **vale** como "as profundezas de desânimo e desalento"
      e remete a 40.27: "O meu caminho está encoberto ao Senhor" **[p. a
      conferir]**.
+   - *(v. 1.1)* Matthew Henry já lia assim em 1708: os vales são os
+     "impedidos do consolo em Cristo pelos seus abatimentos e desalentos";
+     os montes, os impedidos "por um conceito orgulhoso do próprio mérito e
+     valor" (CT-200; *Nota Fonte*).
    - Os dois atrapalham a estrada:
      - o monte diz "não preciso que ele venha";
      - o vale diz "ele não vai vir".
+   - *(v. 1.1)* Calvino nomeia o que fecha o caminho por dentro: "as
+     cobiças e os afetos perversos, a ambição, a confiança tola, a
+     impaciência". "Mas o Senhor romperá tudo isso."
 4. **"A glória do Senhor se manifestará"** (v. 5)
    - O povo que viu a glória sair do templo (Ez 10) vai vê-la voltar, e
      "toda a humanidade **juntamente** a verá" (o hebraico tem o
@@ -324,6 +346,12 @@ nomear o vale é com você.
       beleza, mas a fidelidade, até a melhor. "O amor de vocês é como a
       nuvem da manhã" (Os 6.4 **[NAA]**). A palavra de quem promete e não
       cumpre.
+      - *(v. 1.1)* **Fugir do óbvio** (Calvino): todo mundo já sabe que a
+        vida é curta, e "os escritores profanos disputaram amplamente a
+        respeito dela". O difícil é "arrancar a confiança que os homens
+        concebem da falsa persuasão da sua sabedoria" (CT-204). A
+        "glória" do v. 6 inclui a competência, o juízo e a habilidade nos
+        negócios, aquilo de que mais nos orgulhamos.
       - **O "passa lá em casa"**: todo carioca sabe que não é convite. "A
         gente marca." "Fica pra próxima." Conhecemos bem a palavra que
         ninguém pretende cumprir.
@@ -345,6 +373,13 @@ nomear o vale é com você.
      é o que faz murchar. *Nota Hebraico*.
    - **A pergunta fica mais dura**: o mesmo Deus que promete consolo é o
      que faz a erva secar. Como confiar?
+   - *(v. 1.1)* Calvino viu a mesma tensão com o Sl 104.30 e respondeu: o
+     vento que seca é o primeiro movimento da graça. "Para que nele
+     comecemos a ser algo, é preciso antes que sejamos convencidos da
+     nossa vaidade. Por isso o Senhor sopra sobre nós" (CT-205). Os homens
+     "não são capazes [do consolo], se antes não forem reduzidos a nada".
+     Isso explica o sopro, **mas ainda não desata o nó** (ver a volta ao
+     nó no fim do ponto).
 4. **"Mas a palavra do nosso Deus permanece para sempre"** (v. 8)
    - O texto não responde negando a erva. Repete tudo ("Seca-se a erva, e
      cai a sua flor"), dá razão ao pregador e só então vira: "**mas**".
@@ -362,6 +397,9 @@ nomear o vale é com você.
      próprio cinismo, e dá a última palavra justamente à carne, que já
      confessou ser instável.
    - **Os dois cometem o mesmo erro**: dão a última palavra à carne.
+   - *(v. 1.1)* Spurgeon chamou o v. 6 de "o grito de morte de toda
+     confiança na criatura". "Enquanto não nos enjoarmos da criatura, não
+     nos voltaremos para o Criador" (CT-197, tradução nossa).
 6. **Verbum Domini manet in aeternum**
    - Foi o lema do eleitor João da Saxônia, adotado pelos príncipes
      luteranos. Os que protestaram em Speyer (1529) se reuniram debaixo
@@ -411,6 +449,10 @@ boca para dizê-la.
      subir e gritar. Quem foi consolado anuncia. *Nota Hebraico* (a forma
      feminina: Sião é a mensageira).
    - "**Levante-a, não tenha medo**". O medo é de ser desmentido de novo.
+     *(v. 1.1)* Matthew Henry: que não tenham medo "de que a notícia não se
+     prove verdade, ou não seja tão boa quanto pareceu" (CT-202).
+   - *(v. 1.1)* Calvino: "nada é mais contrário à fé do que medir pelo
+     aspecto presente das coisas aquilo que Deus anuncia" (CT-206).
    - E o conteúdo não é uma ideia, é uma pessoa: "**Eis aí está o seu
      Deus!**".
 2. **O Rei** (v. 10)
@@ -430,6 +472,14 @@ boca para dizê-la.
    - O Rei não força a marcha. Anda no passo das ovelhas que amamentam,
      como Jacó, que não quis apressar o rebanho para que não morressem as
      crias (Gn 33.13-14 **[NAA]**).
+   - *(v. 1.1)* Calvino: "conforme cada ovelha for mais fraca", Deus
+     mostra "solicitude em cuidar dela, humanidade em aquecê-la e
+     tolerância em suportá-la", sem "pressionar os fracos além da medida
+     da sua capacidade".
+   - *(v. 1.1)* **E o confronto que Calvino não deixa de fora**: o pastor
+     "não quer apascentar feras indomáveis, mas cordeiros". "Deve-se,
+     portanto, despir a nossa ferocidade e permitir que sejamos amansados."
+     O colo é para quem se deixa carregar.
    - O braço que domina impérios é o braço que carrega um cordeiro no colo.
      Oswalt, com Muilenburg: "o braço erguido em triunfo é baixado em
      compaixão" **[p. a conferir]**.
@@ -438,7 +488,11 @@ boca para dizê-la.
    - Que prêmio um Rei vitorioso traz da guerra? O texto responde no
      versículo seguinte: **o rebanho**. Motyer lê assim: a recompensa que o
      Senhor traz é o povo que ele resgatou. *Nota Aprofundamento* (a outra
-     leitura: a recompensa que ele dá aos seus; cf. Ap 22.12).
+     leitura: a recompensa que ele dá aos seus; cf. Ap 22.12. *(v. 1.1)*
+     Matthew Henry a lê como as recompensas e punições do Juiz, e Calvino
+     como o fruto da vinda de Deus, "não devido a méritos". Registrar as
+     três leituras e dizer por que seguimos Motyer: o v. 11 é a explicação
+     do v. 10).
    - Keller: "O que faria Deus se sentir rico? […] Somos nós. É o seu
      rebanho. São os pequenos, os fracos" (tradução nossa). *Nota Fonte*
      (sermão "God our King") **[data a conferir]**.
@@ -467,6 +521,10 @@ boca para dizê-la.
      de Deus, que tira o pecado do mundo!**" (Jo 1.29 **[NAA]**).
    - É o grito de Is 40.9 diante de um homem. E a iniquidade do v. 2 é a
      que esse Cordeiro tira.
+   - *(v. 1.1)* Matthew Henry já ligava as duas frases: "A voz que clamava
+     no deserto avisou que ele estava vindo; mas agora se avisa que ele
+     chegou. Eis o Cordeiro de Deus […]. Eis o seu Rei, eis o seu Deus"
+     (CT-201, tradução nossa).
    - E a voz murchou: João foi preso e decapitado. A palavra que ele
      anunciou ficou de pé.
 7. **O nó desatado: a palavra entrou na erva e ficou de pé**
@@ -569,6 +627,12 @@ gasta numa guerra que acabou; a notícia lida e jogada fora).
      *Nota Fonte* **[conferir a carta, 1530]**;
    - **leia Isaías 40 a 55 até o Natal**: são dezesseis capítulos em
      dezoito dias. Anote em cada um uma promessa que a boca do Senhor diz.
+     *(v. 1.1)* Calvino, sobre o v. 5: "o verdadeiro modo de corrigir a
+     nossa incredulidade" é nos exercitarmos "em meditar nas promessas de
+     Deus".
+   - *(v. 1.1)* Spurgeon, para o cínico: "A fé, que parece tão difícil,
+     afinal não passa de senso comum santificado. […] Confiar em Deus não
+     precisa de desculpas" (CT-199).
 5. *Para o visitante cínico*: você tem razão em desconfiar das palavras
    humanas. O texto concorda. A pergunta é por que você ainda deseja uma
    palavra que dure. Essa saudade é sinal de que você foi feito para ela.
@@ -610,6 +674,13 @@ gasta numa guerra que acabou; a notícia lida e jogada fora).
      dela.
    - **Como não**: "vai dar tudo certo", "tudo acontece por um motivo".
      Isso é flor.
+   - *(v. 1.1)* Calvino: a igreja "não é ensinada do céu para que saiba por
+     dentro e em segredo, mas para que promulgue o que aprendeu".
+   - *(v. 1.1)* **Para os oficiais, no dia em que acendem a vela**
+     (Spurgeon, CT-198): "Com Cristo não há marcha forçada. […] É possível,
+     ao repreender o hipócrita, entristecer o crente sincero. Mas o nosso
+     Senhor é um pastor melhor do que os subpastores no seu melhor." O
+     pregador se inclui.
 3. **Perguntas finais** (6a.2.7):
    1. Neste Natal de flores, o que você vai pedir à flor que só a palavra
       pode dar?
@@ -689,11 +760,8 @@ gasta numa guerra que acabou; a notícia lida e jogada fora).
 
 ## Pendências para a 6b e a 6c
 
-- **6b**: ler Spurgeon, Matthew Henry e Calvino (pasta do Drive) e
-  consultar `citacoes/banco-citacoes.md`. Procurar:
-  - uma citação forte para "a guerra acabou" (Calvino sobre o v. 2);
-  - uma para a erva e a palavra (v. 8);
-  - uma para o braço e o colo (v. 11).
+- **6b**: feita na v. 1.1 (ver "Fase 6b" abaixo); falta a escolha do
+  Allan.
 - **Conferir**:
   - fontes: Onoda, VDMA, Bonhoeffer, Elisabeth Elliot, a carta de Lutero e
     Lloyd-Jones;
@@ -708,3 +776,58 @@ gasta numa guerra que acabou; a notícia lida e jogada fora).
   - Ed 3.12;
   - Lc 2.25; Jo 1.29; 3.30; 10.3, 14; Mc 13.31;
   - 1Pe 1.21-25; 2Co 1.4; Ap 22.12.
+
+---
+
+## Fase 6b: citações (banco + material do Allan)
+
+**1. Banco consultado** (`citacoes/banco-citacoes.md`): tags de palavra de
+Deus, consolo, transitoriedade, ansiedade e Advento.
+- **Candidata de reuso**: CT-042, Spurgeon, "Deus escreve com uma pena que
+  nunca borra, fala com uma língua que nunca erra". Serviria ao v. 8, mas
+  a origem é uma coleção digital sem fonte. **Não usar** sem localizar a
+  obra.
+- Nenhuma outra entrada tem fim argumentativo compatível.
+
+**2. Novas entradas no banco** (Lote 3, todas de 2026-12-04):
+
+| Nº | Autor | Ideia | Onde serve |
+|----|-------|-------|------------|
+| CT-197 | Spurgeon | "o grito de morte de toda confiança na criatura" | III.5 (monte) |
+| CT-198 | Spurgeon | "com Cristo não há marcha forçada" | IV.3 ou conclusão (oficiais) |
+| CT-199 | Spurgeon | a fé, "senso comum santificado" | Movimento 2 (cínico) |
+| CT-200 | Matthew Henry | vales = desalento; montes = conceito do próprio mérito | II.3 |
+| CT-201 | Matthew Henry | "agora se avisa que ele chegou: eis o Cordeiro de Deus" | IV.6 (clímax) |
+| CT-202 | Matthew Henry | medo de que a notícia "não se prove verdade" | IV.1 |
+| CT-203 | Calvino | o médico que remove primeiro a causa | I.4 |
+| CT-204 | Calvino | o difícil é arrancar a confiança na própria sabedoria | III.2 |
+| CT-205 | Calvino | "o Senhor sopra sobre nós" | III.4 |
+| CT-206 | Calvino | "medir pelo aspecto presente das coisas" | IV.1 ou Movimento 2 |
+
+Citações dos sermões (Keller, "Comfort in Sorrow") e dos comentários
+(Oswalt, Motyer) **não** entraram no banco ainda: entram depois de
+conferidas a página e a autoria.
+
+**3. Proposta de uso imediato (as três melhores)**:
+1. **CT-205, Calvino, "o Senhor sopra sobre nós"**, em III.4. É a única
+   que responde de dentro da tradição ao agravante do nó (o sopro de Deus
+   que seca), sem desatá-lo antes da hora. Sustenta que a humilhação é o
+   primeiro passo do consolo.
+2. **CT-201, Matthew Henry, "eis o Cordeiro… eis o seu Deus"**, em IV.6.
+   Mostra que a ponte do clímax (Is 40.9 → Jo 1.29) não é invenção do
+   pregador.
+3. **CT-198, Spurgeon, "com Cristo não há marcha forçada"**, na conclusão,
+   dirigida aos oficiais no dia em que acendem a vela, com o pregador
+   incluído.
+
+As outras ficam no esboço como apoio e podem cair na 6c, se o tempo
+apertar. Ordem de corte: CT-199, CT-202 e CT-204.
+
+**Fonte (notas de rodapé)**: as três obras chegaram sem dados de edição.
+- **Spurgeon**: exposições lidas antes dos sermões no Metropolitan
+  Tabernacle (*Verse Expositions*). Falta o volume do *Metropolitan
+  Tabernacle Pulpit*.
+- **Matthew Henry**: compilação em inglês. Há edição brasileira do
+  *Comentário bíblico* (CPAD) **[conferir volume e página]**.
+- **Calvino**: tradução portuguesa sem identificação de tradutor e
+  editora **[perguntar ao Allan]**.
