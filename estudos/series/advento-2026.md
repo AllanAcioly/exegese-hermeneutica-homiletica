@@ -153,4 +153,4 @@ Natal.
 | Data | Estudo | Status |
 |------|--------|--------|
 | 29/11 | `estudos/isaias/64-1-9.md` | Entregue, v3 (2026-11-29): `Ah-Se-Fendesses-os-Ceus_Is64-1-9_sermao-redigido.docx` (redigida) e `…_sermao.docx` (tópicos) |
-| 06/12 | `estudos/isaias/40-1-11.md` | Fase 1 (exegese) aguardando validação (2026-12-03) |
+| 06/12 | `estudos/isaias/40-1-11.md` + `40-1-11-esboco.md` | Fases 1-5 validadas; esboço 6a aguardando validação (2026-12-04) |
